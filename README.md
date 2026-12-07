@@ -96,16 +96,7 @@
 - [《AI 無人公司》怎麼讀](BOOKS.md)：四部十八章各對應哪一站
 - [收錄作者](CREATORS.md)
 
-## 姊妹地圖
-
-同一位維護者整理的其他資源地圖，結構相同，都有四種語言：
-
-- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：從認識 AI 到導入團隊，十站 AI 學習路線。
-- [臺灣寫作資源地圖](https://github.com/iamvista/awesome-writing-map-tw)：從開始寫到以寫作為業，文案、內容與出書都在這裡。
-- [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：十座主題書架。想找創業書，直接看[創業、一人公司與斜槓書架](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/04-startup.md)，管理與商業書在[管理、領導與團隊](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/06-leadership.md)和[商業、經濟與產業](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/09-business.md)。
-- [AI 賦能學術研究與寫作資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：研究生與學者用 AI 讀文獻、寫論文、投稿的十站路線。
-
-四張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。
+想找創業與商業相關的好書，請看姊妹地圖臺灣好書閱讀地圖的[創業、一人公司與斜槓書架](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/04-startup.md)、[管理、領導與團隊](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/06-leadership.md)和[商業、經濟與產業](https://github.com/iamvista/awesome-reading-map-tw/blob/main/shelves/09-business.md)。
 
 ## 一起來分享
 
@@ -121,4 +112,15 @@
 
 ## 維護者
 
-這份地圖由鄭緯筌（Vista Cheng）維護，聯絡方式見 [MAINTAINER.md](MAINTAINER.md)。
+這份地圖由鄭緯筌（Vista Cheng）維護。想推薦內容、邀請演講或洽談合作，請看[維護者頁](MAINTAINER.md)。
+
+## 姊妹地圖
+
+同一位維護者整理的另外四張開源地圖：
+
+- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
+- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿與 AI 使用揭露。
+- [臺灣寫作資源地圖](https://github.com/iamvista/awesome-writing-map-tw)：把寫作教學文章、書、課程與訪談影片排成十站路線，從開始寫、文案與標題，一路到出書與以寫作為業。
+- [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
+
+五張地圖的網頁版總覽在 [vista.tw/maps](https://www.vista.tw/maps)。

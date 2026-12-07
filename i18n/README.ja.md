@@ -58,16 +58,7 @@
 - [『AI 無人会社』（《AI 無人公司》）の読み方](BOOKS.md)：四部十八章がそれぞれどのステップに対応するか（書名の日本語訳は参考訳です）
 - [掲載著者](CREATORS.md)
 
-## 姉妹マップ
-
-同じメンテナーがまとめた、構成の同じマップです。どれも 4 言語で読めます。
-
-- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：AI を知るところからチームに導入するまでの、十ステップの AI 学習ルート。
-- [台湾ライティング・リソースマップ](https://github.com/iamvista/awesome-writing-map-tw/blob/main/ja/README.md)：書き始めから書くことを仕事にするまで。コピー、コンテンツ、出版をまとめています。
-- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：十のテーマ別の本棚です。起業の本は[起業・ひとり会社・複業の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/04-startup.md)、経営やビジネスの本は[マネジメント・リーダーシップ・チームの本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/06-leadership.md)と[ビジネス・経済・産業の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/09-business.md)にあります。
-- [AI で拓く学術研究と論文執筆](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)：大学院生や研究者が AI で文献を読み、論文を書き、投稿するための十ステップのルート。
-
-4 つのマップの一覧は [vista.tw/ja/maps](https://www.vista.tw/ja/maps) にあります。
+起業やビジネスの本は、台湾良書リーディングマップの[起業・ひとり会社・複業の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/04-startup.md)、[マネジメント・リーダーシップ・チームの本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/06-leadership.md)、[ビジネス・経済・産業の本棚](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/shelves/09-business.md)をご覧ください。
 
 ## 一緒に広げる
 
@@ -81,6 +72,17 @@ GitHub を使わない場合は、[vista.tw のお問い合わせページ](http
 
 リソース一覧、一言の紹介、練習問題は [CC BY 4.0](../LICENSE) で公開しています。リンク先の記事、動画、講座の著作権は、それぞれの作者とチャンネルに帰属します。生成スクリプトは MIT ライセンスで公開しています。
 
-## メンテナー
+## 管理者
 
-このマップは鄭緯筌（Vista Cheng）が管理しています。連絡先は [MAINTAINER.md](MAINTAINER.md) をご覧ください。
+このマップは鄭緯筌（Vista Cheng）が管理しています。内容のご提案、講演のご依頼、協業のご相談は[管理者ページ](MAINTAINER.md)をご覧ください。
+
+## 姉妹マップ
+
+同じ管理者がまとめた、ほかの四つのオープンソースマップです。
+
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
+- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/ja/README.md)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。
+- [台湾ライティング・リソースマップ](https://github.com/iamvista/awesome-writing-map-tw/blob/main/ja/README.md)：文章術の記事、本、講座、インタビュー動画を十のステップに整理。書き始めとコピーライティングから、出版、書く仕事まで。
+- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
+
+5 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。

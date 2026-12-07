@@ -98,16 +98,7 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 - [How to read *The AI Company of None* (《AI 無人公司》)](BOOKS.md): which station each of the four parts and eighteen chapters maps to (the title is a translation for reference)
 - [Listed authors](CREATORS.md)
 
-## Sister Maps
-
-More maps from the same maintainer, with the same structure, each in four languages:
-
-- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a ten-station AI learning route, from first contact with AI to bringing it into your team.
-- [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw/blob/main/en/README.md): from starting to write to making a living by writing, including sales copy, content and publishing a book.
-- [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): ten topic shelves. For startup books, go to the [startup, one-person company and side-career shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/04-startup.md). Management and business books are on the [management, leadership and teams shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/06-leadership.md) and the [business, economics and industry shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/09-business.md).
-- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/en/README.md): a ten-station route for graduate students and scholars using AI to read literature, write papers and submit them.
-
-All four maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps).
+Looking for books on startups and business? See the Taiwan Reading Map's [startup, one-person company and side-career shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/04-startup.md), [management, leadership and teams shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/06-leadership.md) and [business, economics and industry shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/09-business.md).
 
 ## Share with us
 
@@ -124,3 +115,14 @@ The resource list, one-line takeaways and exercises are released under [CC BY 4.
 ## Maintainer
 
 This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a talk or discuss collaboration, see the [maintainer page](MAINTAINER.md).
+
+## Sister Maps
+
+Four more open-source maps from the same maintainer:
+
+- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
+- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing, submission and AI disclosure.
+- [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw/blob/main/en/README.md): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.
+- [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
+
+All five maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps).
