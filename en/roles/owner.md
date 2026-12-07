@@ -55,7 +55,7 @@ Everything at this station: [Station 07 · One-Person Company and Your AI Team](
 
 ## 4. Station 08 · Operations and Self-Management
 
-Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Resources on bookkeeping, tax and legal matters are still being collected; recommendations welcome.
+Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Official portals are listed below; teaching resources on bookkeeping, tax and legal matters are still being collected, and accountants and lawyers are welcome to join.
 
 - [The AI Company of None Starter Kit](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: A work inventory, AI employee setup cards and a 90-day plan to move from one person to no-staff company.
 - [Vista Newsletter No.142: How to Build an Audience Back Office Without a Coding Background](https://iamvista.substack.com/p/vista-no142) (2026): Without coding, you can build an audience back office for a few dozen dollars a year in cash costs.

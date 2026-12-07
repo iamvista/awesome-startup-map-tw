@@ -49,6 +49,7 @@ const UI = {
     empty: "這一站的資源還在整理中，歡迎[推薦資源](../CONTRIBUTING.md)。",
     quoteH: "## 書裡的一個觀念", quoteFrom: (t, u, ch) => `摘自[${t}](${u})${ch}`,
     quoteNote: "書摘逐字引自原書，著作權屬作者與出版社，不在本地圖的 CC BY 授權範圍內。",
+    officialH: "## 官方入口", officialNote: "政府機關的官方查詢與申辦入口，非收錄作者資源，不計入上方資源數。",
     paidH: (n) => `## 付費延伸：書、課程與社群（${n}）`,
     paidNote: "以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。",
     chap: (list) => `。這一站對應${list}`, chapItem: (c) => `${c.no}〈${c.title}〉`,
@@ -93,6 +94,7 @@ const UI = {
     empty: "Resources for this station are still being collected. [Recommend one](../CONTRIBUTING.md).",
     quoteH: "## One idea from the book", quoteFrom: (t, u, ch) => `From [${t}](${u}), ${ch}`,
     quoteNote: "Quoted verbatim in the original Chinese. Copyright belongs to the author and publisher; these excerpts are not covered by this map's CC BY license.",
+    officialH: "## Official portals", officialNote: "Official lookup and filing portals run by government agencies. They are not listed-author resources and are not counted above.",
     paidH: (n) => `## Paid extras: books, courses and communities (${n})`,
     paidNote: "These books and courses cost money. They are listed for readers who want to go deeper, under the same rule for every author, including the maintainer. Full list: [Paid extras](../PRODUCTS.md).",
     chap: (list) => `. For this station, read ${list}`, chapItem: (c) => `${c.no} "${c.title}"`,
@@ -136,6 +138,7 @@ const UI = {
     empty: "このステップのリソースは整理中です。[おすすめを教えてください](../CONTRIBUTING.md)。",
     quoteH: "## 本からひとつの考え方", quoteFrom: (t, u, ch) => `[${t}](${u})${ch}より`,
     quoteNote: "原書の中国語のまま引用しています。著作権は著者と出版社にあり、本マップの CC BY ライセンスの対象外です。",
+    officialH: "## 公的窓口", officialNote: "政府機関の公式な検索・申請窓口です。収録著者のリソースではなく、上のリソース数には含めていません。",
     paidH: (n) => `## 有料で深める：書籍・講座・コミュニティ（${n}）`,
     paidNote: "以下は有料の書籍と講座です。さらに深めたい読者のために掲載しており、メンテナーを含むすべての著者に同じルールを適用しています。一覧は[有料で深める](../PRODUCTS.md)へ。",
     chap: (list) => `。このステップに対応するのは${list}`, chapItem: (c) => `${c.no}「${c.title}」`,
@@ -193,6 +196,10 @@ for (const s of STATIONS)
     if (!r) errors.push(`stations.json ${s.id}：path 指向不存在的資源 ${p.id}`);
     else if (r.paid) errors.push(`stations.json ${s.id}：path 只放免費資源，${p.id} 是付費品`);
   }
+for (const s of STATIONS) for (const o of s.official || []) {
+  if (!/^https:\/\//.test(o.url || "") || !o.name || !o.note) errors.push(`stations.json ${s.id} official：name、https url、note 都要有，實際 ${JSON.stringify(o)}`);
+  else if ([...o.note].length > 40) errors.push(`stations.json ${s.id} official ${o.name}：note 期望 40 字內，實際 ${[...o.note].length} 字`);
+}
 for (const b of GUIDE.books) {
   if (!RES.find((r) => r.id === b.resource && r.kind === "book")) errors.push(`book-guide.json：找不到書 ${b.resource}`);
   for (const c of b.chapters) for (const x of c.stations) if (!sid.has(x)) errors.push(`book-guide.json ${b.resource} ${c.no}：未知站別 ${x}`);
@@ -215,7 +222,7 @@ function localize(lang) {
   const stations = STATIONS.map((s) => {
     const t = cur.stations?.[s.id];
     if (!t) miss(`站 ${s.id}`);
-    return { ...s, title: t?.title || s.title, solves: t?.solves || s.solves, task: t?.task || s.task, path: s.path.map((p, i) => ({ ...p, why: t?.path?.[i] || p.why })), exercise: t?.exercise || (s.exercise && miss(`練習 ${s.id}`), s.exercise) };
+    return { ...s, title: t?.title || s.title, solves: t?.solves || s.solves, task: t?.task || s.task, path: s.path.map((p, i) => ({ ...p, why: t?.path?.[i] || p.why })), exercise: t?.exercise || (s.exercise && miss(`練習 ${s.id}`), s.exercise), ...(s.official ? { official: s.official.map((o, i) => ({ ...o, name: t?.official?.[i]?.name || (miss(`官方入口 ${s.id}#${i}`), o.name), note: t?.official?.[i]?.note || o.note })) } : {}) };
   });
   const roles = ROLES.map((r) => {
     const t = cur.roles?.[r.id];
@@ -314,6 +321,9 @@ function render(lang) {
         L.push(`> ${q.text}`, ">", `> ${U.quoteFrom(U.bookTitle(b), b.url, q.chapter)}`, "");
       }
       L.push(U.quoteNote, "");
+    }
+    if (s.official?.length) {
+      L.push(U.officialH, "", U.officialNote, "", ...s.official.map((o) => `- [${o.name}](${o.url})${U.sep}${o.note}`), "");
     }
     if (paid.length) {
       L.push(U.paidH(paid.length), "", U.paidNote, "");

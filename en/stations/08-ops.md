@@ -4,7 +4,7 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-**What this station answers**: Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Resources on bookkeeping, tax and legal matters are still being collected; recommendations welcome.
+**What this station answers**: Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Official portals are listed below; teaching resources on bookkeeping, tax and legal matters are still being collected, and accountants and lawyers are welcome to join.
 
 14 free resources, plus 1 paid book or course under "Paid extras" at the end. Ordered by date, newest first.
 
@@ -56,6 +56,17 @@ The maintainer's suggested order. Skip around as you need.
 > From [*The AI Company of None* (《AI 無人公司》)](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=en), Ch. 15
 
 Quoted verbatim in the original Chinese. Copyright belongs to the author and publisher; these excerpts are not covered by this map's CC BY license.
+
+## Official portals
+
+Official lookup and filing portals run by government agencies. They are not listed-author resources and are not counted above.
+
+- [MOEA Commerce and Industry Services Portal](https://gcis.nat.gov.tw/mainNew/): Look up company and business registrations; the official entry for registering.
+- [Ministry of Finance e-Tax Filing and Payment Portal](https://www.etax.nat.gov.tw/): File and pay business tax, corporate income tax and withholding online.
+- [Bureau of Labor Insurance](https://www.bli.gov.tw/): Enrollment rules, rates and how to apply for labor and pension insurance.
+- [Taiwan Intellectual Property Office](https://www.tipo.gov.tw/): Official guides for trademark and patent filing, with trademark search.
+- [SBIR Program, Small and Medium Enterprise and Startup Administration](https://sbir.sme.gov.tw/): Application guides and notices for SME innovation R&D grants.
+- [Micro-Business Phoenix Loans, Ministry of Labor](https://beboss.wda.gov.tw/): Startup advice, courses and loan subsidies for women and mid-career adults.
 
 ## Paid extras: books, courses and communities (1)
 

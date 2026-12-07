@@ -154,7 +154,7 @@
     },
     "ops": {
       "title": "Operations and Self-Management",
-      "solves": "Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Resources on bookkeeping, tax and legal matters are still being collected; recommendations welcome.",
+      "solves": "Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Official portals are listed below; teaching resources on bookkeeping, tax and legal matters are still being collected, and accountants and lawyers are welcome to join.",
       "task": "Business is picking up, but your time, energy and numbers are a mess",
       "path": [
         "The hardest part of a one-person company is that no one is waiting for you: give your work a recipient",
@@ -169,7 +169,33 @@
           "5 min: List three things you only think about when something goes wrong (contracts, taxes, backups) and set a check date for each."
         ],
         "done": "One page: five numbers with their sources, and three check dates on your calendar."
-      }
+      },
+      "official": [
+        {
+          "name": "MOEA Commerce and Industry Services Portal",
+          "note": "Look up company and business registrations; the official entry for registering."
+        },
+        {
+          "name": "Ministry of Finance e-Tax Filing and Payment Portal",
+          "note": "File and pay business tax, corporate income tax and withholding online."
+        },
+        {
+          "name": "Bureau of Labor Insurance",
+          "note": "Enrollment rules, rates and how to apply for labor and pension insurance."
+        },
+        {
+          "name": "Taiwan Intellectual Property Office",
+          "note": "Official guides for trademark and patent filing, with trademark search."
+        },
+        {
+          "name": "SBIR Program, Small and Medium Enterprise and Startup Administration",
+          "note": "Application guides and notices for SME innovation R&D grants."
+        },
+        {
+          "name": "Micro-Business Phoenix Loans, Ministry of Labor",
+          "note": "Startup advice, courses and loan subsidies for women and mid-career adults."
+        }
+      ]
     },
     "growth": {
       "title": "Partners, Teams and the Long Game",
