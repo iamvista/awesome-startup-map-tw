@@ -1,0 +1,50 @@
+name: 推薦創業資源
+description: 推薦一篇文章、一支影片、一門免費課或一個工具
+title: "[推薦] "
+labels: ["recommend"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝推薦！收錄標準見 [CONTRIBUTING.md](https://github.com/iamvista/awesome-startup-map-tw/blob/main/CONTRIBUTING.md)。送出的內容會公開在這個 issue 裡。
+  - type: input
+    id: url
+    attributes:
+      label: 網址
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 標題與作者
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 它能幫讀者解決什麼創業問題？
+      description: 一兩句就好
+    validations:
+      required: true
+  - type: dropdown
+    id: station
+    attributes:
+      label: 你覺得適合哪一站？
+      options:
+        - 00 想清楚再出發
+        - 01 找題目與定位
+        - 02 驗證與最小產品
+        - 03 商業模式與定價
+        - 04 品牌與內容行銷
+        - 05 銷售與客戶
+        - 06 知識變現
+        - 07 一人公司與 AI 軍團
+        - 08 營運與自我管理
+        - 09 合作、團隊與長期經營
+        - 不確定
+  - type: checkboxes
+    id: disclose
+    attributes:
+      label: 揭露
+      options:
+        - label: 這是我自己的作品（沒關係，勾起來讓大家知道就好）

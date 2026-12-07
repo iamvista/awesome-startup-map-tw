@@ -1,0 +1,7 @@
+[
+  { "id": "employee", "title": "想創業的上班族", "intro": "還在上班，想先用副業或斜槓試水溫，看準了再決定要不要離職。", "stations": ["mindset", "idea", "validate", "ai"] },
+  { "id": "freelancer", "title": "自由工作者與接案者", "intro": "已經自己接案，想擺脫低價搶案，讓收入穩定、客戶回頭。", "stations": ["idea", "model", "sales", "ops"] },
+  { "id": "expert", "title": "講師、顧問與創作者", "intro": "靠專業吃飯，想把知識變成課程、顧問服務或訂閱，經營自己的品牌。", "stations": ["brand", "knowledge", "model", "ai"] },
+  { "id": "owner", "title": "中小企業與小店老闆", "intro": "已經在做生意，想用內容與 AI 找到客人、省下人力，讓公司跑得更順。", "stations": ["brand", "sales", "ai", "ops"] },
+  { "id": "founder", "title": "新創團隊創辦人", "intro": "帶著團隊打造產品，要驗證市場、找到商業模式，處理募資與夥伴關係。", "stations": ["validate", "model", "sales", "growth"] }
+]

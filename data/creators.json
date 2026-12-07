@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "vista",
+    "name": "Vista Cheng（鄭緯筌）",
+    "maintainer": true,
+    "intro": "作家、講師與一人公司經營者，本地圖維護者。1997 年進入網路產業，著有《AI 無人公司》《內容感動行銷》等書，主持《創辦人》沙龍，一個人搭配 AI 維運十多個網站。",
+    "sites": [
+      { "name": "vista.tw 創業與獲利模式", "url": "https://www.vista.tw/topic/business", "desc": "創業、商業模式與知識變現文章精選" },
+      { "name": "《AI 無人公司》", "url": "https://www.vista.tw/books/companyofnone", "desc": "一個人加一支 AI 軍團經營公司的新書（布克文化，2027）" },
+      { "name": "founders.tw《創辦人》", "url": "https://founders.tw/", "desc": "給一人公司與小型創業者的線上沙龍" },
+      { "name": "lab.vista.tw", "url": "https://lab.vista.tw/", "desc": "免費線上小工具，每個工具都是一位 AI 員工" },
+      { "name": "Vista 學院", "url": "https://learn.vista.tw/", "desc": "課程報名、無人公司診斷與顧問服務" },
+      { "name": "電子報", "url": "https://iamvista.substack.com/", "desc": "每週一人公司、寫作與 AI 實戰分享" },
+      { "name": "Podcast《Vista的小聲音》", "url": "https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832", "desc": "訪談與分享，也可在 Spotify 收聽" }
+    ]
+  }
+]

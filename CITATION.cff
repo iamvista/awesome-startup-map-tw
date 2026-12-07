@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "如果這份創業資源地圖對你有幫助，歡迎依下列資訊引用。"
+title: "臺灣創業資源地圖"
+type: dataset
+authors:
+  - family-names: Cheng
+    given-names: Vista
+license: CC-BY-4.0
+repository-code: "https://github.com/iamvista/awesome-startup-map-tw"
+date-released: 2026-12-07
+keywords:
+  - entrepreneurship
+  - startup
+  - solopreneur
+  - one-person company
+  - Taiwan

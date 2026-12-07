@@ -1,0 +1,5725 @@
+[
+  {
+    "id": "artists-ai-collaboration-survival",
+    "kind": "article",
+    "title": "藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己",
+    "url": "https://www.vista.tw/blog/artists-ai-collaboration-survival",
+    "date": "2026-11-29",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "創作者的 AI 不安多半跑在損失前面，用人機三七分把雜事交出去，判斷留給自己。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "good-judgment-book-review",
+    "kind": "article",
+    "title": "看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感",
+    "url": "https://www.vista.tw/blog/good-judgment-book-review",
+    "date": "2026-11-27",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "識人不靠閱歷靠框架，用性格五面向與只問過去的四個問題，降低用人看走眼的風險。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-unmanned-company",
+    "kind": "article",
+    "title": "一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司",
+    "url": "https://www.vista.tw/blog/ai-unmanned-company",
+    "date": "2026-11-12",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner"
+    ],
+    "takeaway": "無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "finished-products-not-selling",
+    "kind": "article",
+    "title": "東西做好了，為什麼還是賣不動？",
+    "url": "https://www.vista.tw/blog/finished-products-not-selling",
+    "date": "2026-11-09",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "產品做好卻賣不動時，依序檢查有沒有人看見、是不是對的人、是不是對的時機。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "transformation-principles-book-review",
+    "kind": "article",
+    "title": "我讀《頂尖投資人眼中的未來好公司》：先問問題有多大，再問市場有多大",
+    "url": "https://www.vista.tw/blog/transformation-principles-book-review",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "founder",
+      "employee"
+    ],
+    "takeaway": "先問問題有多大再問市場有多大，用能影響多少人來篩選值得投入的創業題目。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ogsm-2-book-review",
+    "kind": "article",
+    "title": "《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷",
+    "url": "https://www.vista.tw/blog/ogsm-2-book-review",
+    "date": "2026-11-04",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用一張表把公司目標接到每個人的工作，分清目標與指標、領先與落後指標。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "bcg-ai-front-runners-redesign-work",
+    "kind": "article",
+    "title": "老闆與主管必讀的 BCG 新研究：AI 跑在前面的公司，改變的是工作方式",
+    "url": "https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work",
+    "date": "2026-10-25",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "AI 領先的公司改的是工作方式：決策權看能否挽回，專家知識寫下來重複用。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-many-people-to-run-a-company",
+    "kind": "article",
+    "title": "經營一間公司，到底需要幾個人？",
+    "url": "https://www.vista.tw/blog/how-many-people-to-run-a-company",
+    "date": "2026-10-25",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "缺工時代別問還缺幾個人，改問還缺哪幾套系統，把重複工作編成流程交給 AI。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "digital-products-five-handbooks-one-week",
+    "kind": "article",
+    "title": "一週上架五本手冊，我怎麼設計數位商品",
+    "url": "https://www.vista.tw/blog/digital-products-five-handbooks-one-week",
+    "date": "2026-10-23",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "dan-koe-age-of-experience",
+    "kind": "article",
+    "title": "網紅退場，職人登場：讀 Dan Koe〈經驗的時代〉的五個心得",
+    "url": "https://www.vista.tw/blog/dan-koe-age-of-experience",
+    "date": "2026-10-22",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "創作者分網紅、個人品牌與職人，先開候補名單、發驗證過的內容，再賣第一個產品。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "sme-ai-export-after-english-website",
+    "kind": "article",
+    "title": "英文官網做好了，海外詢價為什麼還是不來？中小企業用 AI 做外銷的下一步",
+    "url": "https://www.vista.tw/blog/sme-ai-export-after-english-website",
+    "date": "2026-10-19",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "英文官網做好後，到買家真實討論找採購需求，並把流程寫成任務卡交給 AI。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "newsletter-complete-guide",
+    "kind": "article",
+    "title": "電子報經營完全指南：從選題、平臺、成長到變現，寫了 149 期之後的實戰筆記",
+    "url": "https://www.vista.tw/blog/newsletter-complete-guide",
+    "date": "2026-10-18",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "電子報從選題、平臺、成長到變現的四年實戰：社群是租來的，名單才是自己的。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-content-five-layer-system",
+    "kind": "article",
+    "title": "別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能",
+    "url": "https://www.vista.tw/blog/ai-content-five-layer-system",
+    "date": "2026-10-14",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "ai"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "別把 AI 當問答機，用輸入、研究、產製、精修、分發五層系統撐起多平臺內容產能。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "mckinsey-ceo-for-all-seasons-book-review",
+    "kind": "article",
+    "title": "你現在處在哪個季節？讀麥肯錫《頂尖CEO的蛻變修煉》",
+    "url": "https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review",
+    "date": "2026-10-13",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "創辦人該問的不是怎麼成功，而是任期走到哪個季節，不同階段要換不同的領導做法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "owned-channels-where-your-work-lives",
+    "kind": "article",
+    "title": "你的作品放在誰的地盤上？",
+    "url": "https://www.vista.tw/blog/owned-channels-where-your-work-lives",
+    "date": "2026-10-10",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "借來的版面隨時會變，把作品放進自己的網站與名單入口，才不被平臺改版牽著走。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "startup-of-you-book-review",
+    "kind": "article",
+    "title": "先想好退路，才敢往前衝：《人生是永遠的測試版》讀書心得，用 ABZ 計畫把職涯當新創經營",
+    "url": "https://www.vista.tw/blog/startup-of-you-book-review",
+    "date": "2026-10-07",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "先設計好退路再往前衝，用 ABZ 計畫把職涯當新創經營，隨時保有 Plan Z。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "hormozi-dolly-parton-x-factor-personal-brand",
+    "kind": "article",
+    "title": "內容量產的年代，讓人記住你的是什麼：看 Hormozi 拆解 Dolly Parton 的 X 因素",
+    "url": "https://www.vista.tw/blog/hormozi-dolly-parton-x-factor-personal-brand",
+    "date": "2026-10-04",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "讓人記住你的是罕見特質的疊加，最好彼此矛盾，用特質盤點找出你的 X 因素。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "jasmine-star-hybrid-offer-selling-outcomes",
+    "kind": "article",
+    "title": "當資訊不再值錢，創作者該把什麼賣給市場——聽 Jasmine Star 談混合式方案的心得",
+    "url": "https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes",
+    "date": "2026-10-03",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "資訊不值錢之後改賣成果，把課程、教練與服務組成混合式方案並重新定價。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "seo-geo-trends-2026",
+    "kind": "article",
+    "title": "2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站",
+    "url": "https://www.vista.tw/blog/seo-geo-trends-2026",
+    "date": "2026-10-03",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "AI 摘要讓第一名點擊率少 58%，年底前做七件事讓網站被 AI 找到。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "seatbelt-first-lin-wenchin-investing",
+    "kind": "article",
+    "title": "先扣好安全帶，再談駕馭——從一封 2007 年的轉寄信，理解林文欽的投資與造局哲學",
+    "url": "https://www.vista.tw/blog/seatbelt-first-lin-wenchin-investing",
+    "date": "2026-09-29",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "founder"
+    ],
+    "takeaway": "先扣好安全帶再談駕馭，用持股與風險管理的思維，替創業與職涯留下可以重來的底氣。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-era-marketing-strategy",
+    "kind": "article",
+    "title": "AI 時代的行銷策略：從被搜尋到被推薦，品牌的下一場競爭",
+    "url": "https://www.vista.tw/blog/ai-era-marketing-strategy",
+    "date": "2026-09-24",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "顧客在進網站前已在 AI 的回答裡決定一半，行銷重點要從被搜尋轉成被推薦。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-adoption-start-from-pain-points",
+    "kind": "article",
+    "title": "導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生",
+    "url": "https://www.vista.tw/blog/ai-adoption-start-from-pain-points",
+    "date": "2026-09-21",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "導入 AI 別先買帳號，先找出部門最煩最花時間的苦差事，從單一痛點試跑。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-mgm-referral-growth",
+    "kind": "article",
+    "title": "推薦不靠運氣：中小企業用 AI 設計 MGM 舊客帶新客與員工推薦的實戰筆記",
+    "url": "https://www.vista.tw/blog/ai-mgm-referral-growth",
+    "date": "2026-09-16",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "推薦不靠運氣，用 AI 把舊客帶新客與員工推薦設計成每週檢視的轉換路徑。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "linkedin-connections-to-business",
+    "kind": "article",
+    "title": "善用 LinkedIn，把人脈變金脈",
+    "url": "https://www.vista.tw/blog/linkedin-connections-to-business",
+    "date": "2026-09-14",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用 LinkedIn 做商務開發：企業專頁加創辦人檔案雙輪驅動，先互動再私訊。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-publish-your-first-book",
+    "kind": "article",
+    "title": "寫給想出書的朋友：從選題到上市，我在《零基礎學 Vibe Coding》走過的完整出書流程",
+    "url": "https://www.vista.tw/blog/how-to-publish-your-first-book",
+    "date": "2026-09-09",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "出書從選題、企劃書、合約到上市前四週的完整檢查清單。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "own-your-email-list-3997-leads",
+    "kind": "article",
+    "title": "3,997 筆名單教我的事：為什麼一人公司要自己蓋名單系統",
+    "url": "https://www.vista.tw/blog/own-your-email-list-3997-leads",
+    "date": "2026-09-07",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "六個半月攢下 3,997 筆名單，一人公司要自建 Email 名單，別只靠社群。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "solo-company-next-step-ai-team",
+    "kind": "article",
+    "title": "不再請員工，改付費給 AI：我聽于為暢談一人公司的下一步",
+    "url": "https://www.vista.tw/blog/solo-company-next-step-ai-team",
+    "date": "2026-08-27",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "一人公司的下一站是不再請員工、改付費給 AI，從省開銷的防守轉成放大產能的進攻。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "b2b-ai-marketing-effectiveness-gap",
+    "kind": "article",
+    "title": "95% 的 B2B 行銷團隊都在用 AI，只有 39% 說有效：問題出在買家第一天就把名單填滿了",
+    "url": "https://www.vista.tw/blog/b2b-ai-marketing-effectiveness-gap",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "B2B 買家第一天就排好供應商名單，開發信要在買家搜尋階段前就讓對方看見你。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-monetization-8-paths-taiwan",
+    "kind": "article",
+    "title": "知識變現的 8 條路，搬到臺灣要重新估算一次",
+    "url": "https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "enterprise-creation-new-track",
+    "kind": "article",
+    "title": "《企業創生3．台灣新賽道》讀後：寫給知道要轉型、卻遲遲動不了的中小企業主",
+    "url": "https://www.vista.tw/blog/enterprise-creation-new-track",
+    "date": "2026-08-25",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "轉型不是換賽道，而是承認原本的贏法已過期，老闆與二代的第一步是盤點舊路。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ad-creative-blank-space",
+    "kind": "article",
+    "title": "廣告留白：把完成品改成半成品，讓觀眾參與創作",
+    "url": "https://www.vista.tw/blog/ad-creative-blank-space",
+    "date": "2026-08-24",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "把廣告從完成品改成半成品，留一格讓觀眾補上自己的選擇，用參與增加品牌記憶。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "solo-work-needs-a-recipient",
+    "kind": "article",
+    "title": "一人公司最難的不是自律，是沒有人在等你",
+    "url": "https://www.vista.tw/blog/solo-work-needs-a-recipient",
+    "date": "2026-08-19",
+    "creator": "vista",
+    "stations": [
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "有勁與耗損的分界不在難度，而在有沒有人等你的成果，一人公司要替工作找到收件人。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-morning-dashboard",
+    "kind": "article",
+    "title": "一人公司每天早上花多少時間湊數字？免費工具幫你算出答案",
+    "url": "https://www.vista.tw/blog/lab-morning-dashboard",
+    "date": "2026-08-13",
+    "creator": "vista",
+    "stations": [
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "算出一人公司每天早上湊數字燒掉多少時間，把七個經營指標收進一頁儀表板。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "turn-your-expertise-into-income",
+    "kind": "article",
+    "title": "你這一身好本領，到底能不能換成收入？給資深工作者的一人公司路線圖",
+    "url": "https://www.vista.tw/blog/turn-your-expertise-into-income",
+    "date": "2026-08-09",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "資深工作者把十五年本事換成收入，用一人公司路線圖找出可定價的專業。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "positioning-convergence-three-cases",
+    "kind": "article",
+    "title": "什麼都會的人，為什麼長不出定位？近藤麻理惠、山口周與 James Clear 教我的三件事",
+    "url": "https://www.vista.tw/blog/positioning-convergence-three-cases",
+    "date": "2026-08-05",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "什麼都會卻說不清楚自己是誰，是定位沒收斂：向三位名家學取捨，留下一條主線。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "office-worker-personal-brand",
+    "kind": "article",
+    "title": "上班族沒空、沒料、怕曝光，還能經營個人品牌嗎？你手上有三張創作者買不到的牌",
+    "url": "https://www.vista.tw/blog/office-worker-personal-brand",
+    "date": "2026-07-30",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "mindset"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "上班族也能經營個人品牌，用累積多年的問題解決經驗當作創作者買不到的籌碼。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "team-motivation-four-keys",
+    "kind": "article",
+    "title": "為什麼你對團隊這麼好，他們還是沒動力？AI 時代主管帶人帶心的四個關鍵",
+    "url": "https://www.vista.tw/blog/team-motivation-four-keys",
+    "date": "2026-07-30",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "對團隊好不等於帶出動力，主管要把重點從讓人覺得你好改成先看見並信任對方。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-for-export-teams",
+    "kind": "article",
+    "title": "外銷團隊怎麼用 AI？把工作量減半的 5 個情境",
+    "url": "https://www.vista.tw/blog/ai-for-export-teams",
+    "date": "2026-07-29",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "外銷團隊用 AI 減半工作量的五個情境，先承認詢價信可能只是陪標的第三順位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-dividend-three-forces",
+    "kind": "article",
+    "title": "內容紅利還沒結束，只是入場票價變高了：AI 時代創作者的文案力、內容力與品牌力",
+    "url": "https://www.vista.tw/blog/content-dividend-three-forces",
+    "date": "2026-07-27",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "內容紅利沒結束但入場票價變高，創作者要同時練文案力、內容力與品牌力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-army-delegation-pipeline",
+    "kind": "article",
+    "title": "別再什麼都自己扛：把工作交給 AI 軍團的六步工作流",
+    "url": "https://www.vista.tw/blog/ai-army-delegation-pipeline",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "把工作交給 AI 軍團的六步工作流：巡盲點、編軍團、分清該交與該留。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "paying-twice-for-your-intelligence",
+    "kind": "article",
+    "title": "你正在為自己的智慧，付兩次錢：一人公司與臺灣，別把 know-how 免費送給平臺",
+    "url": "https://www.vista.tw/blog/paying-twice-for-your-intelligence",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "你對 AI 的提示與糾正是判斷力的結晶，一人公司要留住自己的 know-how。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vibe-content-human-touch",
+    "kind": "article",
+    "title": "用人味對抗演算法：當內容便宜到趨近於零，中小企業靠 Vibe Content 突圍",
+    "url": "https://www.vista.tw/blog/vibe-content-human-touch",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "AI 讓內容成本趨近於零，中小企業要用真人現場與真實細節做出機器仿不來的人味。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "your-next-customer-is-not-human",
+    "kind": "article",
+    "title": "你的下一個顧客不是人類：當 AI 代理人開始替消費者購物，品牌要重新學會被機器看見",
+    "url": "https://www.vista.tw/blog/your-next-customer-is-not-human",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "未來有些購買由 AI 代理人完成，品牌要同時做到讓機器信任、讓人類眷戀。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "50plus-take-back-pricing-power",
+    "kind": "article",
+    "title": "寫給履歷被已讀不回的 50＋ 朋友：拒絕你的 AI，正是你翻身的最大槓桿",
+    "url": "https://www.vista.tw/blog/50plus-take-back-pricing-power",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "受僱只是跟專業相處的方式之一，資深工作者可借 AI 單兵作戰，收回定價權。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "short-video-expertise-translation",
+    "kind": "article",
+    "title": "短影音真正的門檻不是拍攝：專業工作者要練的不是表演，是知識轉譯",
+    "url": "https://www.vista.tw/blog/short-video-expertise-translation",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "短影音的門檻不在拍攝而在知識轉譯，專業工作者要練的是讓外行人也聽得懂。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "personal-mba-five-parts",
+    "kind": "article",
+    "title": "看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA",
+    "url": "https://www.vista.tw/blog/personal-mba-five-parts",
+    "date": "2026-07-18",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "model"
+    ],
+    "roles": [
+      "employee",
+      "founder"
+    ],
+    "takeaway": "任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-era-innovation",
+    "kind": "article",
+    "title": "你的點子早就有人做過了：AI 時代，一個普通人的創新空間在哪裡",
+    "url": "https://www.vista.tw/blog/ai-era-innovation",
+    "date": "2026-07-17",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "點子早有人做過也不用怕，AI 時代普通人的創新空間在於提問、品味與把話講清楚。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "dickie-bush-funnel-bottleneck",
+    "kind": "article",
+    "title": "把銷售漏斗攤在陽光下：Dickie Bush 教一人公司的，不是多做五十件事，而是修好那一個瓶頸",
+    "url": "https://www.vista.tw/blog/dickie-bush-funnel-bottleneck",
+    "date": "2026-07-17",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "expert",
+      "founder"
+    ],
+    "takeaway": "Dickie Bush 攤開整條銷售漏斗：與其多做五十件事，不如修好那一個瓶頸。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-worker-digital-assets",
+    "kind": "article",
+    "title": "知識工作者的數位資產：我用 AI 蓋了一座簡報庫與一間工具實驗室",
+    "url": "https://www.vista.tw/blog/knowledge-worker-digital-assets",
+    "date": "2026-07-14",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "把簡報與重複給的建議做成可累積的數位資產，內容才不會講完就歸零。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-ip-2026",
+    "kind": "article",
+    "title": "零點擊時代，知識 IP 的三個決勝趨勢：GEO 布局、長短共振與高價變現",
+    "url": "https://www.vista.tw/blog/knowledge-ip-2026",
+    "date": "2026-07-07",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "零點擊時代知識 IP 要布局 GEO、讓長短內容共振，並往高價服務變現。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "personal-brand-tag-complete-guide",
+    "kind": "article",
+    "title": "在 AI 時代，如何用一個詞彙形容你：寫給年輕人的個人品牌標籤完整教學",
+    "url": "https://www.vista.tw/blog/personal-brand-tag-complete-guide",
+    "date": "2026-07-01",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "用一個詞彙讓別人在你不在場時記住你，從為什麼是現在到逐步做出個人品牌標籤。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "health-as-depreciating-asset",
+    "kind": "article",
+    "title": "把健康當成一筆會折舊的資產：陳小薇的「不再硬撐的智慧」，給三明治世代的健康風險管理課",
+    "url": "https://www.vista.tw/blog/health-as-depreciating-asset",
+    "date": "2026-06-30",
+    "creator": "vista",
+    "stations": [
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "owner",
+      "expert"
+    ],
+    "takeaway": "把健康當成會折舊的資產，替三明治世代盤點今天要少折舊一點的具體習慣。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "trust-leverage-solo-business",
+    "kind": "article",
+    "title": "流量會歸零，信任不會：AI 時代，一人公司真正的槓桿是什麼",
+    "url": "https://www.vista.tw/blog/trust-leverage-solo-business",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "廣告帳號被封後收入不減，因為流量會歸零但信任不會，一人公司要累積信任資產。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "sme-ai-agent-efficiency",
+    "kind": "article",
+    "title": "不要再跟 AI 聊天了：中小企業如何用 AI Agent 提升營運效率",
+    "url": "https://www.vista.tw/blog/sme-ai-agent-efficiency",
+    "date": "2026-06-24",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "別再跟 AI 聊天，把任務交給 AI Agent 拆解執行，中小企業才省人力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "tell-a-good-story-sell-yourself",
+    "kind": "article",
+    "title": "與其加強文筆，不如先學會說一個好故事：賣商品前，先學會賣你自己",
+    "url": "https://www.vista.tw/blog/tell-a-good-story-sell-yourself",
+    "date": "2026-06-24",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "賣商品前先學會說好故事並讓人喜歡你，往往比磨文筆與砸廣告更有效。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "solo-company-agent-era-trust",
+    "kind": "article",
+    "title": "產能太強，才是一人公司在 Agent 時代真正的風險",
+    "url": "https://www.vista.tw/blog/solo-company-agent-era-trust",
+    "date": "2026-06-23",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "brand"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "Agent 時代一人公司的風險是產能太強、信任不足，除了做得出來更要讓人相信。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-era-redefine-your-company",
+    "kind": "article",
+    "title": "AI 時代的創業領導學：別再用人數，定義你的公司",
+    "url": "https://www.vista.tw/blog/ai-era-redefine-your-company",
+    "date": "2026-06-21",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "別用人數定義公司，先想像只剩你與 AI 時，哪些事照做、哪些會垮，再補系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "validate-before-you-build",
+    "kind": "article",
+    "title": "先驗證，再建造：拆解 Ali Abdaal 的百萬事業路線圖，給知識工作者的一記逆向提醒",
+    "url": "https://www.vista.tw/blog/validate-before-you-build",
+    "date": "2026-06-21",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "先驗證再建造：確認有人願意為報價付費，再投入把產品做出來。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "multiple-interests-not-distraction",
+    "kind": "article",
+    "title": "多重興趣不是分心，而是你還沒組裝的事業：Dan Koe 的一人公司三件套",
+    "url": "https://www.vista.tw/blog/multiple-interests-not-distraction",
+    "date": "2026-06-14",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "多重興趣不是分心，用品牌、內容、產品三件套把零散興趣組裝成一個事業。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "top-performer-cant-be-manager",
+    "kind": "article",
+    "title": "業績最好的人，為什麼不能升主管？聽完陳宗賢，我替知識工作者補上三個沒人提醒的重點",
+    "url": "https://www.vista.tw/blog/top-performer-cant-be-manager",
+    "date": "2026-06-13",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "業績最好的人不該直接升主管，晉升前先分清專業能力與帶人能力是兩件事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "four-pivots-positioning-grows",
+    "kind": "article",
+    "title": "換四次賽道的人，比一次找到定位的人更值得學：聽黃耀鈞談個人品牌變現",
+    "url": "https://www.vista.tw/blog/four-pivots-positioning-grows",
+    "date": "2026-06-11",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "個人品牌變現不是直線，換過四次賽道後才養出存量，信任夠厚時才賣到該有的價格。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-pillars-make-readers-remember-you",
+    "kind": "article",
+    "title": "內容支柱：個人品牌經營者最該先想清楚的一件事",
+    "url": "https://www.vista.tw/blog/content-pillars-make-readers-remember-you",
+    "date": "2026-06-08",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "先定內容支柱，長期反覆談同一組主題，讀者想到那個領域時才會先想到你。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-choose-a-domain-name-and-registrar",
+    "kind": "article",
+    "title": "AI 時代，打造個人品牌從挑選一個好網址與優質註冊商開始",
+    "url": "https://www.vista.tw/blog/how-to-choose-a-domain-name-and-registrar",
+    "date": "2026-05-24",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "ops"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "挑網域與註冊商先花一小時想清楚，能省下未來十年的轉址與品牌麻煩。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "creator-awakening-monetization-levels",
+    "kind": "article",
+    "title": "創作者真正在賣的不是文字：聽林郁棠《創作者覺醒日．變現班》，重新校準你的三層變現邏輯",
+    "url": "https://www.vista.tw/blog/creator-awakening-monetization-levels",
+    "date": "2026-05-21",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "創作者變現分三層：賣文字、用文字賣、靠商業模式賣，維生要往第三層走。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "service-as-marketing",
+    "kind": "article",
+    "title": "服務即行銷：AI 時代，最好的行銷是讓人感覺不到在行銷",
+    "url": "https://www.vista.tw/blog/service-as-marketing",
+    "date": "2026-05-18",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "最好的行銷是讓服務先建立依賴，讓交易在顧客感覺不到被推銷時自然發生。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-haohaoyong-90k-community",
+    "kind": "article",
+    "title": "「AI 好好用」社團突破 9 萬人：從 3,000 到 90,000，與 AI 代理時代的同行筆記",
+    "url": "https://www.vista.tw/blog/ai-haohaoyong-90k-community",
+    "date": "2026-05-13",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "「AI 好好用」社團從三千人養到九萬人，社群的價值在同行者而非又多一個工具。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "selling-trust-not-products",
+    "kind": "article",
+    "title": "我讀《頂尖銷售的底層思維》：賣產品、賣方法，還是賣「非你不可」？",
+    "url": "https://www.vista.tw/blog/selling-trust-not-products",
+    "date": "2026-05-12",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "頂尖業務賣非你不可：用 WHY BUY、YOU、NOW 三問建立信任。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "charlie-creator-compound-decode",
+    "kind": "article",
+    "title": "揭開兩年 16.3 萬訂閱的神秘面紗：拆解《查理的創業化合物》的內容創業心智模型",
+    "url": "https://www.vista.tw/blog/charlie-creator-compound-decode",
+    "date": "2026-04-26",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "founder"
+    ],
+    "takeaway": "拆解兩年做到 16.3 萬訂閱的內容創業心智模型：賽道、內容矩陣到能量管理。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-funnel-journey",
+    "kind": "article",
+    "title": "別再盲目追求流量了：真正厲害的內容，都是靠漏斗旅程把人留下來",
+    "url": "https://www.vista.tw/blog/content-funnel-journey",
+    "date": "2026-04-19",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "爆紅單篇留不住人，用觸及、互動、信任、轉換、留存的漏斗旅程把陌生人帶進來。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "polsia-one-person-company",
+    "kind": "article",
+    "title": "一人公司，真的可能改寫未來嗎？從 Polsia 看見 AI 創業的新時代",
+    "url": "https://www.vista.tw/blog/polsia-one-person-company",
+    "date": "2026-04-01",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "founder",
+      "freelancer"
+    ],
+    "takeaway": "Polsia 案例：一人公司借 AI Agent 承擔整條營運流程，不必先組團隊。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-personal-brand-guide",
+    "kind": "article",
+    "title": "AI 時代的個人品牌完整指南：從定位、內容到變現，一次搞懂",
+    "url": "https://www.vista.tw/blog/ai-personal-brand-guide",
+    "date": "2026-03-04",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "AI 時代個人品牌的完整路徑：從定位、內容系統、數位布局到變現模式一次走通。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "podcast-voice-marketing-strategy",
+    "kind": "article",
+    "title": "善用 Podcast 聲音行銷：中小企業打造品牌影響力的實戰指南",
+    "url": "https://www.vista.tw/blog/podcast-voice-marketing-strategy",
+    "date": "2026-02-23",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "中小企業做 Podcast 行銷：從節目策劃、製作到語音 SEO 建立影響力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "low-risk-startup-system",
+    "kind": "article",
+    "title": "創業不必賭命：從兩本神書學會打造自動獲利系統的七個關鍵",
+    "url": "https://www.vista.tw/blog/low-risk-startup-system",
+    "date": "2026-02-18",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "founder"
+    ],
+    "takeaway": "創業不必賭命：先破除三大迷思，再用系統與個人品牌打造反脆弱的低風險創業七步驟。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-original-vs-curation",
+    "kind": "article",
+    "title": "AI 時代，你該跟風搬運知識，還是深耕原創？一篇寫給內容創作者的生存指南",
+    "url": "https://www.vista.tw/blog/ai-original-vs-curation",
+    "date": "2026-02-14",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "搬運型內容在 AI 時代大跌，原創者傳遞的是判斷而非資訊，靠深度建立品牌。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "low-risk-side-hustle",
+    "kind": "article",
+    "title": "低風險斜槓換自由：從裸辭創業的血淚教訓，到聰明試錯的實戰智慧",
+    "url": "https://www.vista.tw/blog/low-risk-side-hustle",
+    "date": "2026-02-11",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "validate"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "別衝動裸辭，把老闆當天使投資人，用盤點能力、找定位、市場驗證三步低風險斜槓。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "sme-ai-adoption-key-points",
+    "kind": "article",
+    "title": "中小企業導入 AI 的五點關鍵：別為了 AI 而 AI，務實應用才是王道",
+    "url": "https://www.vista.tw/blog/sme-ai-adoption-key-points",
+    "date": "2026-02-10",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "中小企業導入 AI 先鎖定一個具體痛點小步驗證，別因為跟風就一次鋪開全公司。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "twitter-to-x-long-form-writing",
+    "kind": "article",
+    "title": "從 Twitter 到 X：二十年後重新回歸，長文寫作才是信任的存摺",
+    "url": "https://www.vista.tw/blog/twitter-to-x-long-form-writing",
+    "date": "2026-02-05",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "社群短貼文留不住信任，把觀點寫成 X 上的長文，才累積得出可回頭閱讀的專業資產。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "littleboat-5th-anniversary-online-business",
+    "kind": "article",
+    "title": "小船是誰？從痛苦中逃離到自由人生：小船的系統化創業方法論",
+    "url": "https://www.vista.tw/blog/littleboat-5th-anniversary-online-business",
+    "date": "2026-02-04",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "employee"
+    ],
+    "takeaway": "用 IDEA 四步驟找價值、定人群、包裝再放大，從職場走向知識付費創業。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "low-cost-high-return-experience-strategy",
+    "kind": "article",
+    "title": "活動行銷新思維：低成本高回報的體驗策略，讓品牌被看見",
+    "url": "https://www.vista.tw/blog/low-cost-high-return-experience-strategy",
+    "date": "2026-02-02",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "小預算活動行銷不靠明星與場地，靠小規模個人化體驗讓顧客在社群替你放大聲量。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "publishing-industry-crisis",
+    "kind": "article",
+    "title": "出版業真正缺的不是曝光，而是關係",
+    "url": "https://www.vista.tw/blog/publishing-industry-crisis",
+    "date": "2026-01-29",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "與創作者合作別只發制式邀約，長期累積的讀者關係比一次曝光更能讓新書持續被推。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "selling-yourself-2026",
+    "kind": "article",
+    "title": "2026 年最難賣的不是產品，而是「你」",
+    "url": "https://www.vista.tw/blog/selling-yourself-2026",
+    "date": "2026-01-28",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "陌生人先問你憑什麼可信，先用小而具體的成果建立信任，再談課程或顧問方案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "boss-worldview-business-mindset",
+    "kind": "article",
+    "title": "重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級",
+    "url": "https://www.vista.tw/blog/boss-worldview-business-mindset",
+    "date": "2026-01-23",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "profit-awakening-knowledge-worker",
+    "kind": "article",
+    "title": "知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則",
+    "url": "https://www.vista.tw/blog/profit-awakening-knowledge-worker",
+    "date": "2026-01-22",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "ai"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "multipotentialite-value-creation-guide",
+    "kind": "article",
+    "title": "擁有多項興趣的你，如何把「什麼都想學」變成獨特優勢？",
+    "url": "https://www.vista.tw/blog/multipotentialite-value-creation-guide",
+    "date": "2026-01-20",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "employee"
+    ],
+    "takeaway": "多興趣不是缺點，把跨領域組合成獨特視角，正是 AI 時代難以被複製的定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "building-influence-through-community-cheng-junde",
+    "kind": "article",
+    "title": "在關係裡長出影響力：跟「閱讀人」鄭俊德學習打造鐵粉的祕密",
+    "url": "https://www.vista.tw/blog/building-influence-through-community-cheng-junde",
+    "date": "2026-01-19",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "社群的本質是共創而非擁有，長期每日發文與固定直播才養得出同行的鐵粉。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "liurun-2025-annual-speech-evolution",
+    "kind": "article",
+    "title": "當角馬穿越馬拉河：從劉潤 2025 年度演講看企業如何在困境中突圍",
+    "url": "https://www.vista.tw/blog/liurun-2025-annual-speech-evolution",
+    "date": "2026-01-19",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "mindset"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "景氣乾旱時別追風口，改看生態位的變化，用長期主義與進化能力撐過寒冬。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "value-proposition-startup-secrets",
+    "kind": "article",
+    "title": "不是你不夠努力，是價值主張還不夠吸引人",
+    "url": "https://www.vista.tw/blog/value-proposition-startup-secrets",
+    "date": "2026-01-18",
+    "creator": "vista",
+    "stations": [
+      "validate",
+      "idea"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "公司常見死因是沒解足夠有價值的問題，先把點子收斂成願意付費的價值主張。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "private-community-marketing-weapon",
+    "kind": "article",
+    "title": "私密社群：2026 品牌人性化行銷的終極利器",
+    "url": "https://www.vista.tw/blog/private-community-marketing-weapon",
+    "date": "2026-01-12",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "公開社群觸及變差時，用小規模私密社群培養信任，並以留存率與參與時長追蹤成效。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "refuse-to-be-digital-sharecropper",
+    "kind": "article",
+    "title": "拒絕當數位佃農：2026 年，為何你需要用 Vibe Coding 打造數位總部？",
+    "url": "https://www.vista.tw/blog/refuse-to-be-digital-sharecropper",
+    "date": "2026-01-11",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "ai"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "別把受眾全押在平臺，用 Vibe Coding 自建網站，讓內容與名單歸自己。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-a-century-old-shop-to-a",
+    "kind": "article",
+    "title": "從百年老舖到零廢棄工廠，大房豆干如何把廢料變黃金，煉出永續商機",
+    "url": "https://www.vista.tw/blog/from-a-century-old-shop-to-a",
+    "date": "2025-12-26",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "百年豆干店把每日數百公噸的豆渣廢料轉成新產品，用循環經濟找到第二條成長曲線。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-standard-chartered-building-cafe-to",
+    "kind": "article",
+    "title": "從渣打大樓咖啡廳到 AI 淨零推手：太創數位如何把訂便當，變成一門碳權好生意？",
+    "url": "https://www.vista.tw/blog/from-standard-chartered-building-cafe-to",
+    "date": "2025-12-25",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "從咖啡廳代訂午餐起家，把瑣碎行政做成企業訂餐平臺，再加上碳排服務變成新收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-key-to-the-survival-of",
+    "kind": "article",
+    "title": "2026 年個人品牌的生存關鍵，不是被看見，而是被 AI 引用",
+    "url": "https://www.vista.tw/blog/the-key-to-the-survival-of",
+    "date": "2025-12-25",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "個人品牌的下一步是讓 AI 認識並引用你，把經驗寫成方法與可被查證的知識資產。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-handwritten-notes-to-ai-diversion",
+    "kind": "article",
+    "title": "從手寫筆記到 AI 導流，全球藥局如何把里長伯的人情味變成數位護城河？",
+    "url": "https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion",
+    "date": "2025-12-24",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "藥局把熟客手寫筆記與私訊整合成數位名單，用 AI 導流維持人情味又避免漏單。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "high-end-customers-dont-need-teaching-what",
+    "kind": "article",
+    "title": "高端客戶不需要教學：你賣的從來不是方法，而是要把事情做好",
+    "url": "https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what",
+    "date": "2025-12-15",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "高端客戶要的是問題被解決而不是被教學，把自己定位成能診斷、處方並交付的解題者。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "stop-blindly-pursuing-traffic-the-secret",
+    "kind": "article",
+    "title": "別再盲目追求流量了：小電商賺大錢的祕密，藏在那只破碗裡",
+    "url": "https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret",
+    "date": "2025-12-04",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "小電商創業先顧好自己的能量與承受否定的耐力，再談選品與流量，才撐得到成果。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-the-delivery-room-to-the",
+    "kind": "article",
+    "title": "從產房到餐桌：臺灣首家「月子經紀」紫莉如何打破母嬰界線，轉型全齡照護",
+    "url": "https://www.vista.tw/blog/from-the-delivery-room-to-the",
+    "date": "2025-11-23",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "月子經紀業者遇上代理被拆橋與少子化，轉做自有品牌與中央廚房，擴及全齡照護。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watched-one-click-to-profit",
+    "kind": "article",
+    "title": "我看《一鍵獲利》：搭上共享經濟時代的列車，拓展自己的多角人生",
+    "url": "https://www.vista.tw/blog/i-watched-one-click-to-profit",
+    "date": "2025-11-08",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "knowledge"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "先盤點自己的知識、技能與物品，找出可變現的資源，減少對單一薪水的依賴。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-freelance-survival-guide",
+    "kind": "article",
+    "title": "AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？",
+    "url": "https://www.vista.tw/blog/ai-freelance-survival-guide",
+    "date": "2025-11-03",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "build-your-private-board-of-directors",
+    "kind": "article",
+    "title": "建立你的私人董事會：讓成長不再孤單，也不再盲目",
+    "url": "https://www.vista.tw/blog/build-your-private-board-of-directors",
+    "date": "2025-11-02",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "mindset"
+    ],
+    "roles": [
+      "expert",
+      "founder"
+    ],
+    "takeaway": "找幾位能支持也敢挑戰你的人組成私人董事會，定期檢視方向，避免獨自摸索。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "sales-no-longer-rely-on-luck",
+    "kind": "article",
+    "title": "銷售不再靠運氣：揭秘日本 B2B 的《The Model》成長法則",
+    "url": "https://www.vista.tw/blog/sales-no-longer-rely-on-luck",
+    "date": "2025-11-01",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "把 B2B 業務拆成行銷、內勤、外勤與客戶成功的分工流程，讓業績不再靠運氣。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "give-me-29-minutes-and-ill",
+    "kind": "article",
+    "title": "給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記",
+    "url": "https://www.vista.tw/blog/give-me-29-minutes-and-ill",
+    "date": "2025-10-31",
+    "creator": "vista",
+    "stations": [
+      "validate",
+      "model"
+    ],
+    "roles": [
+      "founder",
+      "freelancer"
+    ],
+    "takeaway": "Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "entrepreneurs-business-thinking-and-product-thinking-1",
+    "kind": "article",
+    "title": "創業家的商業思維與產品思維：重視超級用戶，還要細分壟斷",
+    "url": "https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1",
+    "date": "2025-10-26",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "validate"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "創業先服務超級用戶，再從細分市場做出壟斷，別急著顛覆世界，先改善自己的產品。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "do-you-want-to-build-a",
+    "kind": "article",
+    "title": "你想打造個人品牌嗎？可以從經營部落格開始",
+    "url": "https://www.vista.tw/blog/do-you-want-to-build-a",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "經營部落格能擁有自己作主的陣地，不受社群演算法左右，適合長期累積個人品牌。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "find-your-keywords-use-ai-to",
+    "kind": "article",
+    "title": "找到你的關鍵字：用 AI 打磨個人品牌的核心元素",
+    "url": "https://www.vista.tw/blog/find-your-keywords-use-ai-to",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "employee"
+    ],
+    "takeaway": "把關鍵字當成自我座標，借 AI 盤點，找出別人想到你時會聯想到的詞。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-use-of-the-vista-five-step",
+    "kind": "article",
+    "title": "活用 VISTA 五步驟個人定位法，幫助你立足 AI 時代",
+    "url": "https://www.vista.tw/blog/make-use-of-the-vista-five-step",
+    "date": "2025-10-24",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "用 VISTA 五步驟盤點自己並定位，在 AI 浪潮裡找到不被取代的立足點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-the-core-elements-of-personal",
+    "kind": "article",
+    "title": "掌握個人品牌的核心要素：從真實到價值，打造你的影響力藍圖",
+    "url": "https://www.vista.tw/blog/master-the-core-elements-of-personal",
+    "date": "2025-09-27",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "個人品牌從真實出發，再延伸到情感連結、價值輸出與社群連結，逐步放大影響力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "from-book-promotion-to-building-an",
+    "kind": "article",
+    "title": "從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷",
+    "url": "https://www.vista.tw/blog/from-book-promotion-to-building-an",
+    "date": "2025-07-29",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "從新書到鐵粉生態圈，用內容吸引、免費資源收名單、再導向付費產品的漏斗做法。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "dan-koe-how-to-build-a-one-person",
+    "kind": "article",
+    "title": "Dan Koe：打造一人公司商業模式，如何把自己產品化？",
+    "url": "https://www.vista.tw/blog/dan-koe-how-to-build-a-one-person",
+    "date": "2025-03-28",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "一人公司的關鍵是把自己產品化，從賣時間走向以內容與數位產品賺取收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-start-an-online-business",
+    "kind": "article",
+    "title": "線上賺錢方法 10 種：一個人網路創業，用最少精力、最低成本起步的實戰指南",
+    "url": "https://www.vista.tw/blog/how-to-start-an-online-business",
+    "date": "2025-02-22",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "十種低成本的線上賺錢方式，用最少精力與資金起步，並以真實案例比較各自門檻。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-look-at-the-loneliness-economy",
+    "kind": "article",
+    "title": "我看「孤獨經濟」：如何從孤獨感中挖掘商機",
+    "url": "https://www.vista.tw/blog/i-look-at-the-loneliness-economy",
+    "date": "2025-01-22",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "孤獨感催生代客探監與出租家人等服務，從情感缺口裡找小而具體的市場機會。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "earning-3-million-a-year-lets",
+    "kind": "article",
+    "title": "年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國",
+    "url": "https://www.vista.tw/blog/earning-3-million-a-year-lets",
+    "date": "2024-08-25",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "Stratechery 靠每日深度分析與付費訂閱，示範一個人的寫作如何做成訂閱事業。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "create-a-portal-to-the-online",
+    "kind": "article",
+    "title": "打造通往網路世界的門戶，從慎選網域名稱開始",
+    "url": "https://www.vista.tw/blog/create-a-portal-to-the-online",
+    "date": "2024-06-06",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "網域名稱是個人品牌的長期資產，選簡短好記並呼應專業主題，才方便被記住。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-monetize-knowledge-five-suggestions",
+    "kind": "article",
+    "title": "知識變現之道：給職場人士的五個建議",
+    "url": "https://www.vista.tw/blog/how-to-monetize-knowledge-five-suggestions",
+    "date": "2024-04-08",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "知識變現先定專業領域與目標受眾，再把內容轉成產品與服務並搭配行銷策略。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-the-business-model-blueprint-to",
+    "kind": "article",
+    "title": "活用商業模式藍圖，打造你的個人品牌",
+    "url": "https://www.vista.tw/blog/use-the-business-model-blueprint-to",
+    "date": "2024-04-03",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "用商業模式藍圖九個要素檢視個人品牌，客群、價值主張、通路與收入來源缺一不可。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reading-outpost-webmaster-waki-shares-his",
+    "kind": "article",
+    "title": "「閱讀前哨站」站長瓦基分享自媒體創業經驗",
+    "url": "https://www.vista.tw/blog/reading-outpost-webmaster-waki-shares-his",
+    "date": "2023-07-29",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "工程師從部落格發展斜槓，逐步走向全職自媒體創業，並靠高效輸入輸出支撐產量。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-starting-a-business-from",
+    "kind": "article",
+    "title": "我看《從０創業：如何讓經驗、知識變黃金》：結合獨特的經驗與資源，開創知識差距的生意",
+    "url": "https://www.vista.tw/blog/i-read-starting-a-business-from",
+    "date": "2023-06-26",
+    "creator": "vista",
+    "stations": [
+      "validate",
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "從零創業法用低成本、低風險的方式，把既有經驗與知識變成不靠資金人脈的生意。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "work-and-life-home-lecture-listening",
+    "kind": "article",
+    "title": "「工作生活家講座」聽講心得：于為暢分享創業經驗，鼓勵大家來開一間一人公司",
+    "url": "https://www.vista.tw/blog/work-and-life-home-lecture-listening",
+    "date": "2023-06-26",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "于為暢分享開一人公司的創業思維與路線，小而美的事業不必急著擴編人力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "you-can-be-more-than-just",
+    "kind": "article",
+    "title": "《你可以不只是上班族》主題講座：27天變身成功複業家",
+    "url": "https://www.vista.tw/blog/you-can-be-more-than-just",
+    "date": "2023-06-26",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "validate"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "下班後發展複業，用流程優化把點子變成產品或服務，逐步長出多重收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "eight-keys-to-marketing-to-promote",
+    "kind": "article",
+    "title": "市場行銷八關鍵，推動創業路途",
+    "url": "https://www.vista.tw/blog/eight-keys-to-marketing-to-promote",
+    "date": "2022-12-05",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "mindset"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "創業者行銷八關鍵，包括先確認熱情、建立可重複的流程，並加入創業社群彼此問責。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-how-to-design",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何設計有效的行動呼籲",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-how-to-design",
+    "date": "2022-01-19",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "行動呼籲要明確指出下一步，並用橫幅、按鈕與文案抓住注意，讓受眾願意行動。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-how-to-build",
+    "kind": "article",
+    "title": "《Vista的小聲音》：沒有強項，要如何打造個人品牌",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-how-to-build",
+    "date": "2022-01-07",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "沒有強項也能做個人品牌，從興趣、經驗與觀點切入，先累積再找到定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-why-publish-an",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：為何要發行電子報",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-why-publish-an",
+    "date": "2021-08-15",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "親身每日發行兩份電子報的心得，談為何值得長期經營自己的訂閱名單。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vestal-cocoon-diary-breaking-the-game",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：單點破局",
+    "url": "https://www.vista.tw/blog/vestal-cocoon-diary-breaking-the-game",
+    "date": "2021-08-04",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "接案前先盤點技能、資源與人脈，再選一群特定族群的問題來解決並合理收費。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-internet-celebrity-products-beauty",
+    "kind": "article",
+    "title": "我讀《網紅產品，紅顏易老》：從三隻松鼠的興衰，思考企業經營的戰略轉折點",
+    "url": "https://www.vista.tw/blog/i-read-internet-celebrity-products-beauty",
+    "date": "2021-01-16",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "網紅品牌營收高速成長卻利潤下滑，三隻松鼠案例提醒創業者留意流量紅利後的轉折點。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "krenz-talks-about-personal-business-model",
+    "kind": "article",
+    "title": "Krenz談個人商業模式設計：發揮客家精神，打造成功飛輪",
+    "url": "https://www.vista.tw/blog/krenz-talks-about-personal-business-model",
+    "date": "2021-01-06",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "個人商業模式要像飛輪，持續推動小循環累積動能，而不是靠一次爆發。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "sister-kathy-talks-about-building-a",
+    "kind": "article",
+    "title": "凱西姊姊談「打造個人商業模式」：如何建立關鍵活動與維繫顧客關係",
+    "url": "https://www.vista.tw/blog/sister-kathy-talks-about-building-a",
+    "date": "2020-12-12",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "設計個人商業模式時，把關鍵活動與顧客關係寫清楚，讓日常行動對準收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-adults-weekend-entrepreneurship",
+    "kind": "article",
+    "title": "《大人的周末創業》推薦序：活用網路媒體經驗，開創我的斜槓事業！",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-adults-weekend-entrepreneurship",
+    "date": "2020-08-31",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "保有正職，用週末活用既有經驗、人脈與興趣小步試做，上軌道再決定是否離職。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "thoughts-and-challenges-of-starting-a",
+    "kind": "article",
+    "title": "《一人公司起步的思維與挑戰》推薦序：「一人公司」心法",
+    "url": "https://www.vista.tw/blog/thoughts-and-challenges-of-starting-a",
+    "date": "2020-06-01",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "一人公司強調小而美與自主，先用一人之力做出可持續的事業，再談要不要擴張。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "self-home-entrepreneurship-bible-teaches-you-to",
+    "kind": "article",
+    "title": "《自宅創業聖經》教您開拓多元的收入來源：盤點資源，做自己喜歡和對人有幫助的事情",
+    "url": "https://www.vista.tw/blog/self-home-entrepreneurship-bible-teaches-you-to",
+    "date": "2020-05-27",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "用九宮格盤點收入來源，發展多個 Cash Point，降低單一收入的風險。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-do-startups-seek-media-exposure",
+    "kind": "article",
+    "title": "新創公司如何尋求媒體曝光？請做好這些準備",
+    "url": "https://www.vista.tw/blog/how-do-startups-seek-media-exposure",
+    "date": "2020-05-02",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "新創找媒體曝光前先備妥新聞素材與明確請求，並尊重分際，別只丟連結要人幫忙。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "learn-management-from-tsutaya-bookstore-pay",
+    "kind": "article",
+    "title": "向蔦屋書店學經營：重視留存，為超級用戶提供價值與地位",
+    "url": "https://www.vista.tw/blog/learn-management-from-tsutaya-bookstore-pay",
+    "date": "2020-05-02",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "model"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "蔦屋書店賣的是生活風格而非書，重視留存並給超級用戶價值與地位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "stop-developing-apps-it-seems-you",
+    "kind": "article",
+    "title": "別開發App了，上網賣T恤好像賺得比較快",
+    "url": "https://www.vista.tw/blog/stop-developing-apps-it-seems-you",
+    "date": "2020-05-02",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "founder",
+      "freelancer"
+    ],
+    "takeaway": "三天內一則推文帶來 21 筆訂單，示範用極小成本先試賣驗證需求。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-build-a-personal-brand",
+    "kind": "article",
+    "title": "如何打造個人品牌？請以終為始，從盤點資源與精準定位開始",
+    "url": "https://www.vista.tw/blog/how-to-build-a-personal-brand",
+    "date": "2020-04-29",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "打造個人品牌以終為始：先盤點興趣專長與資源，再精準定位想被記住的樣子。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "what-is-the-subscription-economy-create-1",
+    "kind": "article",
+    "title": "何謂「訂閱經濟」？打造最強的商業模式，從價格的競逐轉為體驗的提昇",
+    "url": "https://www.vista.tw/blog/what-is-the-subscription-economy-create-1",
+    "date": "2020-04-26",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "訂閱經濟把競爭從價格轉向體驗，個人與品牌都能用月費方案換取穩定關係與收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "one-persons-profit-model-reading-club",
+    "kind": "article",
+    "title": "《一個人的獲利模式》讀書會：打造獨特的價值主張",
+    "url": "https://www.vista.tw/blog/one-persons-profit-model-reading-club",
+    "date": "2020-04-25",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "用個人商業模式圖盤點自己，找出獨特價值主張，再決定未來要走的路。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "94-let-customers-see-funny-current",
+    "kind": "article",
+    "title": "94要讓客戶看到：搞笑時事哏圖，讓你追流行兼吸引人流",
+    "url": "https://www.vista.tw/blog/94-let-customers-see-funny-current",
+    "date": "2020-03-04",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "借時事哏圖蹭流量，一則貼文能同時掃到不同族群，還會引來他人互動形成流量循環。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "taiwan-growth-hacker-annual-conference-2019-1",
+    "kind": "article",
+    "title": "2019年臺灣成長駭客年會：曾友志分享活用數據經營客戶，從目標驅動開始設定套路",
+    "url": "https://www.vista.tw/blog/taiwan-growth-hacker-annual-conference-2019-1",
+    "date": "2019-12-26",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "validate"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "先用數據找出產品優點，如新用戶造訪七次以上留存近九成，再設定追蹤指標。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "practitioners-forum-lets-move-towards-the",
+    "kind": "article",
+    "title": "修煉者論壇：一起朝著偉大的航道前進吧",
+    "url": "https://www.vista.tw/blog/practitioners-forum-lets-move-towards-the",
+    "date": "2019-12-21",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "brand"
+    ],
+    "roles": [
+      "founder",
+      "expert"
+    ],
+    "takeaway": "三位創辦人談創業修煉：持續輸出、凝聚群眾與募資實戰，創業九死一生也不輕言放棄。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-paid-content-subscription-summit-you",
+    "kind": "article",
+    "title": "知識付費內容訂閱小峰會：游舒帆談從事知識付費服務的五個感悟",
+    "url": "https://www.vista.tw/blog/knowledge-paid-content-subscription-summit-you",
+    "date": "2019-12-20",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "知識付費的學習者約八成是初學者、兩成是資深者，可先選定介於兩者之間的定位切入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "fitness-netflix-sells-happiness-peloton-hopes",
+    "kind": "article",
+    "title": "「健身界Netflix」販賣幸福：Peloton希望打造偉大的消費產品",
+    "url": "https://www.vista.tw/blog/fitness-netflix-sells-happiness-peloton-hopes",
+    "date": "2019-11-10",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "Peloton 賣設備再收月費，把硬體變成會員體驗的訂閱，是看懂訂閱經濟的案例。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lessons-from-the-course-building-customer",
+    "kind": "article",
+    "title": "「建立客戶心關係」課程心得：發揮耐心、同理心和平等心，營造顧客服務體驗",
+    "url": "https://www.vista.tw/blog/lessons-from-the-course-building-customer",
+    "date": "2019-09-11",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "了解顧客需求要有耐心、同理心與平等心，並傾聽抱怨背後的關鍵，營造服務體驗旅程。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "illustrated-business-model-training-workshop-course",
+    "kind": "article",
+    "title": "「圖解商業模式練功坊」課程心得：動手實作練習，研磨商業價值",
+    "url": "https://www.vista.tw/blog/illustrated-business-model-training-workshop-course",
+    "date": "2019-09-08",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "founder",
+      "freelancer"
+    ],
+    "takeaway": "商業模式畫布之外，可用圖解商業模式法先想清楚為誰而做，再動手畫圖釐清經營邏輯。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "knowledge-man-aviation-club-ep2-listening-experience",
+    "kind": "article",
+    "title": "【知識人航空俱樂部 EP.2】聽講心得：從米果文化到喜馬拉雅FM，他們如何打造迷人的音頻內容產品？",
+    "url": "https://www.vista.tw/blog/knowledge-man-aviation-club-ep2-listening-experience",
+    "date": "2019-08-17",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "拆解 MCN 的內容生產流程，以及喜馬拉雅 FM 做音頻知識付費的商業邏輯。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "personal-brand-alchemy-from-0-1-course",
+    "kind": "article",
+    "title": "「從0-1的個人品牌鍊金術」課程心得：搶佔顧客心智，成為市場的第一名",
+    "url": "https://www.vista.tw/blog/personal-brand-alchemy-from-0-1-course",
+    "date": "2019-07-14",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "個人品牌的重點不在自己，而是你扮演的角色與他人眼中的你，需要刻意設計定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-turn-a-sales-page",
+    "kind": "article",
+    "title": "如何讓銷售頁變成印鈔機？從「設定目標」和「行動呼籲」開始",
+    "url": "https://www.vista.tw/blog/how-to-turn-a-sales-page",
+    "date": "2019-06-22",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "銷售頁的唯一使命是轉換，設計前先定明確目標，並放上獨特的行動呼籲。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "profitable-formula-for-starting-a-course",
+    "kind": "article",
+    "title": "「開課獲利方程式」課程心得：掌握這五點，招生不再是難事",
+    "url": "https://www.vista.tw/blog/profitable-formula-for-starting-a-course",
+    "date": "2019-06-19",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "開課招生先想清楚定位、受眾、訂價、行銷與心態，定位可從縮小範圍開始。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "grasping-new-business-opportunities-in-the",
+    "kind": "article",
+    "title": "「掌握快速成長的訂閱經濟新商機：臺灣實戰X世界趨勢」聽講心得：打造一個以顧客為核心的商業模式",
+    "url": "https://www.vista.tw/blog/grasping-new-business-opportunities-in-the",
+    "date": "2019-06-14",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "訂閱經濟的重點是從賣產品轉為經營長期顧客關係，用體驗而非廣告傳達產品價值。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "what-is-the-subscription-economy-create",
+    "kind": "article",
+    "title": "什麼是「訂閱經濟」？打造最強的商業模式，從價格的競逐轉為體驗的提昇",
+    "url": "https://www.vista.tw/blog/what-is-the-subscription-economy-create",
+    "date": "2019-06-14",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "訂閱制讓創作者與企業靠定期付費取得穩定收入，從價格競爭轉向體驗提升。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "self-improvement-of-knowledge-workers-how-to-1",
+    "kind": "article",
+    "title": "知識工作者的自我精進：如何從線下講師，成為線上的知識網紅？（下）",
+    "url": "https://www.vista.tw/blog/self-improvement-of-knowledge-workers-how-to-1",
+    "date": "2019-06-07",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "訂閱服務能提高常態收入占比、降低通路依賴，個人商業模式可分賣一次與賣多次。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "self-improvement-of-knowledge-workers-how-to",
+    "kind": "article",
+    "title": "知識工作者的自我精進：如何從線下講師，成為線上的知識網紅？（上）",
+    "url": "https://www.vista.tw/blog/self-improvement-of-knowledge-workers-how-to",
+    "date": "2019-06-06",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "mindset"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "從線下講師轉線上，先輕裝上路、敏捷試做，用訂閱換取穩定收入與時間自主。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-lean-entrepreneurship-use",
+    "kind": "article",
+    "title": "《精實創業：用小實驗玩出大事業》推薦序：挽起袖子動手做！",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use",
+    "date": "2019-05-19",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "founder",
+      "employee"
+    ],
+    "takeaway": "精實創業的核心是小實驗與軸轉，Instagram 等案例都靠快速改方向找到出路。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "how-to-build-your-own-business",
+    "kind": "article",
+    "title": "如何打造自己的商業模式？",
+    "url": "https://www.vista.tw/blog/how-to-build-your-own-business",
+    "date": "2019-05-11",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "employee"
+    ],
+    "takeaway": "用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "why-customers-will-pay-good-professionalism",
+    "kind": "article",
+    "title": "《為什麼客戶會買單：好的專業不用賣！讓顧客自己捧錢上門的7個秘密》推薦序：促進訂單轉化，從關注顧客體驗旅程開始",
+    "url": "https://www.vista.tw/blog/why-customers-will-pay-good-professionalism",
+    "date": "2019-05-01",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "專業服務不必硬賣，關注顧客決策與體驗旅程的每個環節，找出提高成交的細節。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "there-are-five-things-that-must",
+    "kind": "article",
+    "title": "新創品牌成功背後必做的五個功課，您做了哪幾個？",
+    "url": "https://www.vista.tw/blog/there-are-five-things-that-must",
+    "date": "2019-04-29",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "新創品牌預算有限時先做五件事：盤點資源、鎖定受眾、價值主張、內容策略與社群。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "five-key-steps-to-building-a",
+    "kind": "article",
+    "title": "打造個人品牌的五個關鍵步驟：從盤點資源、設定目標受眾與市場區隔開始",
+    "url": "https://www.vista.tw/blog/five-key-steps-to-building-a",
+    "date": "2019-04-25",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "個人品牌五步驟：盤點強項、設定受眾與區隔、淬煉價值主張、規劃內容策略、經營社群。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "email-marketing-automation-course-experience-the",
+    "kind": "article",
+    "title": "「Email行銷自動化」課程心得：追求變現，從寫出吸睛的文案開始",
+    "url": "https://www.vista.tw/blog/email-marketing-automation-course-experience-the",
+    "date": "2019-04-21",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "做 Email 行銷自動化前，先想客群需求再設計銷售頁，用自動化流程替名單變現。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-the-era-of-1",
+    "kind": "article",
+    "title": "《快成長時代》推薦序：讓創業少走點冤枉路",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-era-of-1",
+    "date": "2019-03-22",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "創業除了做出最小可行產品，還要快速把產品丟進市場，並用方法檢驗商業模式是否可行。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "thoughts-from-participating-in-the-local",
+    "kind": "article",
+    "title": "參加「地方創生x在地創業」論壇有感：找回在地認同，熱血永續經營",
+    "url": "https://www.vista.tw/blog/thoughts-from-participating-in-the-local",
+    "date": "2019-03-09",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "地方創生以產地人三位一體為核心，日本里山十帖靠創造體驗讓平凡旅館成為目的地。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reading-and-listening-experience-of-lightning",
+    "kind": "article",
+    "title": "《閃電式開發》閱讀與聽講心得：強化解決問題的能力，方能站在風口上贏得市場",
+    "url": "https://www.vista.tw/blog/reading-and-listening-experience-of-lightning",
+    "date": "2019-02-25",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "創業機會常藏在別人看不上的點子裡，成長模型也該先重視留存，再談獲客。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watch-self-traffic-life-creating-a",
+    "kind": "article",
+    "title": "我看《自流量生活》：打造獨特銷售主張，比賣東西更重要",
+    "url": "https://www.vista.tw/blog/i-watch-self-traffic-life-creating-a",
+    "date": "2019-02-07",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "找小眾市場可從熱情、受眾、問題與產品四個 P 出發，再分析需求與競爭對手。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "want-to-become-a-freelance-worker",
+    "kind": "article",
+    "title": "想要成為自由工作者嗎？先來看看《離開公司，我過得還不錯》",
+    "url": "https://www.vista.tw/blog/want-to-become-a-freelance-worker",
+    "date": "2019-02-03",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "自由工作是一種選擇權，從被雇用的時間限制取回人生，找出自己的慢速球並能賺到錢。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watched-dreams-come-true-awakening",
+    "kind": "article",
+    "title": "我看《夢想成真！喚醒你的手作魂：從興趣到販售的必作事項100》：用內容幫您的品牌加值",
+    "url": "https://www.vista.tw/blog/i-watched-dreams-come-true-awakening",
+    "date": "2019-02-01",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "手作變生意要先鎖定目標客群，品牌名稱與文案配套思考，再用內容替品牌加值。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "be-prepared-in-advance-to-make",
+    "kind": "article",
+    "title": "預先做好準備，讓您的電梯簡報更迷人",
+    "url": "https://www.vista.tw/blog/be-prepared-in-advance-to-make",
+    "date": "2019-01-21",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "電梯簡報重點是簡要、解題、再見，用一句話講出最重要的構想並促成下次會面。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "li-baifeng-talks-about-audio-and",
+    "kind": "article",
+    "title": "李柏鋒談影音創作：部落客要善用優勢，從文字創作者轉型為口語創作者",
+    "url": "https://www.vista.tw/blog/li-baifeng-talks-about-audio-and",
+    "date": "2018-12-25",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "文字創作者轉做口語影音內容，是因為影音的變現效率更高，且不必從零開始。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "2018-taiwan-growth-hacker-annual-conference",
+    "kind": "article",
+    "title": "2018年臺灣成長駭客年會：范冰談成長駭客，追求用戶增長也是認知提升的過程",
+    "url": "https://www.vista.tw/blog/2018-taiwan-growth-hacker-annual-conference",
+    "date": "2018-12-20",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "初創公司的用戶增長也是認知提升的過程，范冰用內容教育市場再導流變現。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "taiwan-growth-hacker-annual-conference-2018",
+    "kind": "article",
+    "title": "2018年臺灣成長駭客年會：郭家齊復盤創業歷程，透過數據與廣告驅動電商成長",
+    "url": "https://www.vista.tw/blog/taiwan-growth-hacker-annual-conference-2018",
+    "date": "2018-12-20",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "創業家兄弟做過二十個網路服務才靠團購翻身，復盤如何用數據與廣告驅動電商成長。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "2018-line-summit-participation-experience-a",
+    "kind": "article",
+    "title": "「2018年LINE@高峰會」參加心得：淺談得來素與海鮮王的用戶經營心法和內容策略",
+    "url": "https://www.vista.tw/blog/2018-line-summit-participation-experience-a",
+    "date": "2018-12-06",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "LINE@ 有兩種打法：得來素每週一軟文兩銷售文，海鮮王每日多篇推播。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "unraveling-the-mystery-of-tsutaya-reading",
+    "kind": "article",
+    "title": "《解謎蔦屋》讀書會：從蔦屋書店學用戶經營",
+    "url": "https://www.vista.tw/blog/unraveling-the-mystery-of-tsutaya-reading",
+    "date": "2018-12-06",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "蔦屋書店把書當作接觸點，以策展與體驗向目標客群提案，是用戶經營的實境案例。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "business-thinking-of-professional-lecturers-sharing",
+    "kind": "article",
+    "title": "「職業講師的商業思維」分享會：擁抱豐盛的願景，從整理、行動與展望開始",
+    "url": "https://www.vista.tw/blog/business-thinking-of-professional-lecturers-sharing",
+    "date": "2018-10-22",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "講師年終回顧：打造系列性知識、拓展產品線並經營自媒體，才能改變營收結構。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "entrepreneurship-of-style-flower-shop-re-understanding",
+    "kind": "article",
+    "title": "風格花店創業學：從GEKIHANA花店與一隅有花兩位創辦人的對話，重新理解營運數字與商業模式",
+    "url": "https://www.vista.tw/blog/entrepreneurship-of-style-flower-shop-re-understanding",
+    "date": "2018-05-27",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "看懂毛利與邊際貢獻比只拚營收重要，訂閱花店靠信任與細膩體驗細水長流。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-key-to-success-of-subscription-based",
+    "kind": "article",
+    "title": "「訂閱制服務」的成功關鍵：有效維繫和用戶的長久關係",
+    "url": "https://www.vista.tw/blog/the-key-to-success-of-subscription-based",
+    "date": "2018-03-22",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "訂閱制成敗取決於使用頻率與口碑，要先問用戶是否天天需要這些內容。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-do-professional-lecturers-create-a",
+    "kind": "article",
+    "title": "專業講師如何打造獲利模式？鄭雲龍老師分享靠內容行銷賺錢的五大關鍵步驟",
+    "url": "https://www.vista.tw/blog/how-do-professional-lecturers-create-a",
+    "date": "2018-03-09",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "講師可撥出約三成時間經營站內自媒體累積知識，其餘七成留給授課與活動以兼顧收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-building-popular-jukeli",
+    "kind": "article",
+    "title": "《打造爆紅集客力》推薦序：做出客戶真正想要的產品和服務",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-building-popular-jukeli",
+    "date": "2018-02-18",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "產品開發分三階段：做出人們想要的東西、推給想要的人、再讓公司成長。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-age-of-value-propositions-the",
+    "kind": "article",
+    "title": "《價值主張年代》：商業模式與價值主張的加乘",
+    "url": "https://www.vista.tw/blog/the-age-of-value-propositions-the",
+    "date": "2018-02-17",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "商業模式描述公司如何創造與傳遞價值，價值主張要與商業模式互相加乘。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "point-economy-the-revolution-in-life",
+    "kind": "article",
+    "title": "點數經濟：「隨經濟」時代引爆的生活消費革命",
+    "url": "https://www.vista.tw/blog/point-economy-the-revolution-in-life",
+    "date": "2018-02-16",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "獲取新客戶的成本是服務舊客戶的五到二十五倍，點數等忠誠度計畫值得投資。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pressplays-attack-from-a-learning-platform",
+    "kind": "article",
+    "title": "PressPlay的進擊：從碎片化時代的學習平臺，到粉絲經濟的品牌推手",
+    "url": "https://www.vista.tw/blog/pressplays-attack-from-a-learning-platform",
+    "date": "2018-02-09",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "PressPlay 定位為碎片化時代的學習推手，替創作者經營粉絲經濟與訂閱收入。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-write-copy-for-a",
+    "kind": "article",
+    "title": "銷售頁的文案該如何撰寫？以《內容力：打造品牌的超能力》線上課程為例",
+    "url": "https://www.vista.tw/blog/how-to-write-copy-for-a",
+    "date": "2018-01-13",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "寫銷售頁文案前，先填完學習者、立場、先備知識、問題、收穫與延伸服務六個格子。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "2017-taiwan-growth-hacker-annual-conference-4",
+    "kind": "article",
+    "title": "2017年臺灣成長駭客年會：臺灣募資金額最高的線上課程，是如何煉成的？",
+    "url": "https://www.vista.tw/blog/2017-taiwan-growth-hacker-annual-conference-4",
+    "date": "2017-12-16",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "兩千萬課程集資上線首日只賣出一套，揭露線上課程募資過程的曲折與小撇步。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-monetization-a-brief-discussion-on",
+    "kind": "article",
+    "title": "內容變現：淺談部落格寫作的商業模式與心態",
+    "url": "https://www.vista.tw/blog/content-monetization-a-brief-discussion-on",
+    "date": "2017-12-09",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "部落客變現有三條路：顯示型廣告、廠商主動邀約與商業合作案，也可由寫作導向接案。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "content-operations-lesson-3-for-startup",
+    "kind": "article",
+    "title": "給新創團隊的內容營運課之三：盤點資源與置入行動呼籲",
+    "url": "https://www.vista.tw/blog/content-operations-lesson-3-for-startup",
+    "date": "2017-10-28",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "行銷文案要實事求是也要感動人心，穿上對方的鞋子，並置入明確的行動呼籲。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "one-of-the-content-operation-lessons",
+    "kind": "article",
+    "title": "給新創團隊的內容營運課之一：選擇受眾與內容策略",
+    "url": "https://www.vista.tw/blog/one-of-the-content-operation-lessons",
+    "date": "2017-10-27",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "內容營運先決定寫給誰看，鎖定潛在受眾再設計內容，比想被所有人看到更有效。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "three-things-the-haidilao-hot-pot",
+    "kind": "article",
+    "title": "海底撈火鍋危機公關教我的三件事：負責、檢討與改進",
+    "url": "https://www.vista.tw/blog/three-things-the-haidilao-hot-pot",
+    "date": "2017-08-29",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "餐廳爆發衛生危機時，海底撈以負責、檢討與改進三步驟大事化小，可作危機處理參考。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "when-red-bean-cake-meets-social",
+    "kind": "article",
+    "title": "當紅豆餅遇上社群行銷：小商家如何借助Facebook、LINE@做宣傳",
+    "url": "https://www.vista.tw/blog/when-red-bean-cake-meets-social",
+    "date": "2017-07-23",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "Facebook 粉專用來觸及陌生人，LINE@ 用來穩固舊客，兩者活動要分工。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "things-to-know-before-startup-teams",
+    "kind": "article",
+    "title": "新創團隊尋求媒體曝光之前的二三事",
+    "url": "https://www.vista.tw/blog/things-to-know-before-startup-teams",
+    "date": "2017-07-15",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "尋求媒體曝光前先備好新聞稿與素材，並能用一句話說清楚產品，再以故事包裝。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "deciphering-the-quick-production-power-of",
+    "kind": "article",
+    "title": "解密「PPT快製力」：不靠粉絲和廣告，如何賣出1600份線上課程",
+    "url": "https://www.vista.tw/blog/deciphering-the-quick-production-power-of",
+    "date": "2017-07-08",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "蕭立群推掉當月邀課專心製作，在幾乎沒有粉絲與廣告下一個月賣出一千六百份線上課程。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "there-is-no-one-in-our",
+    "kind": "article",
+    "title": "《我們辦公室沒有人！管理大解放，自由工作團隊如何創造更高績效》：善用雲端服務，以信任管理團隊",
+    "url": "https://www.vista.tw/blog/there-is-no-one-in-our",
+    "date": "2015-03-31",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "遠端團隊管理從信任出發，善用雲端服務與散居各地的員工建立工作默契。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "strong-story-founder-story-entrepreneur-forum-seminar-watering",
+    "kind": "article",
+    "title": "「Strong Story 始創故事」創業家論壇研討會：用熱血澆灌創業夢",
+    "url": "https://www.vista.tw/blog/strong-story-founder-story-entrepreneur-forum-seminar-watering",
+    "date": "2015-03-27",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "mindset"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "遊戲創業者談募資：備妥商業計畫書、多出席活動曝光，並找尊重團隊文化的投資者。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-PTDOvBXqcr8",
+    "kind": "video",
+    "title": "S3EP5.一人公司好好玩（ft. 斜槓工作者鄭緯筌Vista）",
+    "url": "https://www.youtube.com/watch?v=PTDOvBXqcr8",
+    "date": "2023-06-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "一人公司門檻低，不必大資本與辦公室，一個人也能靠多重身分做生意。",
+    "featured": true,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "半熟大人身心地圖"
+  },
+  {
+    "id": "yt-WxOfTRtErZU",
+    "kind": "video",
+    "title": "如何把寫作變成職業？從文案、AI 到個人品牌的完整思考 ft. Vista 鄭緯筌｜一人商業學院 EP3",
+    "url": "https://www.youtube.com/watch?v=WxOfTRtErZU",
+    "date": "2026-07-07",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "把寫作變成職業，先想清楚個人定位，再用文案帶出商業轉化。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "一人商業學院"
+  },
+  {
+    "id": "yt-pSY2Sed5S6k",
+    "kind": "video",
+    "title": "要怎麼用興趣來創業？斜槓超展開的寫作職人路 ft 寫作教練Vista｜波莉的斜槓路#49",
+    "url": "https://www.youtube.com/watch?v=pSY2Sed5S6k",
+    "date": "2021-11-08",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "knowledge"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "從興趣出發創業，談把寫作一步步走成斜槓職涯的親身經驗。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "波莉的自主生活"
+  },
+  {
+    "id": "yt-JCDC_B2uewo",
+    "kind": "video",
+    "title": "【EMS創業創新線上演講】鄭緯筌校友分享「內容感動行銷：幫你的商品、服務說個好故事」",
+    "url": "https://www.youtube.com/watch?v=JCDC_B2uewo",
+    "date": "2020-11-18",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用內容感動行銷替商品與服務說好故事，吸引顧客並促成購買。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "臺大EMS臺大跨領域整合與創新高階主管碩士在職專班"
+  },
+  {
+    "id": "yt-EHf8ztPZ5MI",
+    "kind": "video",
+    "title": "'18.09.14【財經起床號】「內容駭客」創辦人鄭緯筌談《你可以不只是上班族》",
+    "url": "https://www.youtube.com/watch?v=EHf8ztPZ5MI",
+    "date": "2018-09-14",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "takeaway": "談《你可以不只是上班族》，從單一職務走向多元收入的工作觀。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "九八新聞台"
+  },
+  {
+    "id": "yt-e8GMHYmEo-0",
+    "kind": "video",
+    "title": "【小書店的大聲音：如何用數位行銷打造書店品牌 】feat.鄭緯筌（世新大學新聞學系兼任講師／臺灣電子商務暨創業聯誼會共同創辦人）",
+    "url": "https://www.youtube.com/watch?v=e8GMHYmEo-0",
+    "date": "2025-12-31",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "小書店用數位行銷建立品牌識別，發揮自己的經營特色。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "台灣獨立書店文化協會"
+  },
+  {
+    "id": "yt-1HmMqkwp3v0",
+    "kind": "video",
+    "title": "2024中租中小企業講堂：#生成式AI 的行銷應用與商機 by 鄭緯筌",
+    "url": "https://www.youtube.com/watch?v=1HmMqkwp3v0",
+    "date": "2024-11-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "中小企業如何把生成式 AI 用在行銷，找到新的商機。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "知新聞"
+  },
+  {
+    "id": "yt-yIfFQXIWtt4",
+    "kind": "video",
+    "title": "ep.18【V大漫談】深度分享自媒體與社群經營，FB社團暴增粉真實故事不私藏－Vista 鄭緯筌 (張馬力漫談 Mary Talks)",
+    "url": "https://www.youtube.com/watch?v=yIfFQXIWtt4",
+    "date": "2022-03-27",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "分享自媒體與社群經營的真實經驗，從起步契機談到持續創作。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "鍵盤張馬力"
+  },
+  {
+    "id": "yt--8KjMQSFUV8",
+    "kind": "video",
+    "title": "EP94｜鄭緯筌的跨領域學習心法：從電子工程到數位行銷的多變職涯｜職場冰淇淋",
+    "url": "https://www.youtube.com/watch?v=-8KjMQSFUV8",
+    "date": "2023-03-23",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "growth"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "從電子工程走到數位行銷，談跨領域學習怎麼累積成轉換跑道的本錢。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt-VSUDj20YeIc",
+    "kind": "video",
+    "title": "EP204｜不會寫程式如何打造個人品牌？鄭緯筌分享哪款 AI 工具讓你職場脫穎而出！",
+    "url": "https://www.youtube.com/watch?v=VSUDj20YeIc",
+    "date": "2025-04-24",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "ai"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "不會寫程式，也能用 AI 工具打造個人品牌、建立結帳系統並變現。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt--0Fi_MG__Pk",
+    "kind": "video",
+    "title": "【AI改變了你的客戶】專訪：鄭緯筌｜2026.08.26 飛碟早餐 唐湘龍時間》",
+    "url": "https://www.youtube.com/watch?v=-0Fi_MG__Pk",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "ai"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "客戶改問 AI 而不搜尋 Google 時，行銷策略也要跟著調整。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "飛碟聯播網"
+  },
+  {
+    "id": "yt-coM7n_BaTSY",
+    "kind": "video",
+    "title": "EP.287 為什麼出書，能讓你的人生直接升級？/Vista鄭緯筌",
+    "url": "https://www.youtube.com/watch?v=coM7n_BaTSY",
+    "date": "2025-12-21",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "出書讓作者身分成為個人品牌加速器，打開合作並累積信任。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "尼可 Nicolle"
+  },
+  {
+    "id": "yt-Al-dxVd8vfA",
+    "kind": "video",
+    "title": "《多維度講堂3.0 ep91直播》打造個人品牌，為人際關係加分",
+    "url": "https://www.youtube.com/watch?v=Al-dxVd8vfA",
+    "date": "2020-05-08",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "個人品牌人人都在無形中塑造，用日常言行累積他人對你的印象。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ISasg49be-Y",
+    "kind": "video",
+    "title": "Vista和Harlem對談：超成功鋼琴教室行銷大全",
+    "url": "https://www.youtube.com/watch?v=ISasg49be-Y",
+    "date": "2023-07-15",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "model"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "從日本鋼琴教室的品牌經營七戰略，學小型教室怎麼建立品牌。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-e3MYolOLGQ0",
+    "kind": "video",
+    "title": "AI 自由工作者生存指南",
+    "url": "https://www.youtube.com/watch?v=e3MYolOLGQ0",
+    "date": "2025-11-23",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "AI 讓市場水準拉平，自由工作者要重新定義自己的專業價值。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-EJOM6epyK58",
+    "kind": "video",
+    "title": "我在休息，訂單照樣進來：做數位商品的四件事",
+    "url": "https://www.youtube.com/watch?v=EJOM6epyK58",
+    "date": "2026-11-14",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "做數位商品的四件事：看需求、寫卡點、先實測、留出口。",
+    "featured": true,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-veh8BGRabMk",
+    "kind": "video",
+    "title": "多重興趣變現指南",
+    "url": "https://www.youtube.com/watch?v=veh8BGRabMk",
+    "date": "2026-01-17",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "多重興趣者可整合跨領域經驗，依 Dan Koe 的思路打造一人企業。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-mG004ojWOz0",
+    "kind": "video",
+    "title": "AI 時代別單打獨鬥：打造你的私人董事會",
+    "url": "https://www.youtube.com/watch?v=mG004ojWOz0",
+    "date": "2025-11-23",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "mindset"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "用私人董事會，找導師、教練與同伴一起做人生重大決策。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-nyln9EQJLYg",
+    "kind": "video",
+    "title": "什麼都會的人，為什麼選不出定位？不是不會選，是捨不得",
+    "url": "https://www.youtube.com/watch?v=nyln9EQJLYg",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "什麼都會的人選不出定位，卡點在捨不得，而不是不會選。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-vt5fnfUfr_o",
+    "kind": "video",
+    "title": "會感受卻講不清楚？把模糊的感受「翻譯」成客戶聽得懂的語言",
+    "url": "https://www.youtube.com/watch?v=vt5fnfUfr_o",
+    "date": "2026-07-20",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "把模糊的感受翻譯成客戶聽得懂的語言，讓服務價值被看見。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-wbxBRtS-L_E",
+    "kind": "video",
+    "title": "還在跟 AI 搶工作？學會帶 AI 同事，你才有被加薪與升職的資格",
+    "url": "https://www.youtube.com/watch?v=wbxBRtS-L_E",
+    "date": "2025-11-26",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "把 AI 當同事來帶而非工具，才有資格談加薪與升職。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-hvg0of47Nvc",
+    "kind": "video",
+    "title": "AI 內容自動化產線",
+    "url": "https://www.youtube.com/watch?v=hvg0of47Nvc",
+    "date": "2026-03-27",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "五層 AI 內容產線讓一篇文章發六個平臺，把十一小時縮到三十分鐘。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-rTNpPSNuRgg",
+    "kind": "video",
+    "title": "「個人品牌經營實戰」線上課程小教室：如何打造個人品牌？",
+    "url": "https://www.youtube.com/watch?v=rTNpPSNuRgg",
+    "date": "2020-04-29",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "個人品牌是活出自己想要的模樣，並附上可立即執行的做法。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ivTih1N-7iY",
+    "kind": "video",
+    "title": "Vista導讀《平台經濟模式》",
+    "url": "https://www.youtube.com/watch?v=ivTih1N-7iY",
+    "date": "2023-01-12",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "先搞懂平臺經濟的人流、商品流與金流邏輯，再談如何加入競爭。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-0jYUHDzET74",
+    "kind": "video",
+    "title": "Vista讀書會：《流量變現筆記》導讀",
+    "url": "https://www.youtube.com/watch?v=0jYUHDzET74",
+    "date": "2024-02-04",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "以《流量變現筆記》為例，談用社群內容打造品牌並變現。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-v6O31_cgjJk",
+    "kind": "video",
+    "title": "Vista讀書會：《從０創業：如何讓經驗、知識變黃金》",
+    "url": "https://www.youtube.com/watch?v=v6O31_cgjJk",
+    "date": "2019-03-31",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "knowledge"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "從 0 創業，把個人經驗與知識轉成可販售的價值。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-tPwjK348v3I",
+    "kind": "video",
+    "title": "如何成為一位成功的內容創作者",
+    "url": "https://www.youtube.com/watch?v=tPwjK348v3I",
+    "date": "2024-03-21",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "分享自媒體創作者脫穎而出的實證心法與持續經營方法。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-dtM7Jikq71E",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.38 如何讓商品暢銷又長銷",
+    "url": "https://www.youtube.com/watch?v=dtM7Jikq71E",
+    "date": "2022-02-07",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "從 POCKY 品牌經理的觀點，談商品如何暢銷又長銷。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-gnJTQkHKTV0",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.48 如何打造一個有吸引力的官方網站",
+    "url": "https://www.youtube.com/watch?v=gnJTQkHKTV0",
+    "date": "2022-02-17",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "官方網站不只放八股資訊，別只靠粉專，要經營自己的據點。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-k5uH9mErbHA",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.157 一人創業時代來臨 feat. AI 創業家 Isaac Wong，如何利用 AI 工具踏出致富第一步？",
+    "url": "https://www.youtube.com/watch?v=k5uH9mErbHA",
+    "date": "2025-03-20",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "founder",
+      "freelancer"
+    ],
+    "takeaway": "AI 一人創業家分享多次失敗的教訓，以及用 AI 工具起步的做法。",
+    "featured": true,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-pDky6KGd-y4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.142 如何華麗轉身當一個自由工作者 feat. 《不上班，每天工作3小時的自由生活》作者邱鈺玲",
+    "url": "https://www.youtube.com/watch?v=pDky6KGd-y4",
+    "date": "2024-01-23",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "從朝九晚六的上班族轉身自由工作者，談轉型的挑戰與經驗。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-45zRpUbcWTU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.141 如何透過讀書變現 feat. 《讀書變現的創作法則》作者弘丹",
+    "url": "https://www.youtube.com/watch?v=45zRpUbcWTU",
+    "date": "2024-01-23",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "弘丹談讀書變現，在自媒體時代維持高品質的內容產出。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-TD6ltdwhsVE",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.134 如何踏上數位遊牧的征程 feat. 《數位游牧：第一本幫助你擺脫辦公室的夢想生活指南》作者凱若",
+    "url": "https://www.youtube.com/watch?v=TD6ltdwhsVE",
+    "date": "2023-09-27",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "employee"
+    ],
+    "takeaway": "數位游牧者談擺脫辦公室，把工作、生活與旅行一起兼顧。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-T-4wqA32pdY",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.131 如何輕鬆架站，成為自媒體經營者 feat. 《用WordPress打造賺錢副業》作者網站帶路姬",
+    "url": "https://www.youtube.com/watch?v=T-4wqA32pdY",
+    "date": "2023-09-13",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "model"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "用 WordPress 自己架站，建立個人網站來發展賺錢副業。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-oY-tgawt0P4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.146 如何成功經營社群與流量變現 feat. 《流量變現筆記：超級個人IP時代，IG、抖音增粉的52個練習》作者冒牌生",
+    "url": "https://www.youtube.com/watch?v=oY-tgawt0P4",
+    "date": "2024-02-07",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "冒牌生談十年社群經驗，拆解增粉與流量變現的法則。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-VqGpJoi7dUQ",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.145 踏上從電競玩家到電商創業者的英雄旅程 feat. 《江大成電商創業筆記》作者江大成",
+    "url": "https://www.youtube.com/watch?v=VqGpJoi7dUQ",
+    "date": "2024-02-02",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "sales"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "從失業的電競玩家走上電商創業，談挑戰、轉折與成長歷程。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-SZvsjNZHToE",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.120 香港與英國創業實戰分享：如何以小搏大 feat. HDcourse 網上課程創辦人Ivan So",
+    "url": "https://www.youtube.com/watch?v=SZvsjNZHToE",
+    "date": "2023-07-10",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "growth"
+    ],
+    "roles": [
+      "founder"
+    ],
+    "takeaway": "連續創業家談香港與英國的創業實戰，以及如何以小搏大。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-BdCuialL1sc",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.119 如何透過聲音名片打造個人品牌 feat. 《創業時代》製作人林冠琳",
+    "url": "https://www.youtube.com/watch?v=BdCuialL1sc",
+    "date": "2023-07-06",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "Podcast 主持人談如何用聲音名片打造個人品牌，在餐廳創業中找到自媒體方向。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ZuUHqmpVWhY",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.116 如何打造有型的品牌定位 feat. 創意引導師符敦國",
+    "url": "https://www.youtube.com/watch?v=ZuUHqmpVWhY",
+    "date": "2023-06-04",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "從創意引導談起，教你找到有型的品牌定位。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-D9iydppf_8U",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.106 如何打造高價的線上課程 feat. 「巴黎莎拉」站長莎拉",
+    "url": "https://www.youtube.com/watch?v=D9iydppf_8U",
+    "date": "2022-12-16",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "把個人經驗變現：從低價課進階到高價線上課程，沒有名單也能起步。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-6bzTzUE-730",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.92 如何開發讓人願意買單的知識商品 feat. 燒賣研究所共同創辦人周振驊",
+    "url": "https://www.youtube.com/watch?v=6bzTzUE-730",
+    "date": "2022-09-26",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "電商教育者談如何開發讓人願意買單的知識商品。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-cZb7KCsEuWQ",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.89 如何把你的優勢變成一門好生意 feat. 《優勢創業》作者陳政廷",
+    "url": "https://www.youtube.com/watch?v=cZb7KCsEuWQ",
+    "date": "2022-09-10",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "創業顧問談把個人優勢變成好生意，思維從找工作轉向怎麼賺錢。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-LMJTMsDUjeU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.88 如何做擅長的事，透過能力變現 feat. 《成長勢能》作者任康磊",
+    "url": "https://www.youtube.com/watch?v=LMJTMsDUjeU",
+    "date": "2022-08-23",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "knowledge"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "斜槓不只靠多項才華，還要有標籤與故事，才能做到能力變現。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt--gG8-NQB1Bg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.86 如何打造新事業的底層邏輯 feat. 策略思維商學院院長孫治華",
+    "url": "https://www.youtube.com/watch?v=-gG8-NQB1Bg",
+    "date": "2022-08-10",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "idea"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "策略顧問談打造新事業的底層邏輯，並分享自己的事業計畫。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-BeAW6H5chNU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.94 如何讓電商穩健成長 feat. 《電商結構學》線上課程講師邱煜庭",
+    "url": "https://www.youtube.com/watch?v=BeAW6H5chNU",
+    "date": "2022-10-12",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "sales"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "中小企業主如何正確運用數位行銷，讓電商穩健成長。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-lJ0akMulZIc",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.109 如何在變動時代打造多元職涯 feat. 「樂溡選物」平臺創辦人黃馨儀博士",
+    "url": "https://www.youtube.com/watch?v=lJ0akMulZIc",
+    "date": "2023-01-13",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "mindset"
+    ],
+    "roles": [
+      "expert",
+      "founder"
+    ],
+    "takeaway": "臺大博士談多元職涯與選物平臺創業，並輔導有志者創業。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-fEeaQqJ3awg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.54 如何開展精彩的斜槓新人生 feat. Smile Swing創辦人吳靜怡",
+    "url": "https://www.youtube.com/watch?v=fEeaQqJ3awg",
+    "date": "2022-02-24",
+    "creator": "vista",
+    "stations": [
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "資深行銷人談斜槓人生，把舞蹈教學發展成第二份事業。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-9BLgvVtph7o",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.58 後疫情時代如何突圍致勝 feat. 村露國際有限公司總經理楊平逸",
+    "url": "https://www.youtube.com/watch?v=9BLgvVtph7o",
+    "date": "2022-03-07",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "食品品牌老闆分享創業理念、商業模式與給創業者的建議。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-_Zxpwrcz5BU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.83 淺談創作者經濟 feat. AnyoneLab 聯合創辦人刁思宇",
+    "url": "https://www.youtube.com/watch?v=_Zxpwrcz5BU",
+    "date": "2022-07-29",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "創作者經濟新創談如何用科技扶持缺乏團隊資源的個人創作者。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-stw5wNCWFHU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.7 沒有強項要如何打造個人品牌",
+    "url": "https://www.youtube.com/watch?v=stw5wNCWFHU",
+    "date": "2022-01-06",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "沒有強項也能打造個人品牌，從組合並放大興趣與專長做起。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-xQy72FcIj78",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.147 如何打造個人品牌 feat. 《你Ker這樣說》Podcast創辦人Nicolle",
+    "url": "https://www.youtube.com/watch?v=xQy72FcIj78",
+    "date": "2024-02-16",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "從跨國科技公司轉為在家創業，談從 0 到 1 建立個人品牌。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-c_sOuUP4DTU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.101 如何善用 SEO 與打造個人品牌 feat. 「Frank Chiu」網站站長邱韜誠",
+    "url": "https://www.youtube.com/watch?v=c_sOuUP4DTU",
+    "date": "2022-11-20",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "善用 SEO 與個人品牌帶來免費流量，並掌握最新趨勢。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-M9DX-elArRw",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.149 如何寫政府採購標案 feat. 《政府採購標案勝經》作者李承殷",
+    "url": "https://www.youtube.com/watch?v=M9DX-elArRw",
+    "date": "2024-05-20",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "解析政府採購標案的投標技巧與策略，開發企業以外的客源。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-dPi38eZxbU0",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.74 如何帶好員工做對事 feat. 創識智庫國際執行長陳政廷",
+    "url": "https://www.youtube.com/watch?v=dPi38eZxbU0",
+    "date": "2022-05-18",
+    "creator": "vista",
+    "stations": [
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "新任主管如何帶好員工做對事，主管言行對部屬影響深遠。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-iVEkjCxlnfg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.78 如何只賣我想要的 feat. 台灣角川出版行銷吳祖華",
+    "url": "https://www.youtube.com/watch?v=iVEkjCxlnfg",
+    "date": "2022-06-19",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "brand"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "Smiles 不打廣告、不打折也能創造好業績，專注只賣想賣的商品。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-jKfxEvg3uS4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.12 為何要經營自媒體",
+    "url": "https://www.youtube.com/watch?v=jKfxEvg3uS4",
+    "date": "2022-02-12",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "mindset"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "談為什麼要經營自媒體：公開分享興趣與專業，讓機會找得到你。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-0SMXHcT2flo",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.55 如何開始做內容行銷",
+    "url": "https://www.youtube.com/watch?v=0SMXHcT2flo",
+    "date": "2022-03-02",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "認識內容行銷與傳統行銷的差別，以及該怎麼開始做。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "pod-startup-ep54",
+    "kind": "video",
+    "title": "EP54. 你的公司，到底需不需要「顧問」這個角色～✨feat. 資深企業顧問 鄭緯筌 Vista",
+    "url": "https://podcasts.apple.com/tw/podcast/ep54-%E4%BD%A0%E7%9A%84%E5%85%AC%E5%8F%B8-%E5%88%B0%E5%BA%95%E9%9C%80%E4%B8%8D%E9%9C%80%E8%A6%81-%E9%A1%A7%E5%95%8F-%E9%80%99%E5%80%8B%E8%A7%92%E8%89%B2-feat-%E8%B3%87%E6%B7%B1%E4%BC%81%E6%A5%AD%E9%A1%A7%E5%95%8F-%E9%84%AD%E7%B7%AF%E7%AD%8C-vista/id1576153758?i=1000557224394",
+    "date": "2022-04-12",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "ops"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "公司成長停滯或要開新事業曲線時，才是找顧問、想清楚需求的時機。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "創業好了沒 Are You Ready"
+  },
+  {
+    "id": "pod-startup-era-110",
+    "kind": "video",
+    "title": "110【創業時代】超越期望！ChatGPT如何讓創業者無限受益？ ft. 寫作教練 鄭緯筌 Vista",
+    "url": "https://podcasts.apple.com/tw/podcast/110-%E5%89%B5%E6%A5%AD%E6%99%82%E4%BB%A3-%E8%B6%85%E8%B6%8A%E6%9C%9F%E6%9C%9B-chatgpt%E5%A6%82%E4%BD%95%E8%AE%93%E5%89%B5%E6%A5%AD%E8%80%85%E7%84%A1%E9%99%90%E5%8F%97%E7%9B%8A-ft-%E5%AF%AB%E4%BD%9C%E6%95%99%E7%B7%B4-%E9%84%AD%E7%B7%AF%E7%AD%8C-vista/id1525060639?i=1000633282178",
+    "date": "2023-10-31",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "brand"
+    ],
+    "roles": [
+      "founder",
+      "owner"
+    ],
+    "takeaway": "創業者善用 ChatGPT 與文案技巧，在創業與日常經營都能省力。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "創業時代"
+  },
+  {
+    "id": "pod-reading-popcorn-ep04",
+    "kind": "video",
+    "title": "EP.04｜【寫完才開始】內容創作者、講師、準作家必聽的一集！如何將內容變現，打造你的專業品牌 ft. 鄭緯筌 Vista",
+    "url": "https://podcasts.apple.com/tw/podcast/ep-04-%E5%AF%AB%E5%AE%8C%E6%89%8D%E9%96%8B%E5%A7%8B-%E5%85%A7%E5%AE%B9%E5%89%B5%E4%BD%9C%E8%80%85-%E8%AC%9B%E5%B8%AB-%E6%BA%96%E4%BD%9C%E5%AE%B6%E5%BF%85%E8%81%BD%E7%9A%84%E4%B8%80%E9%9B%86-%E5%A6%82%E4%BD%95%E5%B0%87%E5%85%A7%E5%AE%B9%E8%AE%8A%E7%8F%BE-%E6%89%93%E9%80%A0%E4%BD%A0%E7%9A%84%E5%B0%88%E6%A5%AD%E5%93%81%E7%89%8C-ft-%E9%84%AD%E7%B7%AF%E7%AD%8C-vista/id1831690831?i=1000724171054",
+    "date": "2025-08-30",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "出書帶來演講與企業內訓機會，用信任而非流量建立專業品牌。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "閱讀爆米花"
+  },
+  {
+    "id": "pod-techpilot-2020-slashie",
+    "kind": "video",
+    "title": "從傳統媒體走到網路創業，完備多重技能，挑戰你的斜槓人生！/專訪內容行銷作家鄭緯筌Vista",
+    "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%82%B3%E7%B5%B1%E5%AA%92%E9%AB%94%E8%B5%B0%E5%88%B0%E7%B6%B2%E8%B7%AF%E5%89%B5%E6%A5%AD-%E5%AE%8C%E5%82%99%E5%A4%9A%E9%87%8D%E6%8A%80%E8%83%BD-%E6%8C%91%E6%88%B0%E4%BD%A0%E7%9A%84%E6%96%9C%E6%A7%93%E4%BA%BA%E7%94%9F-%E5%B0%88%E8%A8%AA%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7%E4%BD%9C%E5%AE%B6%E9%84%AD%E7%B7%AF%E7%AD%8Cvista/id1485503209?i=1000475072710",
+    "date": "2020-05-19",
+    "creator": "vista",
+    "stations": [
+      "mindset",
+      "growth"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "從傳統媒體走向網路創業，談離開舒適圈與經營多重身分。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "科技領航家"
+  },
+  {
+    "id": "pod-smile-sara-ep83",
+    "kind": "video",
+    "title": "EP83：AI教學與出書的眉角！feat. 鄭緯筌",
+    "url": "https://podcasts.apple.com/tw/podcast/ep83-ai%E6%95%99%E5%AD%B8%E8%88%87%E5%87%BA%E6%9B%B8%E7%9A%84%E7%9C%89%E8%A7%92-feat-%E9%84%AD%E7%B7%AF%E7%AD%8C/id1708727802?i=1000725370179",
+    "date": "2025-09-07",
+    "creator": "vista",
+    "stations": [
+      "knowledge"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "takeaway": "分享中年轉進 AI 教學與出書的眉角，以及寫作陪伴的做法。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "微笑莎拉探險趣"
+  },
+  {
+    "id": "pod-nick-ep87",
+    "kind": "video",
+    "title": "EP.87 個人品牌時代，寫作力就是你的鈔能力！/ Vista鄭緯筌",
+    "url": "https://podcasts.apple.com/tw/podcast/ep-87-%E5%80%8B%E4%BA%BA%E5%93%81%E7%89%8C%E6%99%82%E4%BB%A3-%E5%AF%AB%E4%BD%9C%E5%8A%9B%E5%B0%B1%E6%98%AF%E4%BD%A0%E7%9A%84%E9%88%94%E8%83%BD%E5%8A%9B-vista%E9%84%AD%E7%B7%AF%E7%AD%8C/id1518927685?i=1000718294301",
+    "date": "2022-12-05",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "談內容策略、獨到觀點與內容變現的模式，建立個人品牌。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "尼可這樣說"
+  },
+  {
+    "id": "pod-1ke-visitor-to-customer",
+    "kind": "video",
+    "title": "【1課開始學】把「訪客」變「顧客」！你必須知道的內容行銷 feat.鄭緯筌【從0到1打造內容行銷】",
+    "url": "https://podcasts.apple.com/tw/podcast/1%E8%AA%B2%E9%96%8B%E5%A7%8B%E5%AD%B8-%E6%8A%8A-%E8%A8%AA%E5%AE%A2-%E8%AE%8A-%E9%A1%A7%E5%AE%A2-%E4%BD%A0%E5%BF%85%E9%A0%88%E7%9F%A5%E9%81%93%E7%9A%84%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7-feat-%E9%84%AD%E7%B7%AF%E7%AD%8C-%E5%BE%9E0%E5%88%B01%E6%89%93%E9%80%A0%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7/id1545511347?i=1000560728663",
+    "date": "2022-05-12",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "內容行銷的核心是把訪客變成顧客，先弄懂它與廣告的差別。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "天下文化‧相信閱讀"
+  },
+  {
+    "id": "pod-1ke-target-audience",
+    "kind": "video",
+    "title": "【1課開始學】別再亂槍打鳥～帶你找到你的目標受眾TA feat.鄭緯筌【從0到1打造內容行銷】",
+    "url": "https://podcasts.apple.com/tw/podcast/1%E8%AA%B2%E9%96%8B%E5%A7%8B%E5%AD%B8-%E5%88%A5%E5%86%8D%E4%BA%82%E6%A7%8D%E6%89%93%E9%B3%A5-%E5%B8%B6%E4%BD%A0%E6%89%BE%E5%88%B0%E4%BD%A0%E7%9A%84%E7%9B%AE%E6%A8%99%E5%8F%97%E7%9C%BEta-feat-%E9%84%AD%E7%B7%AF%E7%AD%8C-%E5%BE%9E0%E5%88%B01%E6%89%93%E9%80%A0%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7/id1545511347?i=1000560730225",
+    "date": "2022-05-12",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "別亂槍打鳥，做內容行銷前先找到你的目標受眾 TA。",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "天下文化‧相信閱讀"
+  },
+  {
+    "id": "nl-no18",
+    "kind": "article",
+    "title": "Vista電子報 No.18：活用經驗，開創自己的斜槓事業",
+    "url": "https://iamvista.substack.com/p/vista-no18",
+    "date": "2023-01-11",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "把過去的經驗盤點出來，轉化成自己的斜槓事業。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no38",
+    "kind": "article",
+    "title": "Vista電子報 No.38：為自己擬定五年計畫，打造精彩的個人品牌",
+    "url": "https://iamvista.substack.com/p/vista-no38",
+    "date": "2023-09-08",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "替自己擬一份五年計畫，個人品牌是活出想要的樣子而非做到頂尖。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no40",
+    "kind": "article",
+    "title": "Vista電子報 No.40：感動人心的品牌故事該如何寫？",
+    "url": "https://iamvista.substack.com/p/vista-no40",
+    "date": "2023-09-27",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "expert"
+    ],
+    "takeaway": "品牌故事是連結消費者的關鍵，寫好它能加深顧客的認知印象。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no53",
+    "kind": "article",
+    "title": "Vista電子報 No.53：打造個人品牌，從自我探索開始",
+    "url": "https://iamvista.substack.com/p/vista-no53",
+    "date": "2024-03-29",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "expert"
+    ],
+    "takeaway": "打造個人品牌先從自我探索開始，附免費的個人品牌盤點模板。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no57",
+    "kind": "article",
+    "title": "Vista電子報 No.57：五招幫你擦亮個人品牌",
+    "url": "https://iamvista.substack.com/p/vista-no57",
+    "date": "2024-05-29",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "五招擦亮個人品牌，起點是先找到自己的定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no73",
+    "kind": "article",
+    "title": "Vista電子報 No.73：打造個人品牌藍圖，讓你的故事改寫未來！",
+    "url": "https://iamvista.substack.com/p/vista-no73",
+    "date": "2025-01-08",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "model"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "從核心價值到變現模式，一步步畫出個人品牌藍圖。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no91-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.91：用 AI 開啟副業新可能",
+    "url": "https://iamvista.substack.com/p/vista-no91-ai",
+    "date": "2025-09-07",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "model"
+    ],
+    "roles": [
+      "employee",
+      "freelancer"
+    ],
+    "takeaway": "用 AI 從零開始打造線上收入，把副業做起來。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no100",
+    "kind": "article",
+    "title": "Vista電子報 No.100：我對流量迷思的解讀，別把「被看見」當成唯一的價值",
+    "url": "https://iamvista.substack.com/p/vista-no100",
+    "date": "2026-01-02",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "別把被看見當成唯一價值，重新理解流量對創作者的意義。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no101",
+    "kind": "article",
+    "title": "Vista電子報 No.101：興趣很多不是分心，是資產——把嗜好變現的價值轉化地圖",
+    "url": "https://iamvista.substack.com/p/vista-no101",
+    "date": "2026-01-20",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "興趣很多不是分心而是資產，依 Dan Koe 與臺灣市場把嗜好變現。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no106-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.106：我用 AI 搭出內容生產線，讓產能直接翻倍",
+    "url": "https://iamvista.substack.com/p/vista-no106-ai",
+    "date": "2026-02-16",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "用 AI 搭起內容生產線，把選題、初稿到分發拆成一個人跑得動的流程。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no117-ai-10-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.117：我做了一個 AI 人格產生器，幫你把 ChatGPT 變成多位專業助理",
+    "url": "https://iamvista.substack.com/p/vista-no117-ai-10-ai",
+    "date": "2026-05-31",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "用人格產生器把 ChatGPT 變成多位專業助理，一個人活成一支團隊。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no121ai",
+    "kind": "article",
+    "title": "Vista電子報 No.121：AI 會幫你寫一千個版本的自己，但你只能留下一個",
+    "url": "https://iamvista.substack.com/p/vista-no121ai",
+    "date": "2026-06-30",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "AI 時代定位變得更難，附工具幫你把一長串的自己收成一句話。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no123",
+    "kind": "article",
+    "title": "Vista電子報 No.123：讓價值被看見，打造有深度的個人品牌標籤",
+    "url": "https://iamvista.substack.com/p/vista-no123",
+    "date": "2026-07-07",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "employee"
+    ],
+    "takeaway": "個人品牌是讓對的人用對的標籤記住你，附可直接照做的行動指南。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no128-aeo",
+    "kind": "article",
+    "title": "Vista電子報 No.128：寫給創作者的 AEO 入門指南",
+    "url": "https://iamvista.substack.com/p/vista-no128-aeo",
+    "date": "2026-07-28",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "owner"
+    ],
+    "takeaway": "從 SEO 走向 AEO，讓內容在 AI 整理答案時被引用。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no130-ai",
+    "kind": "article",
+    "title": "Vista電子報 No.130：企業導入 AI 最貴的死法，是買了沒人用",
+    "url": "https://iamvista.substack.com/p/vista-no130-ai",
+    "date": "2026-08-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "takeaway": "企業導入 AI 最貴的死法是買了沒人用，應先做堪用版本再採購。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no131",
+    "kind": "article",
+    "title": "Vista電子報 No.131：如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線",
+    "url": "https://iamvista.substack.com/p/vista-no131",
+    "date": "2026-08-06",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "同時經營六個平臺靠的是生產線而非文筆，把 11 小時縮成 30 分鐘。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no137",
+    "kind": "article",
+    "title": "Vista電子報 No.137：這兩週我拆掉的東西，比新做的還多",
+    "url": "https://iamvista.substack.com/p/vista-no137",
+    "date": "2026-08-24",
+    "creator": "vista",
+    "stations": [
+      "ops",
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "一人公司沒有品管部門，定期拆掉不該留的東西比新增更重要。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no141",
+    "kind": "article",
+    "title": "Vista電子報 No.141：吸睛的名單磁鐵，到底該怎麼設計",
+    "url": "https://iamvista.substack.com/p/vista-no141",
+    "date": "2026-09-11",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "名單磁鐵怎麼設計：為何有的收到兩千多筆，有的只收到一筆。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no142",
+    "kind": "article",
+    "title": "Vista電子報 No.142：沒有程式基礎，如何蓋出受眾經營後臺",
+    "url": "https://iamvista.substack.com/p/vista-no142",
+    "date": "2026-09-14",
+    "creator": "vista",
+    "stations": [
+      "ops",
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "不會寫程式也能蓋出受眾經營後臺，一年現金支出只要幾十美元。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no143-email",
+    "kind": "article",
+    "title": "Vista電子報 No.143：憑什麼要人留下 Email，免費索取的五道關卡",
+    "url": "https://iamvista.substack.com/p/vista-no143-email",
+    "date": "2026-09-23",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "從曝光到寄出第一封信，拆解讓人留下 Email 的五道關卡。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-idea-fitness",
+    "kind": "tool",
+    "title": "點子體質自測包",
+    "url": "https://lab.vista.tw/idea/",
+    "date": "2026-05-18",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "測出你的點子卡在觀察、捕捉、思辨、淬鍊還是行動哪一力。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-converge",
+    "kind": "tool",
+    "title": "定位收斂器",
+    "url": "https://lab.vista.tw/m/converge/",
+    "date": "2026-06-29",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "用三環收斂找出甜蜜點，收成一句讓人記住的定位。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-future-press",
+    "kind": "tool",
+    "title": "未來新聞稿產生器",
+    "url": "https://lab.vista.tw/m/future-press/",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "idea",
+      "validate"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "先寫一篇來自未來的新聞稿，從顧客角度逼出清楚願景。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-grounding",
+    "kind": "tool",
+    "title": "想法落地器",
+    "url": "https://lab.vista.tw/m/grounding/",
+    "date": "2026-06-28",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "用七個步驟把腦中的想法逼成目標清楚的可執行企畫。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-morning-idea",
+    "kind": "tool",
+    "title": "早晨點子變現器",
+    "url": "https://lab.vista.tw/m/morning-idea/",
+    "date": "2026-08-27",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "validate"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-quote-check",
+    "kind": "tool",
+    "title": "講師報價健檢器",
+    "url": "https://lab.vista.tw/m/quote-check/",
+    "date": "2026-07-11",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "knowledge"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "勾選十項常漏算的隱形成本，看你的報價完整度。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-recipe",
+    "kind": "tool",
+    "title": "拿手絕活食譜卡",
+    "url": "https://lab.vista.tw/m/recipe/",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "knowledge",
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "把你會、卻總得重講的事寫成一張可賣可教的卡。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-pillars",
+    "kind": "tool",
+    "title": "內容支柱規劃器",
+    "url": "https://lab.vista.tw/m/pillars/",
+    "date": "2026-09-07",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "狠選三到四根內容支柱，讓讀者記得你是誰。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-plan90",
+    "kind": "tool",
+    "title": "90 天標籤計畫產生器",
+    "url": "https://lab.vista.tw/m/plan90/",
+    "date": "2026-10-07",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "設定起算日，自動排出九十天個人品牌里程碑與任務。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-geo-check",
+    "kind": "tool",
+    "title": "GEO 體檢器",
+    "url": "https://lab.vista.tw/m/geo-check/",
+    "date": "2026-07-06",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner"
+    ],
+    "takeaway": "檢查當有人問 AI 誰擅長這件事時，答案裡有沒有你。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-crisis-thermometer",
+    "kind": "tool",
+    "title": "輿情危機溫度計",
+    "url": "https://lab.vista.tw/m/crisis-thermometer/",
+    "date": "2026-07-07",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "輸入六個訊號，算出輿情危機溫度與該有的應變等級。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-crisis-statement",
+    "kind": "tool",
+    "title": "危機聲明產生器",
+    "url": "https://lab.vista.tw/m/crisis-statement/",
+    "date": "2026-07-07",
+    "creator": "vista",
+    "stations": [
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用四段鷹架組出危機當下的對外聲明與發布前檢查。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-exportmail",
+    "kind": "tool",
+    "title": "開發信回覆率體檢器",
+    "url": "https://lab.vista.tw/exportmail/",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "四題問診找出開發信在哪一關掉了回覆率。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-buyerfunnel",
+    "kind": "tool",
+    "title": "買主篩選漏斗器",
+    "url": "https://lab.vista.tw/buyerfunnel/",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "把過去成交客戶的共同特徵，收成一張篩選名單的檢核表。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-expofollow",
+    "kind": "tool",
+    "title": "展會 48 小時作戰卡",
+    "url": "https://lab.vista.tw/expofollow/",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "輸入展會日期，自動排出會前到會後的客戶跟進時間軸。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-army",
+    "kind": "tool",
+    "title": "AI 軍團編制器",
+    "url": "https://lab.vista.tw/m/army/",
+    "date": "2026-07-11",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "founder"
+    ],
+    "takeaway": "逐項判斷任務自己做或交給 AI，畫出一人公司的軍團組織圖。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-system",
+    "kind": "tool",
+    "title": "你在硬撐，還是公司在運轉？",
+    "url": "https://lab.vista.tw/m/system/",
+    "date": "2026-06-18",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "測出公司多少靠系統運轉、多少是你硬撐，拿走最弱一層。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-delegate",
+    "kind": "tool",
+    "title": "AI 委派地圖",
+    "url": "https://lab.vista.tw/m/delegate/",
+    "date": "2026-08-17",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用四象限把工作分成該交給 AI 與該自己留的兩份清單。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-handoff",
+    "kind": "tool",
+    "title": "這事該不該交出去",
+    "url": "https://lab.vista.tw/m/handoff/",
+    "date": "2026-09-27",
+    "creator": "vista",
+    "stations": [
+      "growth",
+      "ai"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "用八個訊號判斷一件事該自己留，還是交給人或 AI。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-commander",
+    "kind": "tool",
+    "title": "AI 軍團指揮官控制檯",
+    "url": "https://lab.vista.tw/m/commander/",
+    "date": "2026-09-12",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "把指揮哲學與委派範本寫成可下載、給 AI 讀的制度檔。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-dashboard",
+    "kind": "tool",
+    "title": "每天早上那一頁",
+    "url": "https://lab.vista.tw/dashboard/",
+    "date": "2026-08-11",
+    "creator": "vista",
+    "stations": [
+      "ops",
+      "ai"
+    ],
+    "roles": [
+      "owner",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "七個營運指標填一次，算出每月花多少小時湊數字。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "learn-diagnose",
+    "kind": "tool",
+    "title": "無人公司診斷（Vista 學院）",
+    "url": "https://learn.vista.tw/diagnose",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner"
+    ],
+    "takeaway": "回答七題，看定位、交付、信任、變現、續航各站在哪。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "founders-checkup",
+    "kind": "tool",
+    "title": "一人公司體檢表",
+    "url": "https://founders.tw/checkup/",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner"
+    ],
+    "takeaway": "十題找出產品、內容、行銷、財務、系統哪一隻桌腳最短。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "builder-mvp-quiz",
+    "kind": "tool",
+    "title": "MVP 選題器",
+    "url": "https://builder.tw/quiz/",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "六題決定第一個 AI 作品做什麼、第一版先做哪三件事。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "inno-teardown-course",
+    "kind": "course",
+    "title": "拆解創新：六個可以帶走的方法",
+    "url": "https://inno.tw/course/",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "growth",
+      "idea"
+    ],
+    "roles": [
+      "expert",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "六堂免費線上課，用定價、命名品類與一人公司擴張斷點拆案例。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-company-of-none-kit",
+    "kind": "handbook",
+    "title": "無人公司啟動包",
+    "url": "https://www.vista.tw/company-of-none-kit",
+    "date": "2026-10-06",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫，從一人走向無人公司。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-startup-leadership-excerpt",
+    "kind": "handbook",
+    "title": "AI 時代的創業領導學（精華版）",
+    "url": "https://www.vista.tw/ai-startup-leadership",
+    "date": "2026-06-20",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "growth",
+      "model"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-brand-guide",
+    "kind": "handbook",
+    "title": "AI 時代的個人品牌打造指南",
+    "url": "https://www.vista.tw/ai-brand",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "填 Email 免費索取：品牌定位五步驟、信任經濟法則與 AI 實戰的完整路徑圖。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slides-b2b-ai-marketing",
+    "kind": "slides",
+    "title": "B2B 行銷的 AI 突圍",
+    "url": "https://slides.vista.tw/b2b-ai-marketing/",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "sales",
+      "brand"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "拆解買家旅程與對外五個工作流，給中小企業的 AI 行銷系統。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "book-ai-company-of-none",
+    "kind": "book",
+    "title": "AI 無人公司",
+    "url": "https://www.vista.tw/books/companyofnone",
+    "date": "2027-01-07",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset",
+      "idea",
+      "validate",
+      "model",
+      "brand",
+      "sales",
+      "knowledge",
+      "ops",
+      "growth"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。",
+    "featured": false,
+    "paid": true,
+    "publisher": "布克文化"
+  },
+  {
+    "id": "book-content-touch-marketing",
+    "kind": "book",
+    "title": "內容感動行銷",
+    "url": "https://www.books.com.tw/products/0010838761",
+    "creator": "vista",
+    "stations": [
+      "brand",
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "expert",
+      "freelancer"
+    ],
+    "takeaway": "用 FAB 法則與說故事，把產品寫成讓人有感的內容行銷。",
+    "featured": false,
+    "paid": true,
+    "publisher": "方言文化",
+    "year": 2019
+  }
+]

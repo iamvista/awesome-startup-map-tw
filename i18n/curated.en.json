@@ -1,0 +1,259 @@
+{
+  "stations": {
+    "mindset": {
+      "title": "Think It Through First",
+      "solves": "Before you start a business, think through whether to do it, when to quit your job, and whether your savings and skills are enough.",
+      "task": "I want to start a business but I'm not sure I'm ready",
+      "path": [
+        "Don't quit cold: test with low risk first, then decide whether to jump",
+        "Any business breaks into five parts; understand them before you start",
+        "A startup that doesn't bet your life: design profit as a system"
+      ],
+      "exercise": {
+        "title": "Three Lists Before You Start",
+        "steps": [
+          "5 min: Write down three reasons you want to start a business, and after each, how else you could get that without starting one.",
+          "5 min: Work out your runway: savings divided by minimum monthly living costs, then note the date you'd run out in the worst case.",
+          "5 min: List three abilities you already have that people would pay for, and name one person who has paid or thanked you for each."
+        ],
+        "done": "One page with numbers on it: three reasons, one runway figure, and three abilities people pay for."
+      }
+    },
+    "idea": {
+      "title": "Finding Your Idea and Positioning",
+      "solves": "What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.",
+      "task": "I have many ideas and don't know which is worth doing or who to sell to",
+      "path": [
+        "If you can do everything, learn to narrow down to one position first",
+        "Use a tool to merge three circles into one positioning line in ten minutes",
+        "Having your idea done before is fine: where ordinary people can still innovate"
+      ],
+      "exercise": {
+        "title": "One-Sentence Positioning",
+        "steps": [
+          "5 min: Write down the one kind of person you most want to serve, as specifically as you can (job, situation, a recent worry).",
+          "5 min: Write how they solve this problem today and what they like least about it.",
+          "5 min: Fill in \"I help ___ use ___ to solve ___ without ___\" in three versions, and read your favorite to a friend."
+        ],
+        "done": "A positioning line you can say out loud, which a friend can repeat to others in their own words."
+      }
+    },
+    "validate": {
+      "title": "Validation and MVP",
+      "solves": "Before putting in serious money, use interviews, pre-sales and a minimum product to confirm people will really pay.",
+      "task": "I have an idea but I'm not sure anyone will buy it",
+      "path": [
+        "Validate before you build to save wasted money and time",
+        "Products that don't sell often have an unclear value proposition: fix that one sentence first",
+        "Push the idea in your head into a plan you can actually carry out"
+      ],
+      "exercise": {
+        "title": "Design a Small Pre-Sale",
+        "steps": [
+          "5 min: Shrink your idea to a minimum version you can deliver in two weeks, and write what it does and doesn't include.",
+          "5 min: Write a 150-word pre-sale post: who it's for, the problem it solves, price and deadline.",
+          "5 min: List ten potential buyers you can message directly, and decide how many must pay for you to call it a pass."
+        ],
+        "done": "A minimum product spec, a pre-sale post, ten names, and a pass mark set in advance."
+      }
+    },
+    "model": {
+      "title": "Business Model and Pricing",
+      "solves": "Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.",
+      "task": "I'm earning, but after all the work it still feels like too little",
+      "path": [
+        "Draw your own business model from scratch",
+        "Look at your income structure again from a cash-flow view",
+        "Split one idea into three product tiers and work out who will pay"
+      ],
+      "exercise": {
+        "title": "Draw Your Price Ladder",
+        "steps": [
+          "5 min: List all your income sources and mark what each earns per hour in practice.",
+          "5 min: Design three tiers: a free entry, a low-priced trial and a main offer, each with one line on what it solves.",
+          "5 min: Price the main offer: write what a client loses by not buying, and make the price fit that loss."
+        ],
+        "done": "A three-tier price ladder and a main-offer price you can explain."
+      }
+    },
+    "brand": {
+      "title": "Brand and Content Marketing",
+      "solves": "Get the right people to know, remember and trust you: personal brand, content marketing and community.",
+      "task": "My product is good, but nobody knows about me",
+      "path": [
+        "A full map of personal branding from positioning and content to income",
+        "Content isn't about chasing traffic but keeping people step by step",
+        "Keep readers on your own list, not at the mercy of platforms"
+      ],
+      "exercise": {
+        "title": "Plan Three Content Pillars",
+        "steps": [
+          "5 min: Write the ten questions clients ask most before they buy.",
+          "5 min: Group the ten questions into three kinds; each is a content pillar, so give each a name.",
+          "5 min: For each pillar, write one topic you can post this week and put it on your calendar."
+        ],
+        "done": "Three content pillars, three topics, and three posting dates already on your calendar."
+      }
+    },
+    "sales": {
+      "title": "Sales and Customers",
+      "solves": "Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.",
+      "task": "People ask about my work but often go quiet afterward",
+      "path": [
+        "Finished but not selling: check these links first",
+        "High-end clients buy results, not methods",
+        "Break sales into a process you can divide and measure, instead of relying on luck"
+      ],
+      "exercise": {
+        "title": "Rewrite the First Screen of Your Sales Page",
+        "steps": [
+          "5 min: Find your last three paying clients and write their situation before buying and the one line they cared about most.",
+          "5 min: Rewrite the headline using that line, and use the subheading to say what changes after they buy.",
+          "5 min: Add one piece of proof (a number, a case or a testimonial) and one clear action button."
+        ],
+        "done": "A new first screen: the client's words as the headline, one piece of proof and one clear next step."
+      }
+    },
+    "knowledge": {
+      "title": "Monetizing Expertise",
+      "solves": "Turn expertise into income: speaking, consulting, online courses, newsletters, subscriptions and books.",
+      "task": "I have expertise but don't know how to turn it into courses, consulting or other income",
+      "path": [
+        "A roadmap for experienced workers to turn expertise into income",
+        "Eight knowledge-monetization paths and how each adds up in Taiwan",
+        "How to design and launch your first digital product"
+      ],
+      "exercise": {
+        "title": "Split One Skill Into Three Products",
+        "steps": [
+          "5 min: Write the one question people ask you most often and how you answer it each time.",
+          "5 min: Split the answer into three forms: a free article, a two-hour talk and a one-on-one consultation.",
+          "5 min: Give each form an audience and a price, and pick the one you can start selling this month."
+        ],
+        "done": "Three products from the same expertise, and a decision on what to launch this month."
+      }
+    },
+    "ai": {
+      "title": "One-Person Company and Your AI Team",
+      "solves": "One person producing a team's output: the solo-company mindset, dividing work among AI staff and automating workflows.",
+      "task": "I do everything myself and have no time to think about the next step",
+      "path": [
+        "From solo company to no-staff company: start with this idea",
+        "How many people does it actually take to run a company",
+        "A work inventory and 90-day plan you can fill in and start"
+      ],
+      "exercise": {
+        "title": "Inventory Your First AI Employee",
+        "steps": [
+          "5 min: List everything you did last week and mark what repeats every week.",
+          "5 min: Pick the task that repeats most and needs the least judgment, and write down its input, steps and output.",
+          "5 min: Turn it into a handoff note, give it to AI to try once, and note where you need to check the work."
+        ],
+        "done": "A reusable handoff note and a list of what you keep for yourself."
+      }
+    },
+    "ops": {
+      "title": "Operations and Self-Management",
+      "solves": "Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Resources on bookkeeping, tax and legal matters are still being collected; recommendations welcome.",
+      "task": "Business is picking up, but your time, energy and numbers are a mess",
+      "path": [
+        "The hardest part of a one-person company is that no one is waiting for you: give your work a recipient",
+        "Energy is the cost solo owners overlook most: learn to stop pushing through",
+        "Fill in seven operating numbers once and build your own one-page dashboard"
+      ],
+      "exercise": {
+        "title": "Build a One-Page Operating Dashboard",
+        "steps": [
+          "5 min: Write the five numbers you must check every month (for example revenue, costs, list size, close rate and cash balance).",
+          "5 min: For each number, write where the data comes from and who updates it, and when.",
+          "5 min: List three things you only think about when something goes wrong (contracts, taxes, backups) and set a check date for each."
+        ],
+        "done": "One page: five numbers with their sources, and three check dates on your calendar."
+      }
+    },
+    "growth": {
+      "title": "Partners, Teams and the Long Game",
+      "solves": "Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.",
+      "task": "I need partners, want to lead a team or change direction, and don't know the next step",
+      "path": [
+        "Upgrade an owner's worldview with systems thinking",
+        "Eight signals for whether to keep a task or hand it off",
+        "Being good to a team isn't motivation: four keys to leading people"
+      ],
+      "exercise": {
+        "title": "Five Questions Before Partnering",
+        "steps": [
+          "5 min: Write the partnership you're considering (co-founder, hire, outsourcing or investment) and what you expect it to solve.",
+          "5 min: Answer five questions for it: who pays, who decides, how profit is split, what if it goes badly, and how it ends.",
+          "5 min: Circle the questions you can't answer and turn them into an agenda for your next meeting."
+        ],
+        "done": "A five-question partnership memo and an agenda for the next meeting."
+      }
+    }
+  },
+  "roles": {
+    "employee": {
+      "title": "Employees Who Want to Start a Business",
+      "intro": "You still have a job and want to test the waters with a side hustle or slash career, then decide whether to quit."
+    },
+    "freelancer": {
+      "title": "Freelancers and Contractors",
+      "intro": "You already take on clients and want to escape low-price bidding, with steady income and clients who come back."
+    },
+    "expert": {
+      "title": "Speakers, Consultants and Creators",
+      "intro": "You earn from your expertise and want to turn knowledge into courses, consulting or subscriptions while building your brand."
+    },
+    "owner": {
+      "title": "Small Business and Shop Owners",
+      "intro": "You're already in business and want to use content and AI to find customers and save labor so the company runs more smoothly."
+    },
+    "founder": {
+      "title": "Startup Founders",
+      "intro": "You lead a team building a product and need to validate the market, find a business model, and handle fundraising and partnerships."
+    }
+  },
+  "creators": {
+    "vista": {
+      "name": "Vista Cheng",
+      "intro": "Author, speaker and solo-company operator, and maintainer of this map. He entered the internet industry in 1997 and has written books including The AI Company of None and Content Marketing That Moves People. He hosts the Founders salon and runs more than ten websites alone with AI.",
+      "sites": [
+        "Selected articles on startups, business models and knowledge monetization",
+        "A new book on running a company with one person and an AI team (Buke Culture, 2027)",
+        "An online salon for solo companies and small founders",
+        "Free online tools; each tool is an AI employee",
+        "Course registration, no-staff company diagnosis and consulting",
+        "A weekly newsletter on solo companies, writing and AI in practice",
+        "Interviews and conversations; also available on Spotify"
+      ]
+    }
+  },
+  "books": {
+    "book-ai-company-of-none": {
+      "title": "The AI Company of None",
+      "edition": "On sale January 7, 2027",
+      "chapters": [
+        "From a Solo Company to the Next Upgrade",
+        "Not No People, but No More Reliance on Headcount",
+        "From Solo Company to Company of None: The Third Liberation of Work",
+        "AI Agents Aren't Chatbots, They're Workers That Take Over Tasks",
+        "Three Myths and Truths About the Company of None",
+        "Don't Buy Tools Yet: Draw Your Work Map First",
+        "Break Jobs Into Tasks: How to Decide What to Delegate to AI",
+        "The 70/30 Split Between People and Machines: The 30% Only You Can Do",
+        "Choose Your Battlefield: Business Models Suited to running with no staff and Taiwan Scenarios",
+        "Recruit Your AI Agent Team: Staff Rosters and Job Descriptions",
+        "System One: The Content Production Line",
+        "System Two: Lead Magnets and Automated Sales",
+        "System Three: Customer Service, Knowledge Base and the Local Ecosystem",
+        "System Four: Proposals, Quotes and Deal Tracking",
+        "From SOP to AOP: Write Yourself as a Program",
+        "The Operating Dashboard: Let the Company Report on Itself",
+        "AI Makes Mistakes, So Design Guardrails",
+        "The Invisible Foundation: Law and Risk for the Company of None",
+        "The 90-Day Launch Plan: From Production Line to Company of None",
+        "When the Company Has No Staff, Where Do People Go"
+      ]
+    }
+  }
+}

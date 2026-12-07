@@ -1,0 +1,40 @@
+{
+  "books": [
+    {
+      "resource": "book-ai-company-of-none",
+      "edition": "2027 年 1 月 7 日上市",
+      "chapters": [
+        { "no": "序章", "title": "從一人公司的再升級", "stations": ["ai"] },
+        { "no": "前言", "title": "不是沒有人，而是不再靠人海戰術", "stations": ["ai", "mindset"] },
+        { "no": "第 1 章", "title": "從一人公司到無人公司：工作的第三次解放", "stations": ["ai", "mindset"] },
+        { "no": "第 2 章", "title": "AI 代理不是聊天機器人，而是會接管任務的工作者", "stations": ["ai"] },
+        { "no": "第 3 章", "title": "無人公司的三大迷思與真相", "stations": ["mindset", "ai"] },
+        { "no": "第 4 章", "title": "先不要買工具，先畫出你的工作地圖", "stations": ["ai", "ops"] },
+        { "no": "第 5 章", "title": "把職位拆成任務：委派給 AI 的判斷法", "stations": ["ai"] },
+        { "no": "第 6 章", "title": "人機七三分：只有你能做的那三成", "stations": ["ai", "mindset"] },
+        { "no": "第 7 章", "title": "選對戰場：適合無人化的商業模式與臺灣場景", "stations": ["model", "idea"] },
+        { "no": "第 8 章", "title": "招募你的 AI 代理團隊：員工名冊與職位說明書", "stations": ["ai"] },
+        { "no": "第 9 章", "title": "第一套系統：內容生產線", "stations": ["brand", "knowledge"] },
+        { "no": "第 10 章", "title": "第二套系統：名單磁鐵與自動銷售", "stations": ["sales", "brand"] },
+        { "no": "第 11 章", "title": "第三套系統：客服、知識庫與在地生態", "stations": ["sales", "ops"] },
+        { "no": "第 12 章", "title": "第四套系統：提案、報價與成交追蹤", "stations": ["sales"] },
+        { "no": "第 13 章", "title": "從 SOP 到 AOP：把自己寫成程式", "stations": ["ai", "ops"] },
+        { "no": "第 14 章", "title": "營運儀表板：讓公司自己回報", "stations": ["ops"] },
+        { "no": "第 15 章", "title": "AI 會犯錯，所以你要設計護欄", "stations": ["ops", "ai"] },
+        { "no": "第 16 章", "title": "看不見的地基：無人公司的法律與風險", "stations": ["ops"] },
+        { "no": "第 17 章", "title": "九十天啟動計畫：從生產線到無人公司", "stations": ["validate", "ai"] },
+        { "no": "第 18 章", "title": "當公司無人，人要去哪裡", "stations": ["growth", "mindset"] }
+      ]
+    }
+  ],
+  "quotes": [
+    { "resource": "book-ai-company-of-none", "station": "ai", "chapter": "序章", "text": "未來的公司，不是比誰的人多，是比誰的系統聰明。" },
+    { "resource": "book-ai-company-of-none", "station": "mindset", "chapter": "第 3 章", "text": "AI 取代的是你的手，放大的是你的眼。" },
+    { "resource": "book-ai-company-of-none", "station": "brand", "chapter": "第 9 章", "text": "靈感是最不可靠的員工。" },
+    { "resource": "book-ai-company-of-none", "station": "sales", "chapter": "第 5 章", "text": "信任是養出來的，不是一次就能給予的。" },
+    { "resource": "book-ai-company-of-none", "station": "knowledge", "chapter": "第 8 章", "text": "寫清楚，就是想清楚。" },
+    { "resource": "book-ai-company-of-none", "station": "ops", "chapter": "第 15 章", "text": "護欄從來不是效率的敵人，它是讓你敢踩油門的那份底氣。" },
+    { "resource": "book-ai-company-of-none", "station": "model", "chapter": "第 18 章", "text": "營收，只是達成它的手段；選擇權，才是目的。" },
+    { "resource": "book-ai-company-of-none", "station": "growth", "chapter": "第 18 章", "text": "系統可以複製，但品味與信任不能。而那個不能被複製的，才是你。" }
+  ]
+}
