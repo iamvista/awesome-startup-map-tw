@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：把關注變成成交：銷售頁、提案、報價，以及讓客戶回頭、幫你介紹的經營方式。
 
-共 46 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 45 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（33）
+## 文章與電子報（32）
 
 - ⭐ [東西做好了，為什麼還是賣不動？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：產品做好卻賣不動時，依序檢查有沒有人看見、是不是對的人、是不是對的時機。
 - ⭐ [高端客戶不需要教學：你賣的從來不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：高端客戶要的是問題被解決而不是被教學，把自己定位成能診斷、處方並交付的解題者。
@@ -41,7 +41,6 @@
 - [服務即行銷：AI 時代，最好的行銷是讓人感覺不到在行銷](https://www.vista.tw/blog/service-as-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：最好的行銷是讓服務先建立依賴，讓交易在顧客感覺不到被推銷時自然發生。
 - [我讀《頂尖銷售的底層思維》：賣產品、賣方法，還是賣「非你不可」？](https://www.vista.tw/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：頂尖業務賣非你不可：用 WHY BUY、YOU、NOW 三問建立信任。
 - [2026 年最難賣的不是產品，而是「你」](https://www.vista.tw/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：陌生人先問你憑什麼可信，先用小而具體的成果建立信任，再談課程或顧問方案。
-- [從手寫筆記到 AI 導流，全球藥局如何把里長伯的人情味變成數位護城河？](https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：藥局把熟客手寫筆記與私訊整合成數位名單，用 AI 導流維持人情味又避免漏單。
 - [別再盲目追求流量了：小電商賺大錢的祕密，藏在那只破碗裡](https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：小電商創業先顧好自己的能量與承受否定的耐力，再談選品與流量，才撐得到成果。
 - [銷售不再靠運氣：揭秘日本 B2B 的《The Model》成長法則](https://www.vista.tw/blog/sales-no-longer-rely-on-luck?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：把 B2B 業務拆成行銷、內勤、外勤與客戶成功的分工流程，讓業績不再靠運氣。
 - [《Vista的小聲音》：如何設計有效的行動呼籲](https://www.vista.tw/blog/vistas-little-voice-how-to-design?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2022）：行動呼籲要明確指出下一步，並用橫幅、按鈕與文案抓住注意，讓受眾願意行動。

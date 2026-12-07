@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：募資、合夥、帶團隊，以及轉型、倦怠與退場：讓事業走得久，也讓自己撐得住。
 
-共 31 項免費資源，另有 1 項書與課程放在最後的付費延伸。依日期排列，新的在前。
+共 27 項免費資源，另有 1 項書與課程放在最後的付費延伸。依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（20）
+## 文章與電子報（16）
 
 - [看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：識人不靠閱歷靠框架，用性格五面向與只問過去的四個問題，降低用人看走眼的風險。
 - [《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用一張表把公司目標接到每個人的工作，分清目標與指標、領先與落後指標。
@@ -38,10 +38,6 @@
 - [中小企業導入 AI 的五點關鍵：別為了 AI 而 AI，務實應用才是王道](https://www.vista.tw/blog/sme-ai-adoption-key-points?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：中小企業導入 AI 先鎖定一個具體痛點小步驗證，別因為跟風就一次鋪開全公司。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。
 - [當角馬穿越馬拉河：從劉潤 2025 年度演講看企業如何在困境中突圍](https://www.vista.tw/blog/liurun-2025-annual-speech-evolution?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：景氣乾旱時別追風口，改看生態位的變化，用長期主義與進化能力撐過寒冬。
-- [從百年老舖到零廢棄工廠，大房豆干如何把廢料變黃金，煉出永續商機](https://www.vista.tw/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：百年豆干店把每日數百公噸的豆渣廢料轉成新產品，用循環經濟找到第二條成長曲線。
-- [從渣打大樓咖啡廳到 AI 淨零推手：太創數位如何把訂便當，變成一門碳權好生意？](https://www.vista.tw/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：從咖啡廳代訂午餐起家，把瑣碎行政做成企業訂餐平臺，再加上碳排服務變成新收入。
-- [從手寫筆記到 AI 導流，全球藥局如何把里長伯的人情味變成數位護城河？](https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：藥局把熟客手寫筆記與私訊整合成數位名單，用 AI 導流維持人情味又避免漏單。
-- [從產房到餐桌：臺灣首家「月子經紀」紫莉如何打破母嬰界線，轉型全齡照護](https://www.vista.tw/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：月子經紀業者遇上代理被拆橋與少子化，轉做自有品牌與中央廚房，擴及全齡照護。
 - [建立你的私人董事會：讓成長不再孤單，也不再盲目](https://www.vista.tw/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：找幾位能支持也敢挑戰你的人組成私人董事會，定期檢視方向，避免獨自摸索。
 - [我讀《網紅產品，紅顏易老》：從三隻松鼠的興衰，思考企業經營的戰略轉折點](https://www.vista.tw/blog/i-read-internet-celebrity-products-beauty?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2021）：網紅品牌營收高速成長卻利潤下滑，三隻松鼠案例提醒創業者留意流量紅利後的轉折點。
 - [《我們辦公室沒有人！管理大解放，自由工作團隊如何創造更高績效》：善用雲端服務，以信任管理團隊](https://www.vista.tw/blog/there-is-no-one-in-our?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2015）：遠端團隊管理從信任出發，善用雲端服務與散居各地的員工建立工作默契。

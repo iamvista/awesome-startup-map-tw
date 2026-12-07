@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
 
-46 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+45 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (33)
+## Articles and newsletters (32)
 
 - ⭐ [Even if something is ready, why can’t it be sold?](https://www.vista.tw/en/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): When a finished product won't sell, check in order whether people see it, whether they are the right people, and whether the timing is right.
 - ⭐ [High-end customers don’t need teaching: what you sell is never the method, but how to get things done.](https://www.vista.tw/en/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): High-end clients want problems solved, not lessons; position yourself as someone who diagnoses, prescribes and delivers.
@@ -43,7 +43,6 @@ The maintainer's suggested order. Skip around as you need.
 - [Service is marketing: In the AI era, the best marketing is one that makes people feel that they are not marketing.](https://www.vista.tw/en/blog/service-as-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): The best marketing lets service build reliance, so the sale happens when the customer doesn't feel sold to.
 - [Reading "The Underlying Mindset of Top Sales": Sell Products, Sell Methods, or Sell the "Only-You" Trust?](https://www.vista.tw/en/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Top salespeople sell "only you"; build trust with three questions: WHY BUY, YOU, NOW.
 - [The hardest thing to sell in 2026 is not the product, but "you"](https://www.vista.tw/en/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Strangers first ask why they should trust you; build trust with small, specific results before talking about courses or consulting.
-- [From handwritten notes to AI diversion, how can global pharmacies turn Li Changbo’s human touch into a digital moat?](https://www.vista.tw/en/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A pharmacy merged regulars' handwritten notes and messages into a digital list, using AI routing to keep the personal touch and avoid missed orders.
 - [Stop blindly pursuing traffic: the secret for small e-commerce businesses to make big money is hidden in that broken bowl](https://www.vista.tw/en/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): For a small online store, look after your energy and tolerance for rejection before product and traffic, so you last until results.
 - [Sales no longer rely on luck: revealing the growth rules of "The Model" of Japanese B2B](https://www.vista.tw/en/blog/sales-no-longer-rely-on-luck?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Split B2B sales into marketing, inside sales, field sales and customer success so results stop depending on luck.
 - ["Vista's Little Voice": How to Design Effective Calls to Action](https://www.vista.tw/en/blog/vistas-little-voice-how-to-design?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2022): A call to action should name the next step clearly, using banners, buttons and copy to get attention and make people act.

@@ -23,13 +23,13 @@ Author, speaker and solo-company operator, and maintainer of this map. He entere
 | [Station 00 · Think It Through First](../stations/00-mindset.md) | 43 | 1 |
 | [Station 01 · Finding Your Idea and Positioning](../stations/01-idea.md) | 40 | 1 |
 | [Station 02 · Validation and MVP](../stations/02-validate.md) | 17 | 1 |
-| [Station 03 · Business Model and Pricing](../stations/03-model.md) | 51 | 1 |
+| [Station 03 · Business Model and Pricing](../stations/03-model.md) | 48 | 1 |
 | [Station 04 · Brand and Content Marketing](../stations/04-brand.md) | 117 | 2 |
-| [Station 05 · Sales and Customers](../stations/05-sales.md) | 46 | 2 |
+| [Station 05 · Sales and Customers](../stations/05-sales.md) | 45 | 2 |
 | [Station 06 · Monetizing Expertise](../stations/06-knowledge.md) | 54 | 1 |
 | [Station 07 · One-Person Company and Your AI Team](../stations/07-ai.md) | 47 | 1 |
 | [Station 08 · Operations and Self-Management](../stations/08-ops.md) | 14 | 1 |
-| [Station 09 · Partners, Teams and the Long Game](../stations/09-growth.md) | 31 | 1 |
+| [Station 09 · Partners, Teams and the Long Game](../stations/09-growth.md) | 27 | 1 |
 
 ---
 

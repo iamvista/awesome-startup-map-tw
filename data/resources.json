@@ -1629,43 +1629,6 @@
     "paid": false
   },
   {
-    "id": "from-a-century-old-shop-to-a",
-    "kind": "article",
-    "title": "從百年老舖到零廢棄工廠，大房豆干如何把廢料變黃金，煉出永續商機",
-    "url": "https://www.vista.tw/blog/from-a-century-old-shop-to-a",
-    "date": "2025-12-26",
-    "creator": "vista",
-    "stations": [
-      "growth",
-      "model"
-    ],
-    "roles": [
-      "owner"
-    ],
-    "takeaway": "百年豆干店把每日數百公噸的豆渣廢料轉成新產品，用循環經濟找到第二條成長曲線。",
-    "featured": false,
-    "paid": false
-  },
-  {
-    "id": "from-standard-chartered-building-cafe-to",
-    "kind": "article",
-    "title": "從渣打大樓咖啡廳到 AI 淨零推手：太創數位如何把訂便當，變成一門碳權好生意？",
-    "url": "https://www.vista.tw/blog/from-standard-chartered-building-cafe-to",
-    "date": "2025-12-25",
-    "creator": "vista",
-    "stations": [
-      "growth",
-      "model"
-    ],
-    "roles": [
-      "owner",
-      "founder"
-    ],
-    "takeaway": "從咖啡廳代訂午餐起家，把瑣碎行政做成企業訂餐平臺，再加上碳排服務變成新收入。",
-    "featured": false,
-    "paid": false
-  },
-  {
     "id": "the-key-to-the-survival-of",
     "kind": "article",
     "title": "2026 年個人品牌的生存關鍵，不是被看見，而是被 AI 引用",
@@ -1681,24 +1644,6 @@
       "freelancer"
     ],
     "takeaway": "個人品牌的下一步是讓 AI 認識並引用你，把經驗寫成方法與可被查證的知識資產。",
-    "featured": false,
-    "paid": false
-  },
-  {
-    "id": "from-handwritten-notes-to-ai-diversion",
-    "kind": "article",
-    "title": "從手寫筆記到 AI 導流，全球藥局如何把里長伯的人情味變成數位護城河？",
-    "url": "https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion",
-    "date": "2025-12-24",
-    "creator": "vista",
-    "stations": [
-      "growth",
-      "sales"
-    ],
-    "roles": [
-      "owner"
-    ],
-    "takeaway": "藥局把熟客手寫筆記與私訊整合成數位名單，用 AI 導流維持人情味又避免漏單。",
     "featured": false,
     "paid": false
   },
@@ -1737,24 +1682,6 @@
       "founder"
     ],
     "takeaway": "小電商創業先顧好自己的能量與承受否定的耐力，再談選品與流量，才撐得到成果。",
-    "featured": false,
-    "paid": false
-  },
-  {
-    "id": "from-the-delivery-room-to-the",
-    "kind": "article",
-    "title": "從產房到餐桌：臺灣首家「月子經紀」紫莉如何打破母嬰界線，轉型全齡照護",
-    "url": "https://www.vista.tw/blog/from-the-delivery-room-to-the",
-    "date": "2025-11-23",
-    "creator": "vista",
-    "stations": [
-      "growth",
-      "model"
-    ],
-    "roles": [
-      "owner"
-    ],
-    "takeaway": "月子經紀業者遇上代理被拆橋與少子化，轉做自有品牌與中央廚房，擴及全齡照護。",
     "featured": false,
     "paid": false
   },

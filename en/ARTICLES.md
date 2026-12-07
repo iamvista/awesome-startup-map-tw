@@ -4,7 +4,7 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-207 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
+203 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
 
 ## 2026 (102)
 
@@ -113,17 +113,13 @@
 | [Refuse to be a digital sharecropper: Why do you need to use Vibe Coding to build a digital headquarters in 2026?](https://www.vista.tw/en/blog/refuse-to-be-digital-sharecropper?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [04](stations/04-brand.md), [07](stations/07-ai.md) |
 | [Vista Newsletter No.100: My Take on the Traffic Myth: Don't Treat "Being Seen" as the Only Value](https://iamvista.substack.com/p/vista-no100) | [04](stations/04-brand.md) |
 
-## 2025 (23)
+## 2025 (19)
 
 | Article | Station |
 |---|---|
-| [From a century-old shop to a zero-waste factory, how Dafang Dougan turns waste into gold and creates sustainable business opportunities](https://www.vista.tw/en/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md), [03](stations/03-model.md) |
-| [From Standard Chartered Building Cafe to AI Net-Zero Promoter: How does Taichuang Digital turn lunch box ordering into a good carbon rights business?](https://www.vista.tw/en/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md), [03](stations/03-model.md) |
 | [The key to the survival of personal brands in 2026 is not to be seen, but to be cited by AI](https://www.vista.tw/en/blog/the-key-to-the-survival-of?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [04](stations/04-brand.md), [01](stations/01-idea.md) |
-| [From handwritten notes to AI diversion, how can global pharmacies turn Li Changbo’s human touch into a digital moat?](https://www.vista.tw/en/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md), [05](stations/05-sales.md) |
 | ⭐ [High-end customers don’t need teaching: what you sell is never the method, but how to get things done.](https://www.vista.tw/en/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [05](stations/05-sales.md), [06](stations/06-knowledge.md) |
 | [Stop blindly pursuing traffic: the secret for small e-commerce businesses to make big money is hidden in that broken bowl](https://www.vista.tw/en/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [00](stations/00-mindset.md), [05](stations/05-sales.md) |
-| [From the delivery room to the dining table: How Taiwan’s first “confinement agency” Zili broke the boundary between mother and baby and transformed into full-age care](https://www.vista.tw/en/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md), [03](stations/03-model.md) |
 | [I watched "One Click to Profit": Catch the train of the sharing economy era and expand your multifaceted life](https://www.vista.tw/en/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [03](stations/03-model.md), [06](stations/06-knowledge.md) |
 | ⭐ [A cruel watershed in the AI era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [06](stations/06-knowledge.md), [03](stations/03-model.md) |
 | [Build your private board of directors: let growth no longer be lonely or blind](https://www.vista.tw/en/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md), [00](stations/00-mindset.md) |

@@ -6,7 +6,7 @@
 
 **このステップで答えること**：資金調達、共同経営、チームづくり、そして転換、燃え尽き、撤退。事業を長く続け、自分も持ちこたえられるようにする。
 
-無料リソース 31 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。日付の新しい順に並べています。
+無料リソース 27 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。日付の新しい順に並べています。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（20）
+## 記事とニュースレター（16）
 
 - [人が正確であるかどうかは、思っているよりも経験と関係がない：『人を知る：正しい人を選び、正確に判断し、雇用を決定する方法』を読んだ感想](https://www.vista.tw/ja/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人を見抜く力は経験ではなく枠組みで決まる。性格の5つの側面と「過去だけを問う」4つの質問で、採用の見誤りを減らす。
 - [「高いコラボレーション チームを引き出す OGSM 2.0」の読書体験: 会社は目標を調整するために表を使用しており、年末の自己評価は論文を提出することになっています](https://www.vista.tw/ja/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：1枚の表で会社の目標を一人ひとりの仕事につなぎ、目標と指標、先行指標と遅行指標を切り分ける。
@@ -40,10 +40,6 @@
 - [中小企業がAIを導入する5つのポイント：AIのためにAIを使うのではなく、実践的に活用することが大切](https://www.vista.tw/ja/blog/sme-ai-adoption-key-points?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：中小企業の AI 導入は、まず具体的な課題を1つに絞って小さく検証する。流行に乗って全社に一気に広げない。
 - [上司の世界観を再ロードする: 体系的な思考から基礎となるビジネス ロジックへの完全なアップグレード](https://www.vista.tw/ja/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ビジネスの洞察、当事者意識、仕組み、イノベーションの4つの面から、経済のダッシュボードと経営者の根底の論理を見直す。
 - [ヌーがマラ川を渡るとき: Liu Run の 2025 年の年次講演から、企業がどのように困難を突破できるかを知る](https://www.vista.tw/ja/blog/liurun-2025-annual-speech-evolution?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：不況のときは流行を追わず、生態的地位の変化を見る。長期主義と進化する力で冬を乗り切る。
-- [創業 100 年の店舗から廃棄物ゼロの工場まで、Dafang Dougan が廃棄物を金に変え、持続可能なビジネスチャンスを生み出す方法](https://www.vista.tw/ja/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：百年の豆干店が、毎日数百トンの豆かすを新製品に変えた。循環経済で第二の成長曲線を見つける。
-- [Standard Chartered Building Cafe から AI Net-Zero プロモーターまで: Taichuang Digital はどのようにして弁当の注文を優れた炭素権利ビジネスに変えているのでしょうか?](https://www.vista.tw/ja/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：カフェでの昼食の代行手配から始め、細かな事務を法人向けの注文プラットフォームにした。炭素排出のサービスを加えて新しい収入にした。
-- [手書きのメモから AI の転用まで、世界の薬局はどのようにして李長波氏の人間味をデジタルの堀に変えることができるのでしょうか?](https://www.vista.tw/ja/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：薬局が常連客の手書きメモとメッセージをデジタルのリストにまとめた。AI で誘導して人情味を保ちつつ、注文の取りこぼしを防ぐ。
-- [分娩室から食卓まで：台湾初の「監禁代理店」Zili がいかにして母子の境界を打ち破り、全年齢ケアに変革したか](https://www.vista.tw/ja/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：産後ケアの仲介業者が、代理店の切り離しと少子化に直面し、自社ブランドとセントラルキッチンへ転換して、全年齢のケアへ広げた。
 - [プライベートな取締役会を構築: 成長を孤立させたり、盲目にしたりする必要はもうありません](https://www.vista.tw/ja/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：支えてくれつつ、あえて異論も言ってくれる数人で私的な取締役会をつくる。定期的に方向を見直し、一人で手探りするのを避ける。
 - [『ネットセレブ商品、美人は老けやすい』を読んだ：三リスの栄枯盛衰から、事業運営の戦略的転換点を考える](https://www.vista.tw/ja/blog/i-read-internet-celebrity-products-beauty?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2021）：インフルエンサー商品の売上は急成長しても利益が落ちる。三只松鼠の事例が、流量の恩恵のあとの転換点に注意を促す。
 - [「うちのオフィスには誰もいないよ！」経営の大解放 自由な仕事チームがより高いパフォーマンスを生み出すには クラウドサービスを上手に活用して経営陣を信頼しよう](https://www.vista.tw/ja/blog/there-is-no-one-in-our?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2015）：リモートチームの管理は信頼から始まる。クラウドサービスを使い、各地に散らばる社員と仕事の呼吸を築く。

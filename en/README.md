@@ -14,7 +14,7 @@ Startup experience scattered across blogs, books, courses, newsletters and inter
 The map starts from the articles, books, courses and interviews of Vista Cheng (鄭緯筌), and focuses on one-person companies, freelancers, monetizing expertise and small businesses: businesses that one person or a small team can run without large fundraising. Other startup teachers, consultants and founders are welcome to [join the map](JOIN.md) or [recommend a startup resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 207 articles and newsletters | 65 videos and podcasts | 1 slide deck | 28 free tools and courses | 2 paid extras | 1 author
+10 stations | 203 articles and newsletters | 65 videos and podcasts | 1 slide deck | 28 free tools and courses | 2 paid extras | 1 author
 <!-- END:stats -->
 
 ---
@@ -62,13 +62,13 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 - **[Station 00 · Think It Through First](stations/00-mindset.md)** (43 items + 1 paid): Before you start a business, think through whether to do it, when to quit your job, and whether your savings and skills are enough.
 - **[Station 01 · Finding Your Idea and Positioning](stations/01-idea.md)** (40 items + 1 paid): What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
 - **[Station 02 · Validation and MVP](stations/02-validate.md)** (17 items + 1 paid): Before putting in serious money, use interviews, pre-sales and a minimum product to confirm people will really pay.
-- **[Station 03 · Business Model and Pricing](stations/03-model.md)** (51 items + 1 paid): Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
+- **[Station 03 · Business Model and Pricing](stations/03-model.md)** (48 items + 1 paid): Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 - **[Station 04 · Brand and Content Marketing](stations/04-brand.md)** (117 items + 2 paid): Get the right people to know, remember and trust you: personal brand, content marketing and community.
-- **[Station 05 · Sales and Customers](stations/05-sales.md)** (46 items + 2 paid): Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
+- **[Station 05 · Sales and Customers](stations/05-sales.md)** (45 items + 2 paid): Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
 - **[Station 06 · Monetizing Expertise](stations/06-knowledge.md)** (54 items + 1 paid): Turn expertise into income: speaking, consulting, online courses, newsletters, subscriptions and books.
 - **[Station 07 · One-Person Company and Your AI Team](stations/07-ai.md)** (47 items + 1 paid): One person producing a team's output: the solo-company mindset, dividing work among AI staff and automating workflows.
 - **[Station 08 · Operations and Self-Management](stations/08-ops.md)** (14 items + 1 paid): Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Resources on bookkeeping, tax and legal matters are still being collected; recommendations welcome.
-- **[Station 09 · Partners, Teams and the Long Game](stations/09-growth.md)** (31 items + 1 paid): Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
+- **[Station 09 · Partners, Teams and the Long Game](stations/09-growth.md)** (27 items + 1 paid): Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
 <!-- END:stations -->
 
 **Not sure where to begin? Try these first:**

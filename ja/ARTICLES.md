@@ -4,7 +4,7 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-207 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+203 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
 ## 2026（102）
 
@@ -113,17 +113,13 @@
 | [デジタル小作人になることを拒否する: 2026 年にデジタル本社を構築するために Vibe コーディングを使用する必要があるのはなぜですか?](https://www.vista.tw/ja/blog/refuse-to-be-digital-sharecropper?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [04](stations/04-brand.md)、[07](stations/07-ai.md) |
 | [Vista ニュースレター No.100：流量神話への私の解釈。「見られること」を唯一の価値にしない](https://iamvista.substack.com/p/vista-no100) | [04](stations/04-brand.md) |
 
-## 2025（23）
+## 2025（19）
 
 | 記事 | ステップ |
 |---|---|
-| [創業 100 年の店舗から廃棄物ゼロの工場まで、Dafang Dougan が廃棄物を金に変え、持続可能なビジネスチャンスを生み出す方法](https://www.vista.tw/ja/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
-| [Standard Chartered Building Cafe から AI Net-Zero プロモーターまで: Taichuang Digital はどのようにして弁当の注文を優れた炭素権利ビジネスに変えているのでしょうか?](https://www.vista.tw/ja/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [2026 年に個人ブランドが生き残る鍵は目に見えることではなく、AI によって引用されることです](https://www.vista.tw/ja/blog/the-key-to-the-survival-of?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [04](stations/04-brand.md)、[01](stations/01-idea.md) |
-| [手書きのメモから AI の転用まで、世界の薬局はどのようにして李長波氏の人間味をデジタルの堀に変えることができるのでしょうか?](https://www.vista.tw/ja/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md)、[05](stations/05-sales.md) |
 | ⭐ [ハイエンドの顧客には教える必要はありません。何を売るかは決して方法ではなく、物事を成し遂げる方法です。](https://www.vista.tw/ja/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [05](stations/05-sales.md)、[06](stations/06-knowledge.md) |
 | [やみくもにトラフィックを追い求めるのはやめましょう: 小規模な電子商取引企業が大金を稼ぐ秘密は、壊れたボウルに隠されています](https://www.vista.tw/ja/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [00](stations/00-mindset.md)、[05](stations/05-sales.md) |
-| [分娩室から食卓まで：台湾初の「監禁代理店」Zili がいかにして母子の境界を打ち破り、全年齢ケアに変革したか](https://www.vista.tw/ja/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [「One Click to Profit」を観ました：シェアリングエコノミー時代の列車に乗り、多角的な人生を広げましょう](https://www.vista.tw/ja/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md)、[06](stations/06-knowledge.md) |
 | ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [06](stations/06-knowledge.md)、[03](stations/03-model.md) |
 | [プライベートな取締役会を構築: 成長を孤立させたり、盲目にしたりする必要はもうありません](https://www.vista.tw/ja/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md)、[00](stations/00-mindset.md) |

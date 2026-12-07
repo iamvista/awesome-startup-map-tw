@@ -6,7 +6,7 @@
 
 **What this station answers**: Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
 
-31 free resources, plus 1 paid book or course under "Paid extras" at the end. Ordered by date, newest first.
+27 free resources, plus 1 paid book or course under "Paid extras" at the end. Ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (20)
+## Articles and newsletters (16)
 
 - [Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading "Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...](https://www.vista.tw/en/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): You choose people better with a framework than with experience: five personality dimensions and four questions about the past.
 - [Reading experience of "OGSM 2.0 Bringing Out High Collaboration Teams": The company uses a table to align the goals, and your year-end self-evaluation is to turn in the paper](https://www.vista.tw/en/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): One table links company goals to everyone's daily work and separates goals from metrics, leading from lagging.
@@ -40,10 +40,6 @@ The maintainer's suggested order. Skip around as you need.
 - [Five key points for small and medium-sized enterprises to introduce AI: Don’t use AI for the sake of AI, pragmatic application is the way to go](https://www.vista.tw/en/blog/sme-ai-adoption-key-points?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Small and mid-sized businesses adopting AI should pick one concrete pain point and test in small steps, not roll out company-wide to follow trends.
 - [Reloading the boss’s worldview: a complete upgrade from systematic thinking to the underlying business logic](https://www.vista.tw/en/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Revisit the economic dashboard and an owner's underlying logic through four lenses: business insight, accountability, systems and innovation.
 - [When wildebeest crosses the Mara River: See how companies can break through difficulties from Liu Run's 2025 annual speech](https://www.vista.tw/en/blog/liurun-2025-annual-speech-evolution?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): In a downturn, don't chase trends; watch changes in your niche and endure with a long-term view and ability to evolve.
-- [From a century-old shop to a zero-waste factory, how Dafang Dougan turns waste into gold and creates sustainable business opportunities](https://www.vista.tw/en/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A century-old tofu-skin shop turned hundreds of tons of daily soy pulp waste into new products, finding a second growth curve in circular economy.
-- [From Standard Chartered Building Cafe to AI Net-Zero Promoter: How does Taichuang Digital turn lunch box ordering into a good carbon rights business?](https://www.vista.tw/en/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Starting from lunch ordering at a cafe, it turned small admin tasks into a corporate catering platform, then added a carbon-emissions service as new revenue.
-- [From handwritten notes to AI diversion, how can global pharmacies turn Li Changbo’s human touch into a digital moat?](https://www.vista.tw/en/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A pharmacy merged regulars' handwritten notes and messages into a digital list, using AI routing to keep the personal touch and avoid missed orders.
-- [From the delivery room to the dining table: How Taiwan’s first “confinement agency” Zili broke the boundary between mother and baby and transformed into full-age care](https://www.vista.tw/en/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A postnatal care agency facing lost agents and falling births moved to its own brand and a central kitchen, expanding to all-age care.
 - [Build your private board of directors: let growth no longer be lonely or blind](https://www.vista.tw/en/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Form a private board of people who both support and challenge you, and review direction regularly instead of feeling your way alone.
 - [I read "Internet celebrity products, beauty is easy to age": From the rise and fall of three squirrels, thinking about the strategic turning point of business operations](https://www.vista.tw/en/blog/i-read-internet-celebrity-products-beauty?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2021): Influencer brands show fast revenue growth with falling profit; the Three Squirrels case warns founders about the turn after the traffic dividend.
 - ["There is no one in our office!" The Great Liberation of Management, How Free Work Teams Can Create Higher Performance": Make good use of cloud services to trust the management team](https://www.vista.tw/en/blog/there-is-no-one-in-our?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2015): Remote team management starts from trust, using cloud services to build working rapport with people in different places.

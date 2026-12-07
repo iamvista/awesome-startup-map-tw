@@ -21,13 +21,13 @@
 | [第 00 站｜想清楚再出发](../stations/00-mindset.md) | 43 | 1 |
 | [第 01 站｜找题目与定位](../stations/01-idea.md) | 40 | 1 |
 | [第 02 站｜验证与最小产品](../stations/02-validate.md) | 17 | 1 |
-| [第 03 站｜商业模式与定价](../stations/03-model.md) | 51 | 1 |
+| [第 03 站｜商业模式与定价](../stations/03-model.md) | 48 | 1 |
 | [第 04 站｜品牌与内容行销](../stations/04-brand.md) | 117 | 2 |
-| [第 05 站｜销售与客户](../stations/05-sales.md) | 46 | 2 |
+| [第 05 站｜销售与客户](../stations/05-sales.md) | 45 | 2 |
 | [第 06 站｜知识变现](../stations/06-knowledge.md) | 54 | 1 |
 | [第 07 站｜一人公司与 AI 军团](../stations/07-ai.md) | 47 | 1 |
 | [第 08 站｜营运与自我管理](../stations/08-ops.md) | 14 | 1 |
-| [第 09 站｜合作、团队与长期经营](../stations/09-growth.md) | 31 | 1 |
+| [第 09 站｜合作、团队与长期经营](../stations/09-growth.md) | 27 | 1 |
 
 ---
 

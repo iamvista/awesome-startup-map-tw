@@ -31,10 +31,10 @@
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 - [AI 時代の起業リーダーシップ（抜粋版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：リーダーシップは人を多く管理することではなく、自分で育っていく仕組みを設計すること。
 - [上司の世界観を再ロードする: 体系的な思考から基礎となるビジネス ロジックへの完全なアップグレード](https://www.vista.tw/ja/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ビジネスの洞察、当事者意識、仕組み、イノベーションの4つの面から、経済のダッシュボードと経営者の根底の論理を見直す。
-- [Standard Chartered Building Cafe から AI Net-Zero プロモーターまで: Taichuang Digital はどのようにして弁当の注文を優れた炭素権利ビジネスに変えているのでしょうか?](https://www.vista.tw/ja/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：カフェでの昼食の代行手配から始め、細かな事務を法人向けの注文プラットフォームにした。炭素排出のサービスを加えて新しい収入にした。
 - [29 分いただければ、100 万ドルを稼ぐ方法を教えます: ゼロからビジネスを始めるためのフィールドノート](https://www.vista.tw/ja/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：Priestley の五段階起業法：勢いではなく構造とリズムで、アイデアを一歩ずつ事業にする。
 - [Vista 読書案内『プラットフォーム経済モデル』](https://www.youtube.com/watch?v=ivTih1N-7iY)（自主制作・Vista Cheng、2023）：まずプラットフォーム経済の人の流れ、商品の流れ、お金の流れの論理を理解してから、競争への参加を考える。
 - [『Vistaの小さな声』EP.86 新事業の根底の論理をつくるには feat. 策略思維商學院院長の孫治華](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（ポッドキャスト・Vista Cheng、2022）：戦略コンサルタントが、新事業の根底の論理を語り、自分の事業計画も共有する。
+- [『Vistaの小さな声』EP.58 ポストコロナ時代に勝ち抜くには feat. 村露國際有限公司総経理の楊平逸](https://www.youtube.com/watch?v=9BLgvVtph7o)（ポッドキャスト・Vista Cheng、2022）：食品ブランドの経営者が、起業の理念、ビジネスモデル、起業家へのアドバイスを共有する。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 

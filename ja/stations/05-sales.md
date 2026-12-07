@@ -6,7 +6,7 @@
 
 **このステップで答えること**：関心を成約に変える。セールスページ、提案、見積もり、そして顧客が戻ってきて紹介してくれる運営の仕方。
 
-無料リソース 46 件。ほかに書籍と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 45 件。ほかに書籍と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（33）
+## 記事とニュースレター（32）
 
 - ⭐ [準備ができているのに、なぜ売れないのでしょうか？](https://www.vista.tw/ja/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：製品ができても売れないときは、見られているか、正しい相手か、正しいタイミングかの順に点検する。
 - ⭐ [ハイエンドの顧客には教える必要はありません。何を売るかは決して方法ではなく、物事を成し遂げる方法です。](https://www.vista.tw/ja/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：高単価の顧客が求めるのは教えてもらうことではなく、問題が解決されること。診断、処方、納品までできる問題解決者として自分を位置づける。
@@ -43,7 +43,6 @@
 - [サービスはマーケティングである: AI 時代における最良のマーケティングは、人々にマーケティングを行っていないと感じさせるものです。](https://www.vista.tw/ja/blog/service-as-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：最良のマーケティングは、サービスで先に頼られる関係を築き、顧客が売り込まれたと感じないうちに取引が成立すること。
 - [『頂尖銷售的底層思維』を読む——商品を売るのか、方法を売るのか、それとも「あなたしかいない」という信頼を売るのか？](https://www.vista.tw/ja/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：トップ営業が売るのは「あなたでなければ」。WHY BUY、YOU、NOW の3つの問いで信頼を築く。
 - [2026 年に売るのが最も難しいのは製品ではなく「あなた」です](https://www.vista.tw/ja/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見知らぬ人はまず、あなたが信頼できる理由を問う。小さく具体的な成果で信頼を築いてから、講座やコンサルの話をする。
-- [手書きのメモから AI の転用まで、世界の薬局はどのようにして李長波氏の人間味をデジタルの堀に変えることができるのでしょうか?](https://www.vista.tw/ja/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：薬局が常連客の手書きメモとメッセージをデジタルのリストにまとめた。AI で誘導して人情味を保ちつつ、注文の取りこぼしを防ぐ。
 - [やみくもにトラフィックを追い求めるのはやめましょう: 小規模な電子商取引企業が大金を稼ぐ秘密は、壊れたボウルに隠されています](https://www.vista.tw/ja/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：闇雲にアクセスを追わない。小さな EC の起業では、まず自分のエネルギーと否定に耐える粘りを整えてから、商品選びと集客を考える。
 - [売上はもはや運に頼らない：日本のB2Bの「モデル」の成長ルールを明らかにする](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：B2B の営業をマーケティング、内勤、外勤、カスタマーサクセスの分業フローに分け、成績を運任せにしない。
 - [『Vistaの小さな声』: 効果的な行動喚起をデザインする方法](https://www.vista.tw/ja/blog/vistas-little-voice-how-to-design?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2022）：行動喚起は次の一歩をはっきり示し、バナー、ボタン、コピーで注意を引いて、相手に動いてもらう。

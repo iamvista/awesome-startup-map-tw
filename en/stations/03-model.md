@@ -6,7 +6,7 @@
 
 **What this station answers**: Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
-51 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+48 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (36)
+## Articles and newsletters (33)
 
 - ⭐ [How do I design digital products when I publish five manuals a week?](https://www.vista.tw/en/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Pick topics from questions people keep asking you, solve one stuck point per book, then price with founding and bundle offers.
 - ⭐ [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Eight knowledge-monetization models, from agency services to digital products, with the math redone for Taiwan's prices and market.
@@ -36,9 +36,6 @@ The maintainer's suggested order. Skip around as you need.
 - [When information is no longer valuable, what should creators sell to the market - Listen to Jasmine Star talk about hybrid solutions](https://www.vista.tw/en/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Once information is cheap, sell outcomes: combine courses, coaching and services into a hybrid offer and reprice it.
 - [Understand these five things and you will see through any business: a one-person company does not have to spend 2 million to study for an MBA](https://www.vista.tw/en/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Any business breaks into five necessary parts; skip the expensive MBA, start doing, and keep what you learn.
 - [Reloading the boss’s worldview: a complete upgrade from systematic thinking to the underlying business logic](https://www.vista.tw/en/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Revisit the economic dashboard and an owner's underlying logic through four lenses: business insight, accountability, systems and innovation.
-- [From a century-old shop to a zero-waste factory, how Dafang Dougan turns waste into gold and creates sustainable business opportunities](https://www.vista.tw/en/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A century-old tofu-skin shop turned hundreds of tons of daily soy pulp waste into new products, finding a second growth curve in circular economy.
-- [From Standard Chartered Building Cafe to AI Net-Zero Promoter: How does Taichuang Digital turn lunch box ordering into a good carbon rights business?](https://www.vista.tw/en/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Starting from lunch ordering at a cafe, it turned small admin tasks into a corporate catering platform, then added a carbon-emissions service as new revenue.
-- [From the delivery room to the dining table: How Taiwan’s first “confinement agency” Zili broke the boundary between mother and baby and transformed into full-age care](https://www.vista.tw/en/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): A postnatal care agency facing lost agents and falling births moved to its own brand and a central kitchen, expanding to all-age care.
 - [I watched "One Click to Profit": Catch the train of the sharing economy era and expand your multifaceted life](https://www.vista.tw/en/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Take stock of your knowledge, skills and belongings to find resources you can monetize and depend less on a single salary.
 - [Give me 29 minutes and I’ll teach you how to make $1 million: field notes on starting a business from scratch](https://www.vista.tw/en/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Priestley's five-stage method: replace hype with structure and rhythm, and turn an idea into a business step by step.
 - [Vista Newsletter No.91: Opening New Side Business Possibilities With AI](https://iamvista.substack.com/p/vista-no91-ai) (2025): Use AI to build online income from scratch and get a side business going.

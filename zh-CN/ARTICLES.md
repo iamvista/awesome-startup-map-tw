@@ -2,7 +2,7 @@
 
 # 全部文章
 
-共 207 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
+共 203 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
 
 ## 2026（102）
 
@@ -111,17 +111,13 @@
 | [拒绝当数位佃农：2026 年，为何你需要用 Vibe Coding 打造数位总部？](https://www.vista.tw/blog/refuse-to-be-digital-sharecropper?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [04](stations/04-brand.md)、[07](stations/07-ai.md) |
 | [Vista电子报 No.100：我对流量迷思的解读，别把「被看见」当成唯一的价值](https://iamvista.substack.com/p/vista-no100) | [04](stations/04-brand.md) |
 
-## 2025（23）
+## 2025（19）
 
 | 文章 | 站别 |
 |---|---|
-| [从百年老铺到零废弃工厂，大房豆干如何把废料变黄金，炼出永续商机](https://www.vista.tw/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
-| [从渣打大楼咖啡厅到 AI 净零推手：太创数位如何把订便当，变成一门碳权好生意？](https://www.vista.tw/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [2026 年个人品牌的生存关键，不是被看见，而是被 AI 引用](https://www.vista.tw/blog/the-key-to-the-survival-of?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [04](stations/04-brand.md)、[01](stations/01-idea.md) |
-| [从手写笔记到 AI 导流，全球药局如何把里长伯的人情味变成数位护城河？](https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md)、[05](stations/05-sales.md) |
 | ⭐ [高端客户不需要教学：你卖的从来不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [05](stations/05-sales.md)、[06](stations/06-knowledge.md) |
 | [别再盲目追求流量了：小电商赚大钱的秘密，藏在那只破碗里](https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [00](stations/00-mindset.md)、[05](stations/05-sales.md) |
-| [从产房到餐桌：台湾首家「月子经纪」紫莉如何打破母婴界线，转型全龄照护](https://www.vista.tw/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [我看《一键获利》：搭上共享经济时代的列车，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md)、[06](stations/06-knowledge.md) |
 | ⭐ [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [06](stations/06-knowledge.md)、[03](stations/03-model.md) |
 | [建立你的私人董事会：让成长不再孤单，也不再盲目](https://www.vista.tw/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md)、[00](stations/00-mindset.md) |

@@ -2,7 +2,7 @@
 
 # 全部文章
 
-共 207 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
+共 203 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
 
 ## 2026（102）
 
@@ -111,17 +111,13 @@
 | [拒絕當數位佃農：2026 年，為何你需要用 Vibe Coding 打造數位總部？](https://www.vista.tw/blog/refuse-to-be-digital-sharecropper?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [04](stations/04-brand.md)、[07](stations/07-ai.md) |
 | [Vista電子報 No.100：我對流量迷思的解讀，別把「被看見」當成唯一的價值](https://iamvista.substack.com/p/vista-no100) | [04](stations/04-brand.md) |
 
-## 2025（23）
+## 2025（19）
 
 | 文章 | 站別 |
 |---|---|
-| [從百年老舖到零廢棄工廠，大房豆干如何把廢料變黃金，煉出永續商機](https://www.vista.tw/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
-| [從渣打大樓咖啡廳到 AI 淨零推手：太創數位如何把訂便當，變成一門碳權好生意？](https://www.vista.tw/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [2026 年個人品牌的生存關鍵，不是被看見，而是被 AI 引用](https://www.vista.tw/blog/the-key-to-the-survival-of?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [04](stations/04-brand.md)、[01](stations/01-idea.md) |
-| [從手寫筆記到 AI 導流，全球藥局如何把里長伯的人情味變成數位護城河？](https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md)、[05](stations/05-sales.md) |
 | ⭐ [高端客戶不需要教學：你賣的從來不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [05](stations/05-sales.md)、[06](stations/06-knowledge.md) |
 | [別再盲目追求流量了：小電商賺大錢的祕密，藏在那只破碗裡](https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [00](stations/00-mindset.md)、[05](stations/05-sales.md) |
-| [從產房到餐桌：臺灣首家「月子經紀」紫莉如何打破母嬰界線，轉型全齡照護](https://www.vista.tw/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md)、[03](stations/03-model.md) |
 | [我看《一鍵獲利》：搭上共享經濟時代的列車，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [03](stations/03-model.md)、[06](stations/06-knowledge.md) |
 | ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [06](stations/06-knowledge.md)、[03](stations/03-model.md) |
 | [建立你的私人董事會：讓成長不再孤單，也不再盲目](https://www.vista.tw/blog/build-your-private-board-of-directors?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md)、[00](stations/00-mindset.md) |

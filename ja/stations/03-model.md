@@ -6,7 +6,7 @@
 
 **このステップで答えること**：お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-無料リソース 51 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 48 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（36）
+## 記事とニュースレター（33）
 
 - ⭐ [週に 5 冊のマニュアルを発行する場合、デジタル製品をどのようにデザインすればよいでしょうか?](https://www.vista.tw/ja/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：他人から繰り返し聞かれる質問からテーマを選び、1冊で1つの悩みだけを解決し、創設価格とセット販売で価格を決めてデジタル商品を出す。
 - ⭐ [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識の収益化の8つの型を、代行サービスからデジタル商品まで一つずつ試算する。台湾に移すなら価格と市場の見積もり直しが必要。
@@ -36,9 +36,6 @@
 - [情報に価値がなくなったとき、クリエイターは市場に何を売るべきか - ハイブリッド ソリューションについての Jasmine Star の話を聞く](https://www.vista.tw/ja/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：情報に価値がなくなったあとは成果を売る。講座、コーチング、サービスを組み合わせたハイブリッド型のプランにして価格を見直す。
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 - [上司の世界観を再ロードする: 体系的な思考から基礎となるビジネス ロジックへの完全なアップグレード](https://www.vista.tw/ja/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ビジネスの洞察、当事者意識、仕組み、イノベーションの4つの面から、経済のダッシュボードと経営者の根底の論理を見直す。
-- [創業 100 年の店舗から廃棄物ゼロの工場まで、Dafang Dougan が廃棄物を金に変え、持続可能なビジネスチャンスを生み出す方法](https://www.vista.tw/ja/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：百年の豆干店が、毎日数百トンの豆かすを新製品に変えた。循環経済で第二の成長曲線を見つける。
-- [Standard Chartered Building Cafe から AI Net-Zero プロモーターまで: Taichuang Digital はどのようにして弁当の注文を優れた炭素権利ビジネスに変えているのでしょうか?](https://www.vista.tw/ja/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：カフェでの昼食の代行手配から始め、細かな事務を法人向けの注文プラットフォームにした。炭素排出のサービスを加えて新しい収入にした。
-- [分娩室から食卓まで：台湾初の「監禁代理店」Zili がいかにして母子の境界を打ち破り、全年齢ケアに変革したか](https://www.vista.tw/ja/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：産後ケアの仲介業者が、代理店の切り離しと少子化に直面し、自社ブランドとセントラルキッチンへ転換して、全年齢のケアへ広げた。
 - [「One Click to Profit」を観ました：シェアリングエコノミー時代の列車に乗り、多角的な人生を広げましょう](https://www.vista.tw/ja/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：自分の知識、スキル、持ち物を棚卸しして、収益化できる資源を見つけ、1つの給与への依存を減らす。
 - [29 分いただければ、100 万ドルを稼ぐ方法を教えます: ゼロからビジネスを始めるためのフィールドノート](https://www.vista.tw/ja/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：Priestley の五段階起業法：勢いではなく構造とリズムで、アイデアを一歩ずつ事業にする。
 - [Vista ニュースレター No.91：AI で副業の新しい可能性を開く](https://iamvista.substack.com/p/vista-no91-ai)（2025）：AI を使ってゼロからオンライン収入をつくり、副業を軌道に乗せる。

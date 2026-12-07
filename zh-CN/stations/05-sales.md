@@ -4,7 +4,7 @@
 
 **这一站回答什么**：把关注变成成交：销售页、提案、报价，以及让客户回头、帮你介绍的经营方式。
 
-共 46 项免费资源，另有 2 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 45 项免费资源，另有 2 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（33）
+## 文章与电子报（32）
 
 - ⭐ [东西做好了，为什么还是卖不动？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：产品做好却卖不动时，依序检查有没有人看见、是不是对的人、是不是对的时机。
 - ⭐ [高端客户不需要教学：你卖的从来不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：高端客户要的是问题被解决而不是被教学，把自己定位成能诊断、处方并交付的解题者。
@@ -41,7 +41,6 @@
 - [服务即行销：AI 时代，最好的行销是让人感觉不到在行销](https://www.vista.tw/blog/service-as-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：最好的行销是让服务先建立依赖，让交易在顾客感觉不到被推销时自然发生。
 - [我读《顶尖销售的底层思维》：卖产品、卖方法，还是卖「非你不可」？](https://www.vista.tw/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：顶尖业务卖非你不可：用 WHY BUY、YOU、NOW 三问建立信任。
 - [2026 年最难卖的不是产品，而是「你」](https://www.vista.tw/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：陌生人先问你凭什么可信，先用小而具体的成果建立信任，再谈课程或顾问方案。
-- [从手写笔记到 AI 导流，全球药局如何把里长伯的人情味变成数位护城河？](https://www.vista.tw/blog/from-handwritten-notes-to-ai-diversion?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：药局把熟客手写笔记与私讯整合成数位名单，用 AI 导流维持人情味又避免漏单。
 - [别再盲目追求流量了：小电商赚大钱的秘密，藏在那只破碗里](https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：小电商创业先顾好自己的能量与承受否定的耐力，再谈选品与流量，才撑得到成果。
 - [销售不再靠运气：揭秘日本 B2B 的《The Model》成长法则](https://www.vista.tw/blog/sales-no-longer-rely-on-luck?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：把 B2B 业务拆成行销、内勤、外勤与客户成功的分工流程，让业绩不再靠运气。
 - [《Vista的小声音》：如何设计有效的行动呼吁](https://www.vista.tw/blog/vistas-little-voice-how-to-design?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2022）：行动呼吁要明确指出下一步，并用横幅、按钮与文案抓住注意，让受众愿意行动。

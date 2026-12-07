@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
-共 51 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 48 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（36）
+## 文章與電子報（33）
 
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。
@@ -34,9 +34,6 @@
 - [當資訊不再值錢，創作者該把什麼賣給市場——聽 Jasmine Star 談混合式方案的心得](https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：資訊不值錢之後改賣成果，把課程、教練與服務組成混合式方案並重新定價。
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。
-- [從百年老舖到零廢棄工廠，大房豆干如何把廢料變黃金，煉出永續商機](https://www.vista.tw/blog/from-a-century-old-shop-to-a?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：百年豆干店把每日數百公噸的豆渣廢料轉成新產品，用循環經濟找到第二條成長曲線。
-- [從渣打大樓咖啡廳到 AI 淨零推手：太創數位如何把訂便當，變成一門碳權好生意？](https://www.vista.tw/blog/from-standard-chartered-building-cafe-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：從咖啡廳代訂午餐起家，把瑣碎行政做成企業訂餐平臺，再加上碳排服務變成新收入。
-- [從產房到餐桌：臺灣首家「月子經紀」紫莉如何打破母嬰界線，轉型全齡照護](https://www.vista.tw/blog/from-the-delivery-room-to-the?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：月子經紀業者遇上代理被拆橋與少子化，轉做自有品牌與中央廚房，擴及全齡照護。
 - [我看《一鍵獲利》：搭上共享經濟時代的列車，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：先盤點自己的知識、技能與物品，找出可變現的資源，減少對單一薪水的依賴。
 - [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。
 - [Vista電子報 No.91：用 AI 開啟副業新可能](https://iamvista.substack.com/p/vista-no91-ai)（2025）：用 AI 從零開始打造線上收入，把副業做起來。
