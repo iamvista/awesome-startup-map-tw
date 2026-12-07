@@ -35,12 +35,12 @@
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。
 - [我看《一鍵獲利》：搭上共享經濟時代的列車，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：先盤點自己的知識、技能與物品，找出可變現的資源，減少對單一薪水的依賴。
-- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。
+- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [Vista電子報 No.91：用 AI 開啟副業新可能](https://iamvista.substack.com/p/vista-no91-ai)（2025）：用 AI 從零開始打造線上收入，把副業做起來。
 - [Dan Koe：打造一人公司商業模式，如何把自己產品化？](https://www.vista.tw/blog/dan-koe-how-to-build-a-one-person?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：一人公司的關鍵是把自己產品化，從賣時間走向以內容與數位產品賺取收入。
 - [線上賺錢方法 10 種：一個人網路創業，用最少精力、最低成本起步的實戰指南](https://www.vista.tw/blog/how-to-start-an-online-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：十種低成本的線上賺錢方式，用最少精力與資金起步，並以真實案例比較各自門檻。
 - [Vista電子報 No.73：打造個人品牌藍圖，讓你的故事改寫未來！](https://iamvista.substack.com/p/vista-no73)（2025）：從核心價值到變現模式，一步步畫出個人品牌藍圖。
-- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：Stratechery 靠每日深度分析與付費訂閱，示範一個人的寫作如何做成訂閱事業。
+- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：Stratechery 靠每日深度分析與付費訂閱，示範一人寫作如何做成訂閱事業。
 - [活用商業模式藍圖，打造你的個人品牌](https://www.vista.tw/blog/use-the-business-model-blueprint-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：用商業模式藍圖九個要素檢視個人品牌，客群、價值主張、通路與收入來源缺一不可。
 - [我讀《網紅產品，紅顏易老》：從三隻松鼠的興衰，思考企業經營的戰略轉折點](https://www.vista.tw/blog/i-read-internet-celebrity-products-beauty?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2021）：網紅品牌營收高速成長卻利潤下滑，三隻松鼠案例提醒創業者留意流量紅利後的轉折點。
 - [Krenz談個人商業模式設計：發揮客家精神，打造成功飛輪](https://www.vista.tw/blog/krenz-talks-about-personal-business-model?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2021）：個人商業模式要像飛輪，持續推動小循環累積動能，而不是靠一次爆發。
@@ -93,7 +93,7 @@
 
 以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
-- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 7 章〈選對戰場：適合無人化的商業模式與臺灣場景〉
+- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027 年即將出版）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 7 章〈選對戰場：適合無人化的商業模式與臺灣場景〉
 
 ---
 

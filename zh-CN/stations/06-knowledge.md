@@ -44,7 +44,7 @@
 - [小船是谁？从痛苦中逃离到自由人生：小船的系统化创业方法论](https://www.vista.tw/blog/littleboat-5th-anniversary-online-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用 IDEA 四步骤找价值、定人群、包装再放大，从职场走向知识付费创业。
 - [我看《一键获利》：搭上共享经济时代的列车，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：先盘点自己的知识、技能与物品，找出可变现的资源，减少对单一薪水的依赖。
 - [从新书宣传到打造铁粉生态圈：Pat Flynn 的全方位漏斗行销](https://www.vista.tw/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：从新书到铁粉生态圈，用内容吸引、免费资源收名单、再导向付费产品的漏斗做法。
-- [年赚300万美元，且看Ben Thompson如何打造他的写作帝国](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2024）：Stratechery 靠每日深度分析与付费订阅，示范一个人的写作如何做成订阅事业。
+- [年赚300万美元，且看Ben Thompson如何打造他的写作帝国](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2024）：Stratechery 靠每日深度分析与付费订阅，示范一人写作如何做成订阅事业。
 - [知识变现之道：给职场人士的五个建议](https://www.vista.tw/blog/how-to-monetize-knowledge-five-suggestions?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2024）：知识变现先定专业领域与目标受众，再把内容转成产品与服务并搭配行销策略。
 - [「阅读前哨站」站长瓦基分享自媒体创业经验](https://www.vista.tw/blog/reading-outpost-webmaster-waki-shares-his?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2023）：工程师从部落格发展斜杠，逐步走向全职自媒体创业，并靠高效输入输出支撑产量。
 - [Vista电子报 No.18：活用经验，开创自己的斜杠事业](https://iamvista.substack.com/p/vista-no18)（2023）：把过去的经验盘点出来，转化成自己的斜杠事业。
@@ -99,7 +99,7 @@
 
 以下是需要付费的书、课程与社群方案，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
-- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 9 章〈第一套系统：内容生产线〉
+- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027 年即将出版）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 9 章〈第一套系统：内容生产线〉
 
 ---
 

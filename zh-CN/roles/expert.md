@@ -60,7 +60,7 @@
 - ⭐ [S3EP5.一人公司好好玩（ft. 斜杠工作者郑纬筌Vista）](https://www.youtube.com/watch?v=PTDOvBXqcr8)（访谈・半熟大人身心地图，2023）：一人公司门槛低，不必大资本与办公室，一个人也能靠多重身分做生意。
 - [艺文工作者的 AI 生存术：恐惧跑在损失前面，七成杂事交给 AI，三成判断留给自己](https://www.vista.tw/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：创作者的 AI 不安多半跑在损失前面，用人机三七分把杂事交出去，判断留给自己。
 - [别再把 AI 当问答机：一个人经营多平台，靠内容产制五层系统撑住产能](https://www.vista.tw/blog/ai-content-five-layer-system?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：别把 AI 当问答机，用输入、研究、产制、精修、分发五层系统撑起多平台内容产能。
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
+- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：免费索取工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
 - [不再请员工，改付费给 AI：我听于为畅谈一人公司的下一步](https://www.vista.tw/blog/solo-company-next-step-ai-team?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：一人公司的下一站是不再请员工、改付费给 AI，从省开销的防守转成放大产能的进攻。
 - [Vista电子报 No.131：如何兼顾六个平台？你需要的不是文笔，而是一条有效率的生产线](https://iamvista.substack.com/p/vista-no131)（2026）：同时经营六个平台靠的是生产线而非文笔，把 11 小时缩成 30 分钟。
 

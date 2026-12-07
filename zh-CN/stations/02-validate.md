@@ -30,7 +30,7 @@
 - ⭐ [低风险斜杠换自由：从裸辞创业的血泪教训，到聪明试错的实战智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：别冲动裸辞，把老板当天使投资人，用盘点能力、找定位、市场验证三步低风险斜杠。
 - ⭐ [不是你不够努力，是价值主张还不够吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：公司常见死因是没解足够有价值的问题，先把点子收敛成愿意付费的价值主张。
 - ⭐ [《精实创业：用小实验玩出大事业》推荐序：挽起袖子动手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：精实创业的核心是小实验与轴转，Instagram 等案例都靠快速改方向找到出路。
-- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，按部就班把点子做成生意。
+- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，把点子一步步做成生意。
 - [创业家的商业思维与产品思维：重视超级用户，还要细分垄断](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：创业先服务超级用户，再从细分市场做出垄断，别急着颠覆世界，先改善自己的产品。
 - [我看《从０创业：如何让经验、知识变黄金》：结合独特的经验与资源，开创知识差距的生意](https://www.vista.tw/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2023）：从零创业法用低成本、低风险的方式，把既有经验与知识变成不靠资金人脉的生意。
 - [《你可以不只是上班族》主题讲座：27天变身成功复业家](https://www.vista.tw/blog/you-can-be-more-than-just?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2023）：下班后发展复业，用流程优化把点子变成产品或服务，逐步长出多重收入。
@@ -51,7 +51,7 @@
 
 以下是需要付费的书、课程与社群方案，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
-- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 17 章〈九十天启动计划：从生产线到无人公司〉
+- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027 年即将出版）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 17 章〈九十天启动计划：从生产线到无人公司〉
 
 ---
 

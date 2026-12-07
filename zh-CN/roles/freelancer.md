@@ -55,7 +55,7 @@
 
 一个人经营，时间、精力、每天的营运数字与工作系统都得自己顾好，先把公司的地基打稳。帐务、税务与法务资源还在征集，欢迎推荐。
 
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
+- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：免费索取工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
 - [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
 - [Vista电子报 No.137：这两周我拆掉的东西，比新做的还多](https://iamvista.substack.com/p/vista-no137)（2026）：一人公司没有品管部门，定期拆掉不该留的东西比新增更重要。
 - [一人公司最难的不是自律，是没有人在等你](https://www.vista.tw/blog/solo-work-needs-a-recipient?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：有劲与耗损的分界不在难度，而在有没有人等你的成果，一人公司要替工作找到收件人。

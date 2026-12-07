@@ -41,7 +41,7 @@
 
 ## 免费工具、手册与课程（5）
 
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
+- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：免费索取工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)（工具，2026）：用四象限把工作分成该交给 AI 与该自己留的两份清单。
 - [每天早上那一页](https://lab.vista.tw/dashboard/)（工具，2026）：七个营运指标填一次，算出每月花多少小时凑数字。
 - [你在硬撑，还是公司在运转？](https://lab.vista.tw/m/system/)（工具，2026）：测出公司多少靠系统运转、多少是你硬撑，拿走最弱一层。
@@ -59,7 +59,7 @@
 
 以下是需要付费的书、课程与社群方案，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
-- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 4 章〈先不要买工具，先画出你的工作地图〉、第 11 章〈第三套系统：客服、知识库与在地生态〉、第 13 章〈从 SOP 到 AOP：把自己写成程式〉、第 14 章〈营运仪表板：让公司自己回报〉、第 15 章〈AI 会犯错，所以你要设计护栏〉、第 16 章〈看不见的地基：无人公司的法律与风险〉
+- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027 年即将出版）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 4 章〈先不要买工具，先画出你的工作地图〉、第 11 章〈第三套系统：客服、知识库与在地生态〉、第 13 章〈从 SOP 到 AOP：把自己写成程式〉、第 14 章〈营运仪表板：让公司自己回报〉、第 15 章〈AI 会犯错，所以你要设计护栏〉、第 16 章〈看不见的地基：无人公司的法律与风险〉
 
 ---
 

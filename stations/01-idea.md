@@ -71,13 +71,13 @@
 - [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先寫一篇來自未來的新聞稿，從顧客角度逼出清楚願景。
 - [點子體質自測包](https://lab.vista.tw/idea/)（工具，2026）：測出你的點子卡在觀察、捕捉、思辨、淬鍊還是行動哪一力。
 - [拆解創新：六個可以帶走的方法](https://inno.tw/course/)（課程）：六堂免費線上課，用定價、命名品類與一人公司擴張斷點拆案例。
-- [AI 時代的個人品牌打造指南](https://www.vista.tw/ai-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊）：填 Email 免費索取：品牌定位五步驟、信任經濟法則與 AI 實戰的完整路徑圖。
+- [AI 時代的個人品牌打造指南](https://www.vista.tw/ai-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊）：填 Email 免費索取：品牌定位五步驟、信任經濟法則與 AI 實戰路徑圖。
 
 ## 付費延伸：書、課程與社群（1）
 
 以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
-- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 7 章〈選對戰場：適合無人化的商業模式與臺灣場景〉
+- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027 年即將出版）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 7 章〈選對戰場：適合無人化的商業模式與臺灣場景〉
 
 ---
 

@@ -151,7 +151,7 @@
 - [舆情危机温度计](https://lab.vista.tw/m/crisis-thermometer/)（工具，2026）：输入六个讯号，算出舆情危机温度与该有的应变等级。
 - [危机声明产生器](https://lab.vista.tw/m/crisis-statement/)（工具，2026）：用四段鹰架组出危机当下的对外声明与发布前检查。
 - [GEO 体检器](https://lab.vista.tw/m/geo-check/)（工具，2026）：检查当有人问 AI 谁擅长这件事时，答案里有没有你。
-- [AI 时代的个人品牌打造指南](https://www.vista.tw/ai-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册）：填 Email 免费索取：品牌定位五步骤、信任经济法则与 AI 实战的完整路径图。
+- [AI 时代的个人品牌打造指南](https://www.vista.tw/ai-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册）：填 Email 免费索取：品牌定位五步骤、信任经济法则与 AI 实战路径图。
 
 ## 书里的一个观念
 
@@ -165,7 +165,7 @@
 
 以下是需要付费的书、课程与社群方案，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
-- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 9 章〈第一套系统：内容生产线〉、第 10 章〈第二套系统：名单磁铁与自动销售〉
+- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027 年即将出版）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 9 章〈第一套系统：内容生产线〉、第 10 章〈第二套系统：名单磁铁与自动销售〉
 - [内容感动行销](https://www.books.com.tw/products/0010838761)（书，方言文化，2019）｜Vista Cheng（郑纬筌）：用 FAB 法则与说故事，把产品写成让人有感的内容行销。
 
 ---

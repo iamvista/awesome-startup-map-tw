@@ -167,7 +167,7 @@
 
 以下は有料の書籍と講座です。さらに深めたい読者のために掲載しており、メンテナーを含むすべての著者に同じルールを適用しています。一覧は[有料で深める](../PRODUCTS.md)へ。
 
-- [AI 無人会社](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（書籍、布克文化、2027）｜Vista Cheng（鄭緯筌）：ひとりと AI チームで会社を経営する：考え方、仕事の地図、四つのシステムから九十日の立ち上げ計画まで。このステップに対応するのは第 9 章「最初の仕組み：コンテンツ生産ライン」、第 10 章「2つめの仕組み：リストマグネットと自動販売」
+- [AI 無人会社](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（書籍、布克文化、2027年刊行予定）｜Vista Cheng（鄭緯筌）：ひとりと AI チームで会社を経営する：考え方、仕事の地図、四つのシステムから九十日の立ち上げ計画まで。このステップに対応するのは第 9 章「最初の仕組み：コンテンツ生産ライン」、第 10 章「2つめの仕組み：リストマグネットと自動販売」
 - [內容感動行銷](https://www.books.com.tw/products/0010838761)（書籍、方言文化、2019）｜Vista Cheng（鄭緯筌）：FAB の法則とストーリーテリングで、製品を実感できるコンテンツマーケティングに書き上げる。
 
 ---

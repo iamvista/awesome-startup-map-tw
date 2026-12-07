@@ -44,7 +44,7 @@
 - [小船是誰？從痛苦中逃離到自由人生：小船的系統化創業方法論](https://www.vista.tw/blog/littleboat-5th-anniversary-online-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用 IDEA 四步驟找價值、定人群、包裝再放大，從職場走向知識付費創業。
 - [我看《一鍵獲利》：搭上共享經濟時代的列車，拓展自己的多角人生](https://www.vista.tw/blog/i-watched-one-click-to-profit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：先盤點自己的知識、技能與物品，找出可變現的資源，減少對單一薪水的依賴。
 - [從新書宣傳到打造鐵粉生態圈：Pat Flynn 的全方位漏斗行銷](https://www.vista.tw/blog/from-book-promotion-to-building-an?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：從新書到鐵粉生態圈，用內容吸引、免費資源收名單、再導向付費產品的漏斗做法。
-- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：Stratechery 靠每日深度分析與付費訂閱，示範一個人的寫作如何做成訂閱事業。
+- [年賺300萬美元，且看Ben Thompson如何打造他的寫作帝國](https://www.vista.tw/blog/earning-3-million-a-year-lets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：Stratechery 靠每日深度分析與付費訂閱，示範一人寫作如何做成訂閱事業。
 - [知識變現之道：給職場人士的五個建議](https://www.vista.tw/blog/how-to-monetize-knowledge-five-suggestions?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2024）：知識變現先定專業領域與目標受眾，再把內容轉成產品與服務並搭配行銷策略。
 - [「閱讀前哨站」站長瓦基分享自媒體創業經驗](https://www.vista.tw/blog/reading-outpost-webmaster-waki-shares-his?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2023）：工程師從部落格發展斜槓，逐步走向全職自媒體創業，並靠高效輸入輸出支撐產量。
 - [Vista電子報 No.18：活用經驗，開創自己的斜槓事業](https://iamvista.substack.com/p/vista-no18)（2023）：把過去的經驗盤點出來，轉化成自己的斜槓事業。
@@ -99,7 +99,7 @@
 
 以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
-- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 9 章〈第一套系統：內容生產線〉
+- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027 年即將出版）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 9 章〈第一套系統：內容生產線〉
 
 ---
 

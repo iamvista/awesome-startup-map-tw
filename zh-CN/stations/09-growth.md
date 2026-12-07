@@ -72,7 +72,7 @@
 
 以下是需要付费的书、课程与社群方案，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
 
-- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 18 章〈当公司无人，人要去哪里〉
+- [AI 无人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（书，布克文化，2027 年即将出版）｜Vista Cheng（郑纬筌）：一个人加一支 AI 团队经营公司：从观念、工作地图、四套系统到九十天启动计划。这一站对应第 18 章〈当公司无人，人要去哪里〉
 
 ---
 

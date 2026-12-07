@@ -30,7 +30,7 @@
 - ⭐ [低風險斜槓換自由：從裸辭創業的血淚教訓，到聰明試錯的實戰智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：別衝動裸辭，把老闆當天使投資人，用盤點能力、找定位、市場驗證三步低風險斜槓。
 - ⭐ [不是你不夠努力，是價值主張還不夠吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：公司常見死因是沒解足夠有價值的問題，先把點子收斂成願意付費的價值主張。
 - ⭐ [《精實創業：用小實驗玩出大事業》推薦序：挽起袖子動手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：精實創業的核心是小實驗與軸轉，Instagram 等案例都靠快速改方向找到出路。
-- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。
+- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [創業家的商業思維與產品思維：重視超級用戶，還要細分壟斷](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：創業先服務超級用戶，再從細分市場做出壟斷，別急著顛覆世界，先改善自己的產品。
 - [我看《從０創業：如何讓經驗、知識變黃金》：結合獨特的經驗與資源，開創知識差距的生意](https://www.vista.tw/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2023）：從零創業法用低成本、低風險的方式，把既有經驗與知識變成不靠資金人脈的生意。
 - [《你可以不只是上班族》主題講座：27天變身成功複業家](https://www.vista.tw/blog/you-can-be-more-than-just?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2023）：下班後發展複業，用流程優化把點子變成產品或服務，逐步長出多重收入。
@@ -51,7 +51,7 @@
 
 以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
-- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 17 章〈九十天啟動計畫：從生產線到無人公司〉
+- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027 年即將出版）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 17 章〈九十天啟動計畫：從生產線到無人公司〉
 
 ---
 

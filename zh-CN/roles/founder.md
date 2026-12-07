@@ -16,7 +16,7 @@
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把点子拆成入门、标准、尊荣三阶，想清楚谁会付钱。
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：用七个步骤把脑中的想法逼成目标清楚的可执行企画。
 - [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先写一篇来自未来的新闻稿，从顾客角度逼出清楚愿景。
-- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，按部就班把点子做成生意。
+- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，把点子一步步做成生意。
 - [创业家的商业思维与产品思维：重视超级用户，还要细分垄断](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：创业先服务超级用户，再从细分市场做出垄断，别急着颠覆世界，先改善自己的产品。
 
 看这一站的全部资源：[第 02 站｜验证与最小产品](../stations/02-validate.md)
@@ -29,7 +29,7 @@
 - [看懂这五件事，你就看穿任何生意：一人公司不必花 200 万去读 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：任何生意都能拆成五个必要环节，创业前不必先花两百万读 MBA，先动手再留下来。
 - [AI 时代的创业领导学（精华版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：领导不是管更多人，而是设计一个能自己长大的系统。
 - [重新装载老板的世界观：从系统性思维到商业底层逻辑的完整升级](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用商业洞见、当责、系统、创新四个面向，重新看经济仪表板与老板的底层逻辑。
-- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，按部就班把点子做成生意。
+- [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，把点子一步步做成生意。
 - [Vista导读《平台经济模式》](https://www.youtube.com/watch?v=ivTih1N-7iY)（自制节目・Vista Cheng，2023）：先搞懂平台经济的人流、商品流与金流逻辑，再谈如何加入竞争。
 - [《Vista的小声音》 EP.86 如何打造新事业的底层逻辑 feat. 策略思维商学院院长孙治华](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（Podcast・Vista Cheng，2022）：策略顾问谈打造新事业的底层逻辑，并分享自己的事业计划。
 - [《Vista的小声音》 EP.58 后疫情时代如何突围致胜 feat. 村露国际有限公司总经理杨平逸](https://www.youtube.com/watch?v=9BLgvVtph7o)（Podcast・Vista Cheng，2022）：食品品牌老板分享创业理念、商业模式与给创业者的建议。

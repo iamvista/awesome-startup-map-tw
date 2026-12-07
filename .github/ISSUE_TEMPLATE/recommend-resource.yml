@@ -42,6 +42,38 @@ body:
         - 08 營運與自我管理
         - 09 合作、團隊與長期經營
         - 不確定
+  - type: dropdown
+    id: roles
+    attributes:
+      label: 適合的身分（可複選）
+      multiple: true
+      options:
+        - 想創業的上班族
+        - 自由工作者與接案者
+        - 講師、顧問與創作者
+        - 中小企業與小店老闆
+        - 新創團隊創辦人
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 資源類型
+      options:
+        - 文章與電子報
+        - 影片與 Podcast
+        - 簡報
+        - 工具
+        - 免費手冊
+        - 課程
+        - 社群與會員方案
+        - 書
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: 免費或付費
+      description: 免費資源要不用付費、不用登入就看得到實質內容；書、課程與社群付費也可以列，只放在付費延伸。
+      options:
+        - 免費
+        - 付費
   - type: checkboxes
     id: disclose
     attributes:

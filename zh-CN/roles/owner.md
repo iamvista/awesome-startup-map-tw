@@ -43,7 +43,7 @@
 - ⭐ [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：无人公司不是没有员工，而是从下指令改成交办目标，让一个人跑出团队产能。
 - [老板与主管必读的 BCG 新研究：AI 跑在前面的公司，改变的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：AI 领先的公司改的是工作方式：决策权看能否挽回，专家知识写下来重复用。
 - [经营一间公司，到底需要几个人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：缺工时代别问还缺几个人，改问还缺哪几套系统，把重复工作编成流程交给 AI。
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
+- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：免费索取工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八个讯号判断一件事该自己留，还是交给人或 AI。
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：导入 AI 别先买帐号，先找出部门最烦最花时间的苦差事，从单一痛点试跑。
 - [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
@@ -55,7 +55,7 @@
 
 一个人经营，时间、精力、每天的营运数字与工作系统都得自己顾好，先把公司的地基打稳。帐务、税务与法务资源还在征集，欢迎推荐。
 
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
+- [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：免费索取工作盘点表、AI 员工设定卡与九十天计划，从一人走向无人公司。
 - [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)（工具，2026）：用四象限把工作分成该交给 AI 与该自己留的两份清单。
 - [一人公司每天早上花多少时间凑数字？免费工具帮你算出答案](https://www.vista.tw/blog/lab-morning-dashboard?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：算出一人公司每天早上凑数字烧掉多少时间，把七个经营指标收进一页仪表板。

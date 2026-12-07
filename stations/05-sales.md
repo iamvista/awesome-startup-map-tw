@@ -93,7 +93,7 @@
 
 以下是需要付費的書、課程與社群方案，列出來方便想深入的讀者找到，所有作者（包括維護者）規則相同。全部清單見[付費延伸](../PRODUCTS.md)。
 
-- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 10 章〈第二套系統：名單磁鐵與自動銷售〉、第 11 章〈第三套系統：客服、知識庫與在地生態〉、第 12 章〈第四套系統：提案、報價與成交追蹤〉
+- [AI 無人公司](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（書，布克文化，2027 年即將出版）｜Vista Cheng（鄭緯筌）：一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。這一站對應第 10 章〈第二套系統：名單磁鐵與自動銷售〉、第 11 章〈第三套系統：客服、知識庫與在地生態〉、第 12 章〈第四套系統：提案、報價與成交追蹤〉
 - [內容感動行銷](https://www.books.com.tw/products/0010838761)（書，方言文化，2019）｜Vista Cheng（鄭緯筌）：用 FAB 法則與說故事，把產品寫成讓人有感的內容行銷。
 
 ---

@@ -79,7 +79,7 @@
 
 以下は有料の書籍と講座です。さらに深めたい読者のために掲載しており、メンテナーを含むすべての著者に同じルールを適用しています。一覧は[有料で深める](../PRODUCTS.md)へ。
 
-- [AI 無人会社](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（書籍、布克文化、2027）｜Vista Cheng（鄭緯筌）：ひとりと AI チームで会社を経営する：考え方、仕事の地図、四つのシステムから九十日の立ち上げ計画まで。このステップに対応するのは第 7 章「戦場を選ぶ：無人化に向くビジネスモデルと台湾の場面」
+- [AI 無人会社](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（書籍、布克文化、2027年刊行予定）｜Vista Cheng（鄭緯筌）：ひとりと AI チームで会社を経営する：考え方、仕事の地図、四つのシステムから九十日の立ち上げ計画まで。このステップに対応するのは第 7 章「戦場を選ぶ：無人化に向くビジネスモデルと台湾の場面」
 
 ---
 

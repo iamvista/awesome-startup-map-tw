@@ -53,7 +53,7 @@ The maintainer's suggested order. Skip around as you need.
 
 These books and courses cost money. They are listed for readers who want to go deeper, under the same rule for every author, including the maintainer. Full list: [Paid extras](../PRODUCTS.md).
 
-- [The AI Company of None](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Book, 布克文化, 2027)｜Vista Cheng: Run a company with one person and an AI team: from mindset and work map to four systems and a 90-day launch plan. For this station, read Ch. 17 "The 90-Day Launch Plan: From Production Line to Company of None"
+- [The AI Company of None](https://www.vista.tw/books/companyofnone?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Book, 布克文化, forthcoming 2027)｜Vista Cheng: Run a company with one person and an AI team: from mindset and work map to four systems and a 90-day launch plan. For this station, read Ch. 17 "The 90-Day Launch Plan: From Production Line to Company of None"
 
 ---
 

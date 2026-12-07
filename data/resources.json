@@ -1277,7 +1277,7 @@
       "founder",
       "freelancer"
     ],
-    "takeaway": "Polsia 案例：一人公司借 AI Agent 承擔整條營運流程，不必先組團隊。",
+    "takeaway": "Polsia 案例：一人公司借 AI Agent 扛起整條營運，不必先組團隊。",
     "featured": false,
     "paid": false
   },
@@ -1775,7 +1775,7 @@
       "founder",
       "freelancer"
     ],
-    "takeaway": "Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。",
+    "takeaway": "Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。",
     "featured": false,
     "paid": false
   },
@@ -1958,7 +1958,7 @@
     "roles": [
       "expert"
     ],
-    "takeaway": "Stratechery 靠每日深度分析與付費訂閱，示範一個人的寫作如何做成訂閱事業。",
+    "takeaway": "Stratechery 靠每日深度分析與付費訂閱，示範一人寫作如何做成訂閱事業。",
     "featured": false,
     "paid": false
   },
@@ -5536,7 +5536,7 @@
       "owner",
       "founder"
     ],
-    "takeaway": "填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫，從一人走向無人公司。",
+    "takeaway": "免費索取工作盤點表、AI 員工設定卡與九十天計畫，從一人走向無人公司。",
     "featured": false,
     "paid": false
   },
@@ -5575,7 +5575,7 @@
       "freelancer",
       "expert"
     ],
-    "takeaway": "填 Email 免費索取：品牌定位五步驟、信任經濟法則與 AI 實戰的完整路徑圖。",
+    "takeaway": "填 Email 免費索取：品牌定位五步驟、信任經濟法則與 AI 實戰路徑圖。",
     "featured": false,
     "paid": false
   },
@@ -5626,7 +5626,8 @@
     "takeaway": "一個人加一支 AI 團隊經營公司：從觀念、工作地圖、四套系統到九十天啟動計畫。",
     "featured": false,
     "paid": true,
-    "publisher": "布克文化"
+    "publisher": "布克文化",
+    "forthcoming": true
   },
   {
     "id": "book-content-touch-marketing",

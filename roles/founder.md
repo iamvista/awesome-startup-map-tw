@@ -16,7 +16,7 @@
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：用七個步驟把腦中的想法逼成目標清楚的可執行企畫。
 - [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先寫一篇來自未來的新聞稿，從顧客角度逼出清楚願景。
-- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。
+- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [創業家的商業思維與產品思維：重視超級用戶，還要細分壟斷](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：創業先服務超級用戶，再從細分市場做出壟斷，別急著顛覆世界，先改善自己的產品。
 
 看這一站的全部資源：[第 02 站｜驗證與最小產品](../stations/02-validate.md)
@@ -29,7 +29,7 @@
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。
-- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，按部就班把點子做成生意。
+- [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [Vista導讀《平台經濟模式》](https://www.youtube.com/watch?v=ivTih1N-7iY)（自製節目・Vista Cheng，2023）：先搞懂平臺經濟的人流、商品流與金流邏輯，再談如何加入競爭。
 - [《Vista的小聲音》 EP.86 如何打造新事業的底層邏輯 feat. 策略思維商學院院長孫治華](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（Podcast・Vista Cheng，2022）：策略顧問談打造新事業的底層邏輯，並分享自己的事業計畫。
 - [《Vista的小聲音》 EP.58 後疫情時代如何突圍致勝 feat. 村露國際有限公司總經理楊平逸](https://www.youtube.com/watch?v=9BLgvVtph7o)（Podcast・Vista Cheng，2022）：食品品牌老闆分享創業理念、商業模式與給創業者的建議。
