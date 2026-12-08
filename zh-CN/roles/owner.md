@@ -41,13 +41,13 @@
 一个人做出一个团队的产出：一人公司的心法、AI 员工的分工与工作流程自动化。
 
 - ⭐ [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：无人公司不是没有员工，而是从下指令改成交办目标，让一个人跑出团队产能。
+- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服说错话，责任还是公司的；导入前先想清楚谁为它的回答负责。
 - [老板与主管必读的 BCG 新研究：AI 跑在前面的公司，改变的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：AI 领先的公司改的是工作方式：决策权看能否挽回，专家知识写下来重复用。
 - [经营一间公司，到底需要几个人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：缺工时代别问还缺几个人，改问还缺哪几套系统，把重复工作编成流程交给 AI。
 - [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划。
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八个讯号判断一件事该自己留，还是交给人或 AI。
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：导入 AI 别先买帐号，先找出部门最烦最花时间的苦差事，从单一痛点试跑。
 - [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
-- [【AI改变了你的客户】专访：郑纬筌｜2026.08.26 飞碟早餐 唐湘龙时间》](https://www.youtube.com/watch?v=-0Fi_MG__Pk)（访谈・飞碟联播网，2026）：客户改问 AI 而不搜寻 Google 时，行销策略也要跟着调整。
 
 看这一站的全部资源：[第 07 站｜一人公司与 AI 军团](../stations/07-ai.md)
 
@@ -55,6 +55,7 @@
 
 一个人经营，时间、精力、每天的营运数字与工作系统都得自己顾好，先把公司的地基打稳。本站已整理官方入口；帐务、税务与法务的教学资源仍在征集，欢迎会计师与律师加入。
 
+- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服说错话，责任还是公司的；导入前先想清楚谁为它的回答负责。
 - [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划。
 - [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)（工具，2026）：用四象限把工作分成该交给 AI 与该自己留的两份清单。
@@ -62,7 +63,6 @@
 - [每天早上那一页](https://lab.vista.tw/dashboard/)（工具，2026）：七个营运指标填一次，算出每月花多少小时凑数字。
 - [把健康当成一笔会折旧的资产：陈小薇的「不再硬撑的智慧」，给三明治世代的健康风险管理课](https://www.vista.tw/blog/health-as-depreciating-asset?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：把健康当成会折旧的资产，替三明治世代盘点今天要少折旧一点的具体习惯。
 - [你在硬撑，还是公司在运转？](https://lab.vista.tw/m/system/)（工具，2026）：测出公司多少靠系统运转、多少是你硬撑，拿走最弱一层。
-- [AI 时代，打造个人品牌从挑选一个好网址与优质注册商开始](https://www.vista.tw/blog/how-to-choose-a-domain-name-and-registrar?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：挑网域与注册商先花一小时想清楚，能省下未来十年的转址与品牌麻烦。
 
 看这一站的全部资源：[第 08 站｜营运与自我管理](../stations/08-ops.md)
 

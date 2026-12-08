@@ -43,13 +43,13 @@ Everything at this station: [Station 05 · Sales and Customers](../stations/05-s
 One person producing a team's output: the solo-company mindset, dividing work among AI staff and automating workflows.
 
 - ⭐ [The next step for one-person companies: AI unmanned companies that can operate like a team without employees](https://www.vista.tw/en/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): A "no-staff company" still has workers; you shift from giving instructions to handing over goals.
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) (2026): When an AI customer-service bot gets it wrong, the company is still liable; decide who answers for it before you deploy.
 - [BCG’s new research, a must-read for bosses and supervisors: Companies that are ahead of the curve in AI are changing the way they work.](https://www.vista.tw/en/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): AI leaders changed how work is done: decision rights follow reversibility, and expert knowledge gets written down for reuse.
 - [How many people do you need to run a company?](https://www.vista.tw/en/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): In a labor shortage, ask which systems are missing, then turn repeated work into processes you hand to AI.
 - [The AI Company of None Starter Kit](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: A work inventory, AI employee setup cards and a 90-day plan to move from one person to no-staff company.
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/) (Tool, 2026): Use eight signals to decide whether to keep a task, or hand it to people or AI.
 - [Import AI and start from work pain points: small and medium-sized enterprises should no longer wait for miracles to happen](https://www.vista.tw/en/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Don't buy AI accounts first; find the most tedious, time-consuming chore in a department and pilot on that one pain point.
 - [Vista Newsletter No.142: How to Build an Audience Back Office Without a Coding Background](https://iamvista.substack.com/p/vista-no142) (2026): Without coding, you can build an audience back office for a few dozen dollars a year in cash costs.
-- [[AI Changed Your Customers] Interview: Vista Cheng | 2026.08.26 UFO Breakfast, Tang Hsiang-lung Time](https://www.youtube.com/watch?v=-0Fi_MG__Pk) (Interview · 飛碟聯播網, 2026): When customers ask AI instead of searching Google, your marketing strategy has to adjust.
 
 Everything at this station: [Station 07 · One-Person Company and Your AI Team](../stations/07-ai.md)
 
@@ -57,6 +57,7 @@ Everything at this station: [Station 07 · One-Person Company and Your AI Team](
 
 Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Official portals are listed below; teaching resources on bookkeeping, tax and legal matters are still being collected, and accountants and lawyers are welcome to join.
 
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) (2026): When an AI customer-service bot gets it wrong, the company is still liable; decide who answers for it before you deploy.
 - [The AI Company of None Starter Kit](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: A work inventory, AI employee setup cards and a 90-day plan to move from one person to no-staff company.
 - [Vista Newsletter No.142: How to Build an Audience Back Office Without a Coding Background](https://iamvista.substack.com/p/vista-no142) (2026): Without coding, you can build an audience back office for a few dozen dollars a year in cash costs.
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/) (Tool, 2026): Use four quadrants to split work into what goes to AI and what you keep.
@@ -64,7 +65,6 @@ Running solo means looking after your own time, energy, daily numbers and work s
 - [The Page You Open Every Morning](https://lab.vista.tw/dashboard/) (Tool, 2026): Fill in seven operating metrics once and see how many hours a month you spend gathering numbers.
 - [Treat health as a depreciating asset: Chen Xiaowei’s “wisdom of no longer holding on” provides health risk management lessons to the sandwich generation](https://www.vista.tw/en/blog/health-as-depreciating-asset?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Treat health as a depreciating asset; concrete daily habits for the sandwich generation to slow the decline.
 - [Are You Straining, or Is the Company Running?](https://lab.vista.tw/m/system/) (Tool, 2026): Measure how much of your company runs on systems and how much on your effort, and take away the weakest layer.
-- [In the AI era, building a personal brand starts with choosing a good domain name and a quality registrar](https://www.vista.tw/en/blog/how-to-choose-a-domain-name-and-registrar?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): An hour spent choosing a domain and registrar saves ten years of redirects and branding trouble.
 
 Everything at this station: [Station 08 · Operations and Self-Management](../stations/08-ops.md)
 

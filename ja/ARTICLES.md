@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-203 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+204 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（102）
+## 2026（103）
 
 | 記事 | ステップ |
 |---|---|
+| [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |
 | [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/ja/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [07](stations/07-ai.md) |
 | [人が正確であるかどうかは、思っているよりも経験と関係がない：『人を知る：正しい人を選び、正確に判断し、雇用を決定する方法』を読んだ感想](https://www.vista.tw/ja/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [09](stations/09-growth.md) |
 | ⭐ [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [07](stations/07-ai.md) |

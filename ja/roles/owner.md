@@ -43,13 +43,13 @@
 一人でチーム並みの成果を出す。ひとり会社の考え方、AI 社員の分担、ワークフローの自動化。
 
 - ⭐ [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：無人会社とは従業員がいないことではなく、指示から目標の委任へ切り替え、一人でチーム並みの生産力を出すこと。
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [BCG の新しい調査、上司と監督者必読: AI で時代の先を行く企業は働き方を変えています。](https://www.vista.tw/ja/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI 先進企業が変えたのは仕事のやり方。判断権は取り返せるかで決め、専門家の知識は書き出して繰り返し使う。
 - [会社を経営するには何人必要ですか?](https://www.vista.tw/ja/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人手不足の時代は「あと何人足りないか」ではなく「どの仕組みが足りないか」を問い、繰り返しの仕事を手順にして AI に任せる。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
 - [この仕事は手放すべきか](https://lab.vista.tw/m/handoff/)（ツール、2026）：8つのシグナルで、ある仕事を自分に残すか、人や AI に渡すかを判断する。
 - [AI を導入し、仕事の問題点から始める: 中小企業は奇跡が起こるのを待つ必要はもうありません](https://www.vista.tw/ja/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI 導入ではアカウントを買う前に、部門でいちばん面倒で時間のかかる作業を洗い出し、1つの課題から試す。
 - [Vista ニュースレター No.142：プログラミングの基礎がなくても、オーディエンス運営の基盤をつくるには](https://iamvista.substack.com/p/vista-no142)（2026）：プログラミングの基礎がなくても、オーディエンス運営の基盤を作れる。年間の現金支出は数十米ドルで済む。
-- [【AI があなたの顧客を変えた】インタビュー：鄭緯筌｜2026.08.26 飛碟早餐 唐湘龍時間](https://www.youtube.com/watch?v=-0Fi_MG__Pk)（インタビュー・飛碟聯播網、2026）：顧客が Google ではなく AI に尋ねるようになったとき、マーケティング戦略もそれに合わせて調整する。
 
 このステップのすべてのリソース：[ステップ 07｜ひとり会社と AI チーム](../stations/07-ai.md)
 
@@ -57,6 +57,7 @@
 
 ひとりで経営するなら、時間、体力、毎日の経営数字、仕事の仕組みを自分で整える必要があります。まず会社の土台を固めましょう。公的窓口は下にまとめました。経理・税務・法務の学習リソースは引き続き募集中で、会計士や弁護士の参加を歓迎します。
 
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
 - [Vista ニュースレター No.142：プログラミングの基礎がなくても、オーディエンス運営の基盤をつくるには](https://iamvista.substack.com/p/vista-no142)（2026）：プログラミングの基礎がなくても、オーディエンス運営の基盤を作れる。年間の現金支出は数十米ドルで済む。
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)（ツール、2026）：4象限で仕事を、AI に任せるものと自分に残すものの2つのリストに分ける。
@@ -64,7 +65,6 @@
 - [毎朝の1ページ](https://lab.vista.tw/dashboard/)（ツール、2026）：7つの運営指標を1回入力して、毎月数字をそろえるのに何時間かかっているかを算出する。
 - [健康を減価償却資産として扱う：チェン・シャオウェイの「もうしがみつかないという知恵」はサンドイッチ世代に健康リスク管理の教訓を与える](https://www.vista.tw/ja/blog/health-as-depreciating-asset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：健康を価値が目減りする資産と捉え、サンドイッチ世代が今日から減価を少し抑えるための具体的な習慣を洗い出す。
 - [踏ん張っているのか、会社が回っているのか？](https://lab.vista.tw/m/system/)（ツール、2026）：会社がどれだけ仕組みで回り、どれだけ自分が踏ん張っているかを測り、いちばん弱い層を持ち帰る。
-- [AI時代における個人ブランドの構築は、優れたWebサイトと高品質なレジストラを選ぶことから始まります](https://www.vista.tw/ja/blog/how-to-choose-a-domain-name-and-registrar?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ドメインとレジストラ選びに最初の1時間をかけて考えれば、この先10年の移転やブランドの手間を省ける。
 
 このステップのすべてのリソース：[ステップ 08｜運営とセルフマネジメント](../stations/08-ops.md)
 

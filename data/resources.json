@@ -5649,5 +5649,24 @@
     "paid": true,
     "publisher": "方言文化",
     "year": 2019
+  },
+  {
+    "id": "inno-air-canada-chatbot-is-not-a-separate-entity",
+    "kind": "article",
+    "title": "聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張",
+    "url": "https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/",
+    "date": "2026-12-06",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "ops"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。",
+    "featured": false,
+    "paid": false
   }
 ]

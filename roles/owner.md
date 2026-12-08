@@ -41,13 +41,13 @@
 一個人做出一個團隊的產出：一人公司的心法、AI 員工的分工與工作流程自動化。
 
 - ⭐ [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。
 - [老闆與主管必讀的 BCG 新研究：AI 跑在前面的公司，改變的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：AI 領先的公司改的是工作方式：決策權看能否挽回，專家知識寫下來重複用。
 - [經營一間公司，到底需要幾個人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：缺工時代別問還缺幾個人，改問還缺哪幾套系統，把重複工作編成流程交給 AI。
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫。
 - [這事該不該交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八個訊號判斷一件事該自己留，還是交給人或 AI。
 - [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：導入 AI 別先買帳號，先找出部門最煩最花時間的苦差事，從單一痛點試跑。
 - [Vista電子報 No.142：沒有程式基礎，如何蓋出受眾經營後臺](https://iamvista.substack.com/p/vista-no142)（2026）：不會寫程式也能蓋出受眾經營後臺，一年現金支出只要幾十美元。
-- [【AI改變了你的客戶】專訪：鄭緯筌｜2026.08.26 飛碟早餐 唐湘龍時間》](https://www.youtube.com/watch?v=-0Fi_MG__Pk)（訪談・飛碟聯播網，2026）：客戶改問 AI 而不搜尋 Google 時，行銷策略也要跟著調整。
 
 看這一站的全部資源：[第 07 站｜一人公司與 AI 軍團](../stations/07-ai.md)
 
@@ -55,6 +55,7 @@
 
 一個人經營，時間、精力、每天的營運數字與工作系統都得自己顧好，先把公司的地基打穩。本站已整理官方入口；帳務、稅務與法務的教學資源仍在徵集，歡迎會計師與律師加入。
 
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫。
 - [Vista電子報 No.142：沒有程式基礎，如何蓋出受眾經營後臺](https://iamvista.substack.com/p/vista-no142)（2026）：不會寫程式也能蓋出受眾經營後臺，一年現金支出只要幾十美元。
 - [AI 委派地圖](https://lab.vista.tw/m/delegate/)（工具，2026）：用四象限把工作分成該交給 AI 與該自己留的兩份清單。
@@ -62,7 +63,6 @@
 - [每天早上那一頁](https://lab.vista.tw/dashboard/)（工具，2026）：七個營運指標填一次，算出每月花多少小時湊數字。
 - [把健康當成一筆會折舊的資產：陳小薇的「不再硬撐的智慧」，給三明治世代的健康風險管理課](https://www.vista.tw/blog/health-as-depreciating-asset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：把健康當成會折舊的資產，替三明治世代盤點今天要少折舊一點的具體習慣。
 - [你在硬撐，還是公司在運轉？](https://lab.vista.tw/m/system/)（工具，2026）：測出公司多少靠系統運轉、多少是你硬撐，拿走最弱一層。
-- [AI 時代，打造個人品牌從挑選一個好網址與優質註冊商開始](https://www.vista.tw/blog/how-to-choose-a-domain-name-and-registrar?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：挑網域與註冊商先花一小時想清楚，能省下未來十年的轉址與品牌麻煩。
 
 看這一站的全部資源：[第 08 站｜營運與自我管理](../stations/08-ops.md)
 

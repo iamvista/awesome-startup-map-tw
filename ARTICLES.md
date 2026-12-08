@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 203 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
+共 204 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
 
-## 2026（102）
+## 2026（103）
 
 | 文章 | 站別 |
 |---|---|
+| [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |
 | [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |
 | [看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md) |
 | ⭐ [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |
