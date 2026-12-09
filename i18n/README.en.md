@@ -78,11 +78,12 @@ This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a 
 
 ## Sister Maps
 
-Four more open-source maps from the same maintainer:
+Five more open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
 - [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing and submission, with the AI tools and limits for each stage.
 - [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw/blob/main/en/README.md): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
+- [Taiwan Career Resource Map](https://github.com/iamvista/awesome-career-map-tw/blob/main/en/README.md): a ten-station route through working life, from reading workplace culture, managing your time and managing up to performance reviews, job hunting, salary negotiation and work skills for the AI era.
 
-All five maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps).
+All six maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps).
