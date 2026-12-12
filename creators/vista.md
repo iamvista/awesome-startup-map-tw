@@ -25,7 +25,7 @@
 | [第 04 站｜品牌與內容行銷](../stations/04-brand.md) | 117 | 2 |
 | [第 05 站｜銷售與客戶](../stations/05-sales.md) | 45 | 2 |
 | [第 06 站｜知識變現](../stations/06-knowledge.md) | 54 | 1 |
-| [第 07 站｜一人公司與 AI 軍團](../stations/07-ai.md) | 48 | 1 |
+| [第 07 站｜一人公司與 AI 軍團](../stations/07-ai.md) | 49 | 1 |
 | [第 08 站｜營運與自我管理](../stations/08-ops.md) | 15 | 1 |
 | [第 09 站｜合作、團隊與長期經營](../stations/09-growth.md) | 27 | 1 |
 

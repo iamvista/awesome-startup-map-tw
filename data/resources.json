@@ -5668,5 +5668,24 @@
     "takeaway": "AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai-assistant-wave-impact",
+    "kind": "article",
+    "title": "當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊",
+    "url": "https://www.vista.tw/blog/ai-assistant-wave-impact",
+    "date": "2026-12-12",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "人人有 AI 助理後，一人加代理人就能撐起公司；先想清楚委派什麼、留下什麼判斷。",
+    "featured": false,
+    "paid": false
   }
 ]

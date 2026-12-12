@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 204 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
+共 205 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
 
-## 2026（103）
+## 2026（104）
 
 | 文章 | 站别 |
 |---|---|
+| [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [07](stations/07-ai.md) |
 | [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |
 | [艺文工作者的 AI 生存术：恐惧跑在损失前面，七成杂事交给 AI，三成判断留给自己](https://www.vista.tw/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [07](stations/07-ai.md) |
 | [看人准不准，跟阅历的关系没有你想的大：读《识人之明：如何选对人，做出准确的判断与用人决策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [09](stations/09-growth.md) |

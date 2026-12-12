@@ -1198,5 +1198,9 @@
   "inno-air-canada-chatbot-is-not-a-separate-entity": {
     "title": "A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument",
     "takeaway": "When an AI customer-service bot gets it wrong, the company is still liable; decide who answers for it before you deploy."
+  },
+  "ai-assistant-wave-impact": {
+    "title": "When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants",
+    "takeaway": "Once everyone has an AI assistant, one person plus a team of agents can run a company; decide what to delegate and which judgments to keep."
   }
 }

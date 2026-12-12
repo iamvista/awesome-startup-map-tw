@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-204 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
+205 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
 
-## 2026 (103)
+## 2026 (104)
 
 | Article | Station |
 |---|---|
+| [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
 | [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md), [08](stations/08-ops.md) |
 | [AI Survival Guide for Artists and Creative Workers: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/en/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
 | [Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading "Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...](https://www.vista.tw/en/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md) |

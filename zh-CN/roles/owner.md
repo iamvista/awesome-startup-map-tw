@@ -41,13 +41,13 @@
 一个人做出一个团队的产出：一人公司的心法、AI 员工的分工与工作流程自动化。
 
 - ⭐ [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：无人公司不是没有员工，而是从下指令改成交办目标，让一个人跑出团队产能。
+- [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：人人有 AI 助理后，一人加代理人就能撑起公司；先想清楚委派什么、留下什么判断。
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服说错话，责任还是公司的；导入前先想清楚谁为它的回答负责。
 - [老板与主管必读的 BCG 新研究：AI 跑在前面的公司，改变的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：AI 领先的公司改的是工作方式：决策权看能否挽回，专家知识写下来重复用。
 - [经营一间公司，到底需要几个人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：缺工时代别问还缺几个人，改问还缺哪几套系统，把重复工作编成流程交给 AI。
 - [无人公司启动包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：工作盘点表、AI 员工设定卡与九十天计划。
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八个讯号判断一件事该自己留，还是交给人或 AI。
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：导入 AI 别先买帐号，先找出部门最烦最花时间的苦差事，从单一痛点试跑。
-- [Vista电子报 No.142：没有程式基础，如何盖出受众经营后台](https://iamvista.substack.com/p/vista-no142)（2026）：不会写程式也能盖出受众经营后台，一年现金支出只要几十美元。
 
 看这一站的全部资源：[第 07 站｜一人公司与 AI 军团](../stations/07-ai.md)
 

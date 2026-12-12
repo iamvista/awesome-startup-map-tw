@@ -43,13 +43,13 @@
 一人でチーム並みの成果を出す。ひとり会社の考え方、AI 社員の分担、ワークフローの自動化。
 
 - ⭐ [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：無人会社とは従業員がいないことではなく、指示から目標の委任へ切り替え、一人でチーム並みの生産力を出すこと。
+- [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：誰もが AI アシスタントを持てば、一人とエージェントの群れで会社を回せる。何を任せ、どの判断を自分に残すかを先に決めよう。
 - [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [BCG の新しい調査、上司と監督者必読: AI で時代の先を行く企業は働き方を変えています。](https://www.vista.tw/ja/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI 先進企業が変えたのは仕事のやり方。判断権は取り返せるかで決め、専門家の知識は書き出して繰り返し使う。
 - [会社を経営するには何人必要ですか?](https://www.vista.tw/ja/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人手不足の時代は「あと何人足りないか」ではなく「どの仕組みが足りないか」を問い、繰り返しの仕事を手順にして AI に任せる。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
 - [この仕事は手放すべきか](https://lab.vista.tw/m/handoff/)（ツール、2026）：8つのシグナルで、ある仕事を自分に残すか、人や AI に渡すかを判断する。
 - [AI を導入し、仕事の問題点から始める: 中小企業は奇跡が起こるのを待つ必要はもうありません](https://www.vista.tw/ja/blog/ai-adoption-start-from-pain-points?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI 導入ではアカウントを買う前に、部門でいちばん面倒で時間のかかる作業を洗い出し、1つの課題から試す。
-- [Vista ニュースレター No.142：プログラミングの基礎がなくても、オーディエンス運営の基盤をつくるには](https://iamvista.substack.com/p/vista-no142)（2026）：プログラミングの基礎がなくても、オーディエンス運営の基盤を作れる。年間の現金支出は数十米ドルで済む。
 
 このステップのすべてのリソース：[ステップ 07｜ひとり会社と AI チーム](../stations/07-ai.md)
 

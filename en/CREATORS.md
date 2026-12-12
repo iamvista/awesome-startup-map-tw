@@ -8,4 +8,4 @@ Every resource on the map names its author. Startup coaches, consultants and fou
 
 | Author | About | Free resources |
 |---|---|---|
-| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He entered the internet industry in 1997 and has written books including The AI Company of None and Content Marketing That Moves People. He hosts the Founders salon and runs more than ten websites alone with AI. | 298 |
+| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He entered the internet industry in 1997 and has written books including The AI Company of None and Content Marketing That Moves People. He hosts the Founders salon and runs more than ten websites alone with AI. | 299 |
