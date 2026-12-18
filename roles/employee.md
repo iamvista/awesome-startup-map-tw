@@ -13,11 +13,11 @@
 - ⭐ [你這一身好本領，到底能不能換成收入？給資深工作者的一人公司路線圖](https://www.vista.tw/blog/turn-your-expertise-into-income?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：資深工作者把十五年本事換成收入，用一人公司路線圖找出可定價的專業。
 - ⭐ [創業不必賭命：從兩本神書學會打造自動獲利系統的七個關鍵](https://www.vista.tw/blog/low-risk-startup-system?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：創業不必賭命：先破除三大迷思，再用系統與個人品牌打造反脆弱的低風險創業七步驟。
 - ⭐ [低風險斜槓換自由：從裸辭創業的血淚教訓，到聰明試錯的實戰智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：別衝動裸辭，把老闆當天使投資人，用盤點能力、找定位、市場驗證三步低風險斜槓。
+- [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：工作可以交給 AI，但判斷對錯、懷疑 AI、拆解問題的責任要留在自己身上。
 - [先想好退路，才敢往前衝：《人生是永遠的測試版》讀書心得，用 ABZ 計畫把職涯當新創經營](https://www.vista.tw/blog/startup-of-you-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：先設計好退路再往前衝，用 ABZ 計畫把職涯當新創經營，隨時保有 Plan Z。
 - [先扣好安全帶，再談駕馭——從一封 2007 年的轉寄信，理解林文欽的投資與造局哲學](https://www.vista.tw/blog/seatbelt-first-lin-wenchin-investing?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：先扣好安全帶再談駕馭，用持股與風險管理的思維，替創業與職涯留下可以重來的底氣。
 - [上班族沒空、沒料、怕曝光，還能經營個人品牌嗎？你手上有三張創作者買不到的牌](https://www.vista.tw/blog/office-worker-personal-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：上班族也能經營個人品牌，用累積多年的問題解決經驗當作創作者買不到的籌碼。
 - [寫給履歷被已讀不回的 50＋ 朋友：拒絕你的 AI，正是你翻身的最大槓桿](https://www.vista.tw/blog/50plus-take-back-pricing-power?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：受僱只是跟專業相處的方式之一，資深工作者可借 AI 單兵作戰，收回定價權。
-- [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 
 看這一站的全部資源：[第 00 站｜想清楚再出發](../stations/00-mindset.md)
 
@@ -54,6 +54,7 @@
 
 一個人做出一個團隊的產出：一人公司的心法、AI 員工的分工與工作流程自動化。
 
+- [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：工作可以交給 AI，但判斷對錯、懷疑 AI、拆解問題的責任要留在自己身上。
 - [還在跟 AI 搶工作？學會帶 AI 同事，你才有被加薪與升職的資格](https://www.youtube.com/watch?v=wbxBRtS-L_E)（自製節目・Vista Cheng，2025）：把 AI 當同事來帶而非工具，才有資格談加薪與升職。
 - [Vista電子報 No.91：用 AI 開啟副業新可能](https://iamvista.substack.com/p/vista-no91-ai)（2025）：用 AI 從零開始打造線上收入，把副業做起來。
 - [「工作生活家講座」聽講心得：于為暢分享創業經驗，鼓勵大家來開一間一人公司](https://www.vista.tw/blog/work-and-life-home-lecture-listening?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2023）：于為暢分享開一人公司的創業思維與路線，小而美的事業不必急著擴編人力。

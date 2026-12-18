@@ -4,7 +4,7 @@
 
 **这一站回答什么**：要不要创业、什么时候离职、手上的存款与能力够不够，先想清楚再跳。
 
-共 43 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 44 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,11 +24,12 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（23）
+## 文章与电子报（24）
 
 - ⭐ [你这一身好本领，到底能不能换成收入？给资深工作者的一人公司路线图](https://www.vista.tw/blog/turn-your-expertise-into-income?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：资深工作者把十五年本事换成收入，用一人公司路线图找出可定价的专业。
 - ⭐ [创业不必赌命：从两本神书学会打造自动获利系统的七个关键](https://www.vista.tw/blog/low-risk-startup-system?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：创业不必赌命：先破除三大迷思，再用系统与个人品牌打造反脆弱的低风险创业七步骤。
 - ⭐ [低风险斜杠换自由：从裸辞创业的血泪教训，到聪明试错的实战智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：别冲动裸辞，把老板当天使投资人，用盘点能力、找定位、市场验证三步低风险斜杠。
+- [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：工作可以交给 AI，但判断对错、怀疑 AI、拆解问题的责任要留在自己身上。
 - [先想好退路，才敢往前冲：《人生是永远的测试版》读书心得，用 ABZ 计划把职涯当新创经营](https://www.vista.tw/blog/startup-of-you-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：先设计好退路再往前冲，用 ABZ 计划把职涯当新创经营，随时保有 Plan Z。
 - [先扣好安全带，再谈驾驭——从一封 2007 年的转寄信，理解林文钦的投资与造局哲学](https://www.vista.tw/blog/seatbelt-first-lin-wenchin-investing?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：先扣好安全带再谈驾驭，用持股与风险管理的思维，替创业与职涯留下可以重来的底气。
 - [上班族没空、没料、怕曝光，还能经营个人品牌吗？你手上有三张创作者买不到的牌](https://www.vista.tw/blog/office-worker-personal-brand?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：上班族也能经营个人品牌，用累积多年的问题解决经验当作创作者买不到的筹码。

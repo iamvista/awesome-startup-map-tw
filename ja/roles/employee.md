@@ -15,11 +15,11 @@
 - ⭐ [あなたの優れたスキルを収入に変えることができますか？ ベテラン労働者向けの 1 人体制の会社ロードマップ](https://www.vista.tw/ja/blog/turn-your-expertise-into-income?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ベテランが15年分の実力を収入に変えるため、ひとり会社のロードマップで値付けできる専門性を見つける。
 - ⭐ [ビジネスを始めるのに命を危険にさらす必要はありません: 自動利益システムを構築するための 7 つの鍵を 2 冊の神聖な本から学びましょう](https://www.vista.tw/ja/blog/low-risk-startup-system?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：起業は命懸けにしなくてよい。3つの誤解を解いてから、仕組みと個人ブランドで、衰えに強い低リスク起業の7ステップをつくる。
 - ⭐ [低リスクの複業で自由を手に入れる：勢いで会社を辞めた苦い教訓から、賢い試行錯誤の知恵まで](https://www.vista.tw/ja/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：勢いで退職せず、上司をエンジェル投資家に見立てる。力の棚卸し、ポジショニング探し、市場検証の3ステップで低リスクに副業を始める。
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/ja/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業は AI に任せられても、正誤の判断、AI を疑うこと、問題の分解という責任は自分に残そう。
 - [前進する勇気を与える前に、後退について考えてください: 「人生は永遠のベータ版」を読んだ経験から、ABZ プランを使用してキャリアを新しい事業として扱います](https://www.vista.tw/ja/blog/startup-of-you-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：先に退路を設計してから前へ進む。ABZ プランでキャリアを起業のように経営し、常にプラン Z を持つ。
 - [まずシートベルトを締めてから、運転について話しましょう - 2007 年の転送書簡から林文欽の投資とビジネス構築の哲学を理解する](https://www.vista.tw/ja/blog/seatbelt-first-lin-wenchin-investing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：まずシートベルトを締めてから運転を語る。保有と、リスク管理の考え方で、起業とキャリアにやり直せる余力を残す。
 - [時間もリソースもなく、露出を恐れる会社員でも個人ブランドを運営できるでしょうか?あなたの手札にはクリエイターが購入できないカードが 3 枚あります](https://www.vista.tw/ja/blog/office-worker-personal-brand?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：会社員でも個人ブランドは育てられる。長年の課題解決の経験は、クリエイターには買えない強み。
 - [履歴書を読んだのに読み返せない 50 人以上の友人へ: あなたを拒否する AI は、あなたが方向転換するための最大の手段です。](https://www.vista.tw/ja/blog/50plus-take-back-pricing-power?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：雇用は専門性との付き合い方の一つにすぎない。ベテランは AI を借りて単独で戦い、価格決定権を取り戻せる。
-- [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 
 このステップのすべてのリソース：[ステップ 00｜まず考え抜く](../stations/00-mindset.md)
 
@@ -56,6 +56,7 @@
 
 一人でチーム並みの成果を出す。ひとり会社の考え方、AI 社員の分担、ワークフローの自動化。
 
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/ja/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業は AI に任せられても、正誤の判断、AI を疑うこと、問題の分解という責任は自分に残そう。
 - [まだ AI と仕事を奪い合う？AI の同僚を率いることを学べば、昇給と昇進の資格が得られる](https://www.youtube.com/watch?v=wbxBRtS-L_E)（自主制作・Vista Cheng、2025）：AI を道具ではなく同僚として率いることで、昇給と昇進を語る資格が得られる。
 - [Vista ニュースレター No.91：AI で副業の新しい可能性を開く](https://iamvista.substack.com/p/vista-no91-ai)（2025）：AI を使ってゼロからオンライン収入をつくり、副業を軌道に乗せる。
 - [「ワーク・アンド・ライフ・ホーム・レクチャー」の聴取体験：Yu Weichang 氏が起業家としての経験を共有し、全員に一人会社を設立するよう奨励しました](https://www.vista.tw/ja/blog/work-and-life-home-lecture-listening?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2023）：于為暢氏が語る、ひとり会社の起業の考え方と道筋。小さく美しい事業は、急いで人を増やさなくてよい。

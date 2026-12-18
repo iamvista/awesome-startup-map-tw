@@ -5687,5 +5687,25 @@
     "takeaway": "人人有 AI 助理後，一人加代理人就能撐起公司；先想清楚委派什麼、留下什麼判斷。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai-era-responsibility-package",
+    "kind": "article",
+    "title": "AI 時代，比學新工具更重要的是安裝「責任包」",
+    "url": "https://www.vista.tw/blog/ai-era-responsibility-package",
+    "date": "2026-12-18",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "mindset"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "owner"
+    ],
+    "takeaway": "工作可以交給 AI，但判斷對錯、懷疑 AI、拆解問題的責任要留在自己身上。",
+    "featured": false,
+    "paid": false
   }
 ]

@@ -6,7 +6,7 @@
 
 **このステップで答えること**：起業するか、いつ退職するか、手元の貯金と力で足りるか。飛び込む前に、まず考え抜く。
 
-無料リソース 43 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 44 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,11 +26,12 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（23）
+## 記事とニュースレター（24）
 
 - ⭐ [あなたの優れたスキルを収入に変えることができますか？ ベテラン労働者向けの 1 人体制の会社ロードマップ](https://www.vista.tw/ja/blog/turn-your-expertise-into-income?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ベテランが15年分の実力を収入に変えるため、ひとり会社のロードマップで値付けできる専門性を見つける。
 - ⭐ [ビジネスを始めるのに命を危険にさらす必要はありません: 自動利益システムを構築するための 7 つの鍵を 2 冊の神聖な本から学びましょう](https://www.vista.tw/ja/blog/low-risk-startup-system?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：起業は命懸けにしなくてよい。3つの誤解を解いてから、仕組みと個人ブランドで、衰えに強い低リスク起業の7ステップをつくる。
 - ⭐ [低リスクの複業で自由を手に入れる：勢いで会社を辞めた苦い教訓から、賢い試行錯誤の知恵まで](https://www.vista.tw/ja/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：勢いで退職せず、上司をエンジェル投資家に見立てる。力の棚卸し、ポジショニング探し、市場検証の3ステップで低リスクに副業を始める。
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/ja/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業は AI に任せられても、正誤の判断、AI を疑うこと、問題の分解という責任は自分に残そう。
 - [前進する勇気を与える前に、後退について考えてください: 「人生は永遠のベータ版」を読んだ経験から、ABZ プランを使用してキャリアを新しい事業として扱います](https://www.vista.tw/ja/blog/startup-of-you-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：先に退路を設計してから前へ進む。ABZ プランでキャリアを起業のように経営し、常にプラン Z を持つ。
 - [まずシートベルトを締めてから、運転について話しましょう - 2007 年の転送書簡から林文欽の投資とビジネス構築の哲学を理解する](https://www.vista.tw/ja/blog/seatbelt-first-lin-wenchin-investing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：まずシートベルトを締めてから運転を語る。保有と、リスク管理の考え方で、起業とキャリアにやり直せる余力を残す。
 - [時間もリソースもなく、露出を恐れる会社員でも個人ブランドを運営できるでしょうか?あなたの手札にはクリエイターが購入できないカードが 3 枚あります](https://www.vista.tw/ja/blog/office-worker-personal-brand?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：会社員でも個人ブランドは育てられる。長年の課題解決の経験は、クリエイターには買えない強み。

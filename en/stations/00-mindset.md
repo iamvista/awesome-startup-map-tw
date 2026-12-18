@@ -6,7 +6,7 @@
 
 **What this station answers**: Before you start a business, think through whether to do it, when to quit your job, and whether your savings and skills are enough.
 
-43 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+44 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,11 +26,12 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (23)
+## Articles and newsletters (24)
 
 - ⭐ [Can your good skills be converted into income? A one-person company roadmap for veteran workers](https://www.vista.tw/en/blog/turn-your-expertise-into-income?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Experienced workers can turn fifteen years of skill into income by finding the expertise that can be priced.
 - ⭐ [You don’t have to risk your life to start a business: Learn the seven keys to building an automatic profit system from two sacred books](https://www.vista.tw/en/blog/low-risk-startup-system?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): You don't need to bet your life: bust three myths, then use seven low-risk startup steps built on systems and a personal brand.
 - ⭐ [Low-risk slash-for-freedom: From the lessons of blood and tears of quitting and starting a business to the practical wisdom of smart trial and error](https://www.vista.tw/en/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Don't quit impulsively; treat your boss as an angel investor and run a low-risk side hustle: audit skills, find positioning, validate.
+- [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/en/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): You can hand the work to AI, but judging what is right, doubting AI and breaking down the problem stay with you.
 - [Think about your retreat before you dare to move forward: Experience from reading "The Start-up of You", use the ABZ plan to treat your career as a new venture](https://www.vista.tw/en/blog/startup-of-you-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Design your exit before you leap; run your career like a startup with an ABZ plan and always keep a Plan Z.
 - [Fasten your seat belt first, then talk about driving - Understanding Lin Wenqin’s investment and business-building philosophy from a forwarded letter in 2007](https://www.vista.tw/en/blog/seatbelt-first-lin-wenchin-investing?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Buckle up before you drive; use portfolio and risk management thinking to keep a way to start over in business and career.
 - [Can office workers still run a personal brand if they have no time, no resources, and are afraid of exposure? You have three cards in your hand that the creator cannot buy](https://www.vista.tw/en/blog/office-worker-personal-brand?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Office workers can build a personal brand; years of problem-solving experience is an edge creators can't buy.
