@@ -27,6 +27,7 @@ Everything at this station: [Station 04 · Brand and Content Marketing](../stati
 
 Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
 
+- [From Scheduled Blasts to Follow-Ups That Pick Up Where the Customer Left Off](https://www.vista.tw/en/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): After sending a quote, don't chase the order; help with the customer's next step: a comparison table they can take to the meeting and a clearer quote.
 - [The English official website is ready, but why are overseas inquiries still not coming? The next step for small and medium-sized enterprises to use AI for export sales](https://www.vista.tw/en/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): After an English website, look for buyers' real discussions to find purchasing needs, and write your process as task cards for AI.
 - [Marketing strategy in the AI era: From being searched to being recommended, the next competition for brands](https://www.vista.tw/en/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Customers decide half their choice inside AI answers before visiting your site, so shift from being searched to being recommended.
 - [Recommendations don’t depend on luck: Small and medium-sized enterprises use AI to design MGM’s practical notes on attracting new customers from old customers and employee recommendations](https://www.vista.tw/en/blog/ai-mgm-referral-growth?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Referrals aren't luck; use AI to design weekly-reviewed paths for existing customers and employees to bring in new ones.
@@ -34,7 +35,6 @@ Turn attention into sales: sales pages, proposals, quotes, and ways to get clien
 - [95% of B2B marketing teams are using AI, only 39% say it’s effective: The problem is buyers fill up their lists on day one](https://www.vista.tw/en/blog/b2b-ai-marketing-effectiveness-gap?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): B2B buyers shortlist suppliers on day one; your outreach has to reach them before they start searching.
 - [[AI Changed Your Customers] Interview: Vista Cheng | 2026.08.26 UFO Breakfast, Tang Hsiang-lung Time](https://www.youtube.com/watch?v=-0Fi_MG__Pk) (Interview · 飛碟聯播網, 2026): When customers ask AI instead of searching Google, your marketing strategy has to adjust.
 - [An AI Breakthrough for B2B Marketing](https://slides.vista.tw/b2b-ai-marketing/) (Slides, 2026): Break down the buyer journey and five outward-facing workflows into an AI marketing system for small businesses.
-- [How does the foreign sales team use AI? 5 ways to cut your workload in half](https://www.vista.tw/en/blog/ai-for-export-teams?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Five scenarios where AI halves an export team's workload, starting with admitting an inquiry email may be a third-place bid.
 
 Everything at this station: [Station 05 · Sales and Customers](../stations/05-sales.md)
 

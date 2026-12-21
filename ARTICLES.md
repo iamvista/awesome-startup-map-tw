@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 206 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
+共 207 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
 
-## 2026（105）
+## 2026（106）
 
 | 文章 | 站別 |
 |---|---|
+| [告別定期群發，走向按需求接續](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [05](stations/05-sales.md) |
 | [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md)、[00](stations/00-mindset.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |
 | [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |

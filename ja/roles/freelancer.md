@@ -44,12 +44,12 @@
 
 - ⭐ [準備ができているのに、なぜ売れないのでしょうか？](https://www.vista.tw/ja/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：製品ができても売れないときは、見られているか、正しい相手か、正しいタイミングかの順に点検する。
 - ⭐ [ハイエンドの顧客には教える必要はありません。何を売るかは決して方法ではなく、物事を成し遂げる方法です。](https://www.vista.tw/ja/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：高単価の顧客が求めるのは教えてもらうことではなく、問題が解決されること。診断、処方、納品までできる問題解決者として自分を位置づける。
+- [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見積もりの後は催促より、顧客の次の一歩を支えよう。会議にそのまま出せる比較表と、わかりやすい見積書を用意する。
 - [Vista ニュースレター No.143：なぜ Email を残してもらえるのか。無料で受け取るための5つの関門](https://iamvista.substack.com/p/vista-no143-email)（2026）：Email を残してもらうための5つの関門を、露出から最初のメールを送るまで分解する。
 - [Vista ニュースレター No.141：目を引くリストマグネットは、どう設計すべきか](https://iamvista.substack.com/p/vista-no141)（2026）：リストマグネットの設計方法。2,000件以上集まるものと、1件しか集まらないものの違い。
 - [ライティングスキルを向上させるのではなく、まず良いストーリーを伝えることを学ぶ方が良いです。製品を販売する前に、まず自分自身を売る方法を学びましょう。](https://www.vista.tw/ja/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：商品を売る前に、よい物語を語り好かれる力を身につける。文章を磨いたり広告費をかけたりするより効果的なことが多い。
 - [『頂尖銷售的底層思維』を読む——商品を売るのか、方法を売るのか、それとも「あなたしかいない」という信頼を売るのか？](https://www.vista.tw/ja/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：トップ営業が売るのは「あなたでなければ」。WHY BUY、YOU、NOW の3つの問いで信頼を築く。
 - [2026 年に売るのが最も難しいのは製品ではなく「あなた」です](https://www.vista.tw/ja/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見知らぬ人はまず、あなたが信頼できる理由を問う。小さく具体的な成果で信頼を築いてから、講座やコンサルの話をする。
-- [『Vistaの小さな声』EP.149 政府調達の入札書の書き方 feat.『政府採購標案勝經』著者の李承殷](https://www.youtube.com/watch?v=M9DX-elArRw)（ポッドキャスト・Vista Cheng、2024）：政府調達の入札の書き方と戦略を解説し、企業以外の顧客層を開拓する。
 
 このステップのすべてのリソース：[ステップ 05｜販売と顧客](../stations/05-sales.md)
 

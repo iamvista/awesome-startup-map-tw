@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
 
-45 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+46 free resources, plus 2 paid books and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,10 +26,11 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (32)
+## Articles and newsletters (33)
 
 - ⭐ [Even if something is ready, why can’t it be sold?](https://www.vista.tw/en/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): When a finished product won't sell, check in order whether people see it, whether they are the right people, and whether the timing is right.
 - ⭐ [High-end customers don’t need teaching: what you sell is never the method, but how to get things done.](https://www.vista.tw/en/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): High-end clients want problems solved, not lessons; position yourself as someone who diagnoses, prescribes and delivers.
+- [From Scheduled Blasts to Follow-Ups That Pick Up Where the Customer Left Off](https://www.vista.tw/en/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): After sending a quote, don't chase the order; help with the customer's next step: a comparison table they can take to the meeting and a clearer quote.
 - [The English official website is ready, but why are overseas inquiries still not coming? The next step for small and medium-sized enterprises to use AI for export sales](https://www.vista.tw/en/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): After an English website, look for buyers' real discussions to find purchasing needs, and write your process as task cards for AI.
 - [Marketing strategy in the AI era: From being searched to being recommended, the next competition for brands](https://www.vista.tw/en/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Customers decide half their choice inside AI answers before visiting your site, so shift from being searched to being recommended.
 - [Vista Newsletter No.143: Why Should Anyone Leave Their Email? Five Gates for a Free Offer](https://iamvista.substack.com/p/vista-no143-email) (2026): The five gates that make people leave an email, from exposure to sending the first message.

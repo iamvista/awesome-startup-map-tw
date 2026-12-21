@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-206 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
+207 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
 
-## 2026 (105)
+## 2026 (106)
 
 | Article | Station |
 |---|---|
+| [From Scheduled Blasts to Follow-Ups That Pick Up Where the Customer Left Off](https://www.vista.tw/en/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [05](stations/05-sales.md) |
 | [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/en/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md), [00](stations/00-mindset.md) |
 | [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
 | [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md), [08](stations/08-ops.md) |

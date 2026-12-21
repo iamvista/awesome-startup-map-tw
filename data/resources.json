@@ -5707,5 +5707,23 @@
     "takeaway": "工作可以交給 AI，但判斷對錯、懷疑 AI、拆解問題的責任要留在自己身上。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "on-demand-follow-up-marketing",
+    "kind": "article",
+    "title": "告別定期群發，走向按需求接續",
+    "url": "https://www.vista.tw/blog/on-demand-follow-up-marketing",
+    "date": "2026-12-21",
+    "creator": "vista",
+    "stations": [
+      "sales"
+    ],
+    "roles": [
+      "owner",
+      "freelancer"
+    ],
+    "takeaway": "報價後別急著催單，接住客戶的下一步：給能交差的比價表，把報價單寫清楚",
+    "featured": false,
+    "paid": false
   }
 ]

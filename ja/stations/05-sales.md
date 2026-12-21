@@ -6,7 +6,7 @@
 
 **このステップで答えること**：関心を成約に変える。セールスページ、提案、見積もり、そして顧客が戻ってきて紹介してくれる運営の仕方。
 
-無料リソース 45 件。ほかに書籍と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 46 件。ほかに書籍と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,10 +26,11 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（32）
+## 記事とニュースレター（33）
 
 - ⭐ [準備ができているのに、なぜ売れないのでしょうか？](https://www.vista.tw/ja/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：製品ができても売れないときは、見られているか、正しい相手か、正しいタイミングかの順に点検する。
 - ⭐ [ハイエンドの顧客には教える必要はありません。何を売るかは決して方法ではなく、物事を成し遂げる方法です。](https://www.vista.tw/ja/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：高単価の顧客が求めるのは教えてもらうことではなく、問題が解決されること。診断、処方、納品までできる問題解決者として自分を位置づける。
+- [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見積もりの後は催促より、顧客の次の一歩を支えよう。会議にそのまま出せる比較表と、わかりやすい見積書を用意する。
 - [英語版の公式サイトができたのに、なぜ海外からの問い合わせが来ないのでしょうか？ 中小企業が輸出販売にAIを活用する次のステップ](https://www.vista.tw/ja/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：英語の公式サイトを整えたあとは、バイヤーの実際の議論から調達ニーズを探し、手順をタスクカードにして AI に任せる。
 - [AI時代のマーケティング戦略：検索されるから推奨されるへ、次なるブランド競争](https://www.vista.tw/ja/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：顧客はサイトに入る前に AI の回答の中で半分決めている。マーケティングの重点は「検索される」から「推薦される」へ移る。
 - [Vista ニュースレター No.143：なぜ Email を残してもらえるのか。無料で受け取るための5つの関門](https://iamvista.substack.com/p/vista-no143-email)（2026）：Email を残してもらうための5つの関門を、露出から最初のメールを送るまで分解する。

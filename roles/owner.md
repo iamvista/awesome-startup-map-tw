@@ -25,6 +25,7 @@
 
 把關注變成成交：銷售頁、提案、報價，以及讓客戶回頭、幫你介紹的經營方式。
 
+- [告別定期群發，走向按需求接續](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：報價後別急著催單，接住客戶的下一步：給能交差的比價表，把報價單寫清楚
 - [英文官網做好了，海外詢價為什麼還是不來？中小企業用 AI 做外銷的下一步](https://www.vista.tw/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：英文官網做好後，到買家真實討論找採購需求，並把流程寫成任務卡交給 AI。
 - [AI 時代的行銷策略：從被搜尋到被推薦，品牌的下一場競爭](https://www.vista.tw/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：顧客在進網站前已在 AI 的回答裡決定一半，行銷重點要從被搜尋轉成被推薦。
 - [推薦不靠運氣：中小企業用 AI 設計 MGM 舊客帶新客與員工推薦的實戰筆記](https://www.vista.tw/blog/ai-mgm-referral-growth?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：推薦不靠運氣，用 AI 把舊客帶新客與員工推薦設計成每週檢視的轉換路徑。
@@ -32,7 +33,6 @@
 - [95% 的 B2B 行銷團隊都在用 AI，只有 39% 說有效：問題出在買家第一天就把名單填滿了](https://www.vista.tw/blog/b2b-ai-marketing-effectiveness-gap?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：B2B 買家第一天就排好供應商名單，開發信要在買家搜尋階段前就讓對方看見你。
 - [【AI改變了你的客戶】專訪：鄭緯筌｜2026.08.26 飛碟早餐 唐湘龍時間》](https://www.youtube.com/watch?v=-0Fi_MG__Pk)（訪談・飛碟聯播網，2026）：客戶改問 AI 而不搜尋 Google 時，行銷策略也要跟著調整。
 - [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)（簡報，2026）：拆解買家旅程與對外五個工作流，給中小企業的 AI 行銷系統。
-- [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：外銷團隊用 AI 減半工作量的五個情境，先承認詢價信可能只是陪標的第三順位。
 
 看這一站的全部資源：[第 05 站｜銷售與客戶](../stations/05-sales.md)
 

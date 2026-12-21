@@ -27,6 +27,7 @@
 
 関心を成約に変える。セールスページ、提案、見積もり、そして顧客が戻ってきて紹介してくれる運営の仕方。
 
+- [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見積もりの後は催促より、顧客の次の一歩を支えよう。会議にそのまま出せる比較表と、わかりやすい見積書を用意する。
 - [英語版の公式サイトができたのに、なぜ海外からの問い合わせが来ないのでしょうか？ 中小企業が輸出販売にAIを活用する次のステップ](https://www.vista.tw/ja/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：英語の公式サイトを整えたあとは、バイヤーの実際の議論から調達ニーズを探し、手順をタスクカードにして AI に任せる。
 - [AI時代のマーケティング戦略：検索されるから推奨されるへ、次なるブランド競争](https://www.vista.tw/ja/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：顧客はサイトに入る前に AI の回答の中で半分決めている。マーケティングの重点は「検索される」から「推薦される」へ移る。
 - [推奨事項は運に依存しない: 中小企業は AI を使用して、古い顧客から新規顧客を引き付けるための MGM の実践的なメモと従業員の推奨事項を設計しています。](https://www.vista.tw/ja/blog/ai-mgm-referral-growth?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：紹介は運任せにせず、AI で既存客からの新規獲得と社員紹介を、毎週見直せる転換経路として設計する。
@@ -34,7 +35,6 @@
 - [B2B マーケティング チームの 95% が AI を使用していますが、AI が効果的であると答えているのは 39% だけです: 問題は購入者が初日からリストを埋め尽くしていることです](https://www.vista.tw/ja/blog/b2b-ai-marketing-effectiveness-gap?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：B2B のバイヤーは初日に取引先候補を決めている。営業メールは、バイヤーが検索する段階の前に相手の目に触れさせる。
 - [【AI があなたの顧客を変えた】インタビュー：鄭緯筌｜2026.08.26 飛碟早餐 唐湘龍時間](https://www.youtube.com/watch?v=-0Fi_MG__Pk)（インタビュー・飛碟聯播網、2026）：顧客が Google ではなく AI に尋ねるようになったとき、マーケティング戦略もそれに合わせて調整する。
 - [B2B マーケティングの AI 突破](https://slides.vista.tw/b2b-ai-marketing/)（スライド、2026）：バイヤーの旅と、対外的な5つのワークフローを分解した、中小企業のための AI マーケティングの仕組み。
-- [海外営業チームはAIをどのように活用しているのでしょうか？ 仕事量を半分に減らす 5 つの方法](https://www.vista.tw/ja/blog/ai-for-export-teams?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：輸出チームが AI で作業量を半分にする5つの場面。問い合わせメールは、相見積もりの3番手にすぎない可能性をまず認める。
 
 このステップのすべてのリソース：[ステップ 05｜販売と顧客](../stations/05-sales.md)
 

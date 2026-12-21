@@ -42,12 +42,12 @@
 
 - ⭐ [东西做好了，为什么还是卖不动？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：产品做好却卖不动时，依序检查有没有人看见、是不是对的人、是不是对的时机。
 - ⭐ [高端客户不需要教学：你卖的从来不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：高端客户要的是问题被解决而不是被教学，把自己定位成能诊断、处方并交付的解题者。
+- [告别定期群发，走向按需求接续](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：报价后别急着催单，接住客户的下一步：给能交差的比价表，把报价单写清楚
 - [Vista电子报 No.143：凭什么要人留下 Email，免费索取的五道关卡](https://iamvista.substack.com/p/vista-no143-email)（2026）：从曝光到寄出第一封信，拆解让人留下 Email 的五道关卡。
 - [Vista电子报 No.141：吸睛的名单磁铁，到底该怎么设计](https://iamvista.substack.com/p/vista-no141)（2026）：名单磁铁怎么设计：为何有的收到两千多笔，有的只收到一笔。
 - [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：卖商品前先学会说好故事并让人喜欢你，往往比磨文笔与砸广告更有效。
 - [我读《顶尖销售的底层思维》：卖产品、卖方法，还是卖「非你不可」？](https://www.vista.tw/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：顶尖业务卖非你不可：用 WHY BUY、YOU、NOW 三问建立信任。
 - [2026 年最难卖的不是产品，而是「你」](https://www.vista.tw/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：陌生人先问你凭什么可信，先用小而具体的成果建立信任，再谈课程或顾问方案。
-- [《Vista的小声音》 EP.149 如何写政府采购标案 feat. 《政府采购标案胜经》作者李承殷](https://www.youtube.com/watch?v=M9DX-elArRw)（Podcast・Vista Cheng，2024）：解析政府采购标案的投标技巧与策略，开发企业以外的客源。
 
 看这一站的全部资源：[第 05 站｜销售与客户](../stations/05-sales.md)
 

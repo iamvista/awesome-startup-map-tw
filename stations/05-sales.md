@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：把關注變成成交：銷售頁、提案、報價，以及讓客戶回頭、幫你介紹的經營方式。
 
-共 45 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 46 項免費資源，另有 2 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,10 +24,11 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（32）
+## 文章與電子報（33）
 
 - ⭐ [東西做好了，為什麼還是賣不動？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：產品做好卻賣不動時，依序檢查有沒有人看見、是不是對的人、是不是對的時機。
 - ⭐ [高端客戶不需要教學：你賣的從來不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：高端客戶要的是問題被解決而不是被教學，把自己定位成能診斷、處方並交付的解題者。
+- [告別定期群發，走向按需求接續](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：報價後別急著催單，接住客戶的下一步：給能交差的比價表，把報價單寫清楚
 - [英文官網做好了，海外詢價為什麼還是不來？中小企業用 AI 做外銷的下一步](https://www.vista.tw/blog/sme-ai-export-after-english-website?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：英文官網做好後，到買家真實討論找採購需求，並把流程寫成任務卡交給 AI。
 - [AI 時代的行銷策略：從被搜尋到被推薦，品牌的下一場競爭](https://www.vista.tw/blog/ai-era-marketing-strategy?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：顧客在進網站前已在 AI 的回答裡決定一半，行銷重點要從被搜尋轉成被推薦。
 - [Vista電子報 No.143：憑什麼要人留下 Email，免費索取的五道關卡](https://iamvista.substack.com/p/vista-no143-email)（2026）：從曝光到寄出第一封信，拆解讓人留下 Email 的五道關卡。
