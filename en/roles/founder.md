@@ -27,6 +27,7 @@ Everything at this station: [Station 02 · Validation and MVP](../stations/02-va
 
 Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
+- [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/teardowns/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/) (Tool, 2026): Split an idea into entry, standard and premium tiers, and work out who will pay.
 - [Understand these five things and you will see through any business: a one-person company does not have to spend 2 million to study for an MBA](https://www.vista.tw/en/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Any business breaks into five necessary parts; skip the expensive MBA, start doing, and keep what you learn.
 - [Startup Leadership in the AI Era (Excerpt)](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: Leadership isn't managing more people but designing a system that grows on its own.
@@ -34,7 +35,6 @@ Where money comes from, whether to sell once or charge over time, and how to pri
 - [Give me 29 minutes and I’ll teach you how to make $1 million: field notes on starting a business from scratch](https://www.vista.tw/en/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Priestley's five-stage method: replace hype with structure and rhythm, and turn an idea into a business step by step.
 - [Vista Reviews "Platform Economy Models"](https://www.youtube.com/watch?v=ivTih1N-7iY) (Own channel · Vista Cheng, 2023): Understand the flows of people, goods and money in a platform economy before deciding how to compete.
 - [Vista's Little Voice EP.86: The Underlying Logic of Building a New Business, feat. Sun Zhihua, Dean of the Strategic Thinking Business School](https://www.youtube.com/watch?v=-gG8-NQB1Bg) (Podcast · Vista Cheng, 2022): A strategy consultant on the underlying logic of building a new business, with his own business plan.
-- [Vista's Little Voice EP.58: Breaking Through in the Post-Pandemic Era, feat. Yang Ping-yi, General Manager of Village Dew International Co., Ltd.](https://www.youtube.com/watch?v=9BLgvVtph7o) (Podcast · Vista Cheng, 2022): A food brand owner shares his startup philosophy, business model and advice for founders.
 
 Everything at this station: [Station 03 · Business Model and Pricing](../stations/03-model.md)
 
@@ -57,6 +57,7 @@ Everything at this station: [Station 05 · Sales and Customers](../stations/05-s
 
 Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
 
+- [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/teardowns/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading "Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...](https://www.vista.tw/en/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): You choose people better with a framework than with experience: five personality dimensions and four questions about the past.
 - [Reading experience of "OGSM 2.0 Bringing Out High Collaboration Teams": The company uses a table to align the goals, and your year-end self-evaluation is to turn in the paper](https://www.vista.tw/en/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): One table links company goals to everyone's daily work and separates goals from metrics, leading from lagging.
 - [Which Season Are You In? Reading McKinsey's A CEO for All Seasons](https://www.vista.tw/en/blog/mckinsey-ceo-for-all-seasons-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Founders should ask which season of their tenure they are in, since each stage calls for a different leadership approach.
@@ -64,7 +65,6 @@ Fundraising, partnerships and leading a team, plus transitions, burnout and exit
 - [Why are you so nice to your team, but they still have no motivation? Four keys for managers to lead people in the AI era](https://www.vista.tw/en/blog/team-motivation-four-keys?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Being kind to a team doesn't create motivation; managers should first see and trust people rather than seek to be liked.
 - [Entrepreneurial leadership in the AI era: Stop using numbers to define your company](https://www.vista.tw/en/blog/ai-era-redefine-your-company?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Don't define a company by headcount; imagine only you and AI, see what holds and what breaks, then add systems.
 - [Startup Leadership in the AI Era (Excerpt)](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: Leadership isn't managing more people but designing a system that grows on its own.
-- [Why can’t the person with the best performance be promoted to a supervisor? After listening to Chen Zongxian, I made three key points for knowledge workers that no one reminded them of.](https://www.vista.tw/en/blog/top-performer-cant-be-manager?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Your best performer shouldn't be promoted straight to manager; first separate professional skill from managing people.
 
 Everything at this station: [Station 09 · Partners, Teams and the Long Game](../stations/09-growth.md)
 

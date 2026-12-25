@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-207 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+208 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（106）
+## 2026（107）
 
 | 記事 | ステップ |
 |---|---|
+| [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/teardowns/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
 | [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [05](stations/05-sales.md) |
 | [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/ja/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [07](stations/07-ai.md)、[00](stations/00-mindset.md) |
 | [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [07](stations/07-ai.md) |

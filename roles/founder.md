@@ -25,6 +25,7 @@
 
 錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
+- [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。
@@ -32,7 +33,6 @@
 - [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [Vista導讀《平台經濟模式》](https://www.youtube.com/watch?v=ivTih1N-7iY)（自製節目・Vista Cheng，2023）：先搞懂平臺經濟的人流、商品流與金流邏輯，再談如何加入競爭。
 - [《Vista的小聲音》 EP.86 如何打造新事業的底層邏輯 feat. 策略思維商學院院長孫治華](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（Podcast・Vista Cheng，2022）：策略顧問談打造新事業的底層邏輯，並分享自己的事業計畫。
-- [《Vista的小聲音》 EP.58 後疫情時代如何突圍致勝 feat. 村露國際有限公司總經理楊平逸](https://www.youtube.com/watch?v=9BLgvVtph7o)（Podcast・Vista Cheng，2022）：食品品牌老闆分享創業理念、商業模式與給創業者的建議。
 
 看這一站的全部資源：[第 03 站｜商業模式與定價](../stations/03-model.md)
 
@@ -55,6 +55,7 @@
 
 募資、合夥、帶團隊，以及轉型、倦怠與退場：讓事業走得久，也讓自己撐得住。
 
+- [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：識人不靠閱歷靠框架，用性格五面向與只問過去的四個問題，降低用人看走眼的風險。
 - [《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用一張表把公司目標接到每個人的工作，分清目標與指標、領先與落後指標。
 - [你現在處在哪個季節？讀麥肯錫《頂尖CEO的蛻變修煉》](https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：創辦人該問的不是怎麼成功，而是任期走到哪個季節，不同階段要換不同的領導做法。
@@ -62,7 +63,6 @@
 - [為什麼你對團隊這麼好，他們還是沒動力？AI 時代主管帶人帶心的四個關鍵](https://www.vista.tw/blog/team-motivation-four-keys?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：對團隊好不等於帶出動力，主管要把重點從讓人覺得你好改成先看見並信任對方。
 - [AI 時代的創業領導學：別再用人數，定義你的公司](https://www.vista.tw/blog/ai-era-redefine-your-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：別用人數定義公司，先想像只剩你與 AI 時，哪些事照做、哪些會垮，再補系統。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。
-- [業績最好的人，為什麼不能升主管？聽完陳宗賢，我替知識工作者補上三個沒人提醒的重點](https://www.vista.tw/blog/top-performer-cant-be-manager?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：業績最好的人不該直接升主管，晉升前先分清專業能力與帶人能力是兩件事。
 
 看這一站的全部資源：[第 09 站｜合作、團隊與長期經營](../stations/09-growth.md)
 

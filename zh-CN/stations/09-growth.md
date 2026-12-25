@@ -4,7 +4,7 @@
 
 **这一站回答什么**：募资、合伙、带团队，以及转型、倦怠与退场：让事业走得久，也让自己撑得住。
 
-共 27 项免费资源，另有 1 项书与课程放在最后的付费延伸。依日期排列，新的在前。
+共 28 项免费资源，另有 1 项书与课程放在最后的付费延伸。依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,8 +24,9 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（16）
+## 文章与电子报（17）
 
+- [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
 - [看人准不准，跟阅历的关系没有你想的大：读《识人之明：如何选对人，做出准确的判断与用人决策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：识人不靠阅历靠框架，用性格五面向与只问过去的四个问题，降低用人看走眼的风险。
 - [《OGSM 2.0 带出高协作团队》读书心得：公司用一张表对齐目标，你的年终自评就是回头交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用一张表把公司目标接到每个人的工作，分清目标与指标、领先与落后指标。
 - [经营一间公司，到底需要几个人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：缺工时代别问还缺几个人，改问还缺哪几套系统，把重复工作编成流程交给 AI。

@@ -6,7 +6,7 @@
 
 **What this station answers**: Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
-48 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+49 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,13 +26,14 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (33)
+## Articles and newsletters (34)
 
 - ⭐ [How do I design digital products when I publish five manuals a week?](https://www.vista.tw/en/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Pick topics from questions people keep asking you, solve one stuck point per book, then price with founding and bundle offers.
 - ⭐ [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Eight knowledge-monetization models, from agency services to digital products, with the math redone for Taiwan's prices and market.
 - ⭐ [Knowledge Workers’ Profit Awakening: From Cash Flow Thinking to Survival Rules in the Micro-Organization Era](https://www.vista.tw/en/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Knowledge workers should look at cash flow first, replace rule-by-person with systems and small teams, and not console themselves if there's no profit.
 - ⭐ [A cruel watershed in the AI era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): AI squeezes the price of merely decent services; freelancers should move toward irreplaceable judgment and integration value.
 - ⭐ [How to build your own business model?](https://www.vista.tw/en/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2019): Use the business model canvas and a nine-grid to map resources and cash points and plan how a one-person business earns.
+- [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/teardowns/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [When information is no longer valuable, what should creators sell to the market - Listen to Jasmine Star talk about hybrid solutions](https://www.vista.tw/en/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Once information is cheap, sell outcomes: combine courses, coaching and services into a hybrid offer and reprice it.
 - [Understand these five things and you will see through any business: a one-person company does not have to spend 2 million to study for an MBA](https://www.vista.tw/en/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Any business breaks into five necessary parts; skip the expensive MBA, start doing, and keep what you learn.
 - [Reloading the boss’s worldview: a complete upgrade from systematic thinking to the underlying business logic](https://www.vista.tw/en/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Revisit the economic dashboard and an owner's underlying logic through four lenses: business insight, accountability, systems and innovation.

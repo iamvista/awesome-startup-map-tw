@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
-共 48 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 49 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,13 +24,14 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（33）
+## 文章與電子報（34）
 
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。
 - ⭐ [如何打造自己的商業模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。
+- [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [當資訊不再值錢，創作者該把什麼賣給市場——聽 Jasmine Star 談混合式方案的心得](https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：資訊不值錢之後改賣成果，把課程、教練與服務組成混合式方案並重新定價。
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。

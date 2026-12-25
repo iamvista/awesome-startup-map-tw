@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 207 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
+共 208 篇，依發表年份排列，新的在前。想照創業問題找，請回[總覽](README.md)挑一站。
 
-## 2026（106）
+## 2026（107）
 
 | 文章 | 站別 |
 |---|---|
+| [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
 | [告別定期群發，走向按需求接續](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [05](stations/05-sales.md) |
 | [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md)、[00](stations/00-mindset.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |

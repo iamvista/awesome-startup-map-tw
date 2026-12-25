@@ -5725,5 +5725,24 @@
     "takeaway": "報價後別急著催單，接住客戶的下一步：給能交差的比價表，把報價單寫清楚",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "inno-lego-innovation-inside-the-system",
+    "kind": "article",
+    "title": "零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統",
+    "url": "https://inno.tw/teardowns/lego-innovation-inside-the-system/",
+    "date": "2026-12-25",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "growth"
+    ],
+    "roles": [
+      "owner",
+      "founder"
+    ],
+    "takeaway": "新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。",
+    "featured": false,
+    "paid": false
   }
 ]

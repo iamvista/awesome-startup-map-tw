@@ -6,7 +6,7 @@
 
 **What this station answers**: Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
 
-27 free resources, plus 1 paid book or course under "Paid extras" at the end. Ordered by date, newest first.
+28 free resources, plus 1 paid book or course under "Paid extras" at the end. Ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,8 +26,9 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (16)
+## Articles and newsletters (17)
 
+- [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/teardowns/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading "Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...](https://www.vista.tw/en/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): You choose people better with a framework than with experience: five personality dimensions and four questions about the past.
 - [Reading experience of "OGSM 2.0 Bringing Out High Collaboration Teams": The company uses a table to align the goals, and your year-end self-evaluation is to turn in the paper](https://www.vista.tw/en/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): One table links company goals to everyone's daily work and separates goals from metrics, leading from lagging.
 - [How many people do you need to run a company?](https://www.vista.tw/en/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): In a labor shortage, ask which systems are missing, then turn repeated work into processes you hand to AI.

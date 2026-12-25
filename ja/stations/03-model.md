@@ -6,7 +6,7 @@
 
 **このステップで答えること**：お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-無料リソース 48 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 49 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,13 +26,14 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（33）
+## 記事とニュースレター（34）
 
 - ⭐ [週に 5 冊のマニュアルを発行する場合、デジタル製品をどのようにデザインすればよいでしょうか?](https://www.vista.tw/ja/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：他人から繰り返し聞かれる質問からテーマを選び、1冊で1つの悩みだけを解決し、創設価格とセット販売で価格を決めてデジタル商品を出す。
 - ⭐ [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識の収益化の8つの型を、代行サービスからデジタル商品まで一つずつ試算する。台湾に移すなら価格と市場の見積もり直しが必要。
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
+- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [情報に価値がなくなったとき、クリエイターは市場に何を売るべきか - ハイブリッド ソリューションについての Jasmine Star の話を聞く](https://www.vista.tw/ja/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：情報に価値がなくなったあとは成果を売る。講座、コーチング、サービスを組み合わせたハイブリッド型のプランにして価格を見直す。
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 - [上司の世界観を再ロードする: 体系的な思考から基礎となるビジネス ロジックへの完全なアップグレード](https://www.vista.tw/ja/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ビジネスの洞察、当事者意識、仕組み、イノベーションの4つの面から、経済のダッシュボードと経営者の根底の論理を見直す。
