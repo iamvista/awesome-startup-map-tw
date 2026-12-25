@@ -45,7 +45,7 @@
 - ⭐ [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：無人会社とは従業員がいないことではなく、指示から目標の委任へ切り替え、一人でチーム並みの生産力を出すこと。
 - [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/ja/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業は AI に任せられても、正誤の判断、AI を疑うこと、問題の分解という責任は自分に残そう。
 - [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：誰もが AI アシスタントを持てば、一人とエージェントの群れで会社を回せる。何を任せ、どの判断を自分に残すかを先に決めよう。
-- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [BCG の新しい調査、上司と監督者必読: AI で時代の先を行く企業は働き方を変えています。](https://www.vista.tw/ja/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI 先進企業が変えたのは仕事のやり方。判断権は取り返せるかで決め、専門家の知識は書き出して繰り返し使う。
 - [会社を経営するには何人必要ですか?](https://www.vista.tw/ja/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人手不足の時代は「あと何人足りないか」ではなく「どの仕組みが足りないか」を問い、繰り返しの仕事を手順にして AI に任せる。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
@@ -57,7 +57,7 @@
 
 ひとりで経営するなら、時間、体力、毎日の経営数字、仕事の仕組みを自分で整える必要があります。まず会社の土台を固めましょう。公的窓口は下にまとめました。経理・税務・法務の学習リソースは引き続き募集中で、会計士や弁護士の参加を歓迎します。
 
-- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
 - [Vista ニュースレター No.142：プログラミングの基礎がなくても、オーディエンス運営の基盤をつくるには](https://iamvista.substack.com/p/vista-no142)（2026）：プログラミングの基礎がなくても、オーディエンス運営の基盤を作れる。年間の現金支出は数十米ドルで済む。
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)（ツール、2026）：4象限で仕事を、AI に任せるものと自分に残すものの2つのリストに分ける。

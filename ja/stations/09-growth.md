@@ -28,7 +28,7 @@
 
 ## 記事とニュースレター（17）
 
-- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
+- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [人が正確であるかどうかは、思っているよりも経験と関係がない：『人を知る：正しい人を選び、正確に判断し、雇用を決定する方法』を読んだ感想](https://www.vista.tw/ja/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人を見抜く力は経験ではなく枠組みで決まる。性格の5つの側面と「過去だけを問う」4つの質問で、採用の見誤りを減らす。
 - [「高いコラボレーション チームを引き出す OGSM 2.0」の読書体験: 会社は目標を調整するために表を使用しており、年末の自己評価は論文を提出することになっています](https://www.vista.tw/ja/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：1枚の表で会社の目標を一人ひとりの仕事につなぎ、目標と指標、先行指標と遅行指標を切り分ける。
 - [会社を経営するには何人必要ですか?](https://www.vista.tw/ja/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人手不足の時代は「あと何人足りないか」ではなく「どの仕組みが足りないか」を問い、繰り返しの仕事を手順にして AI に任せる。

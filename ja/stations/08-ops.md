@@ -28,7 +28,7 @@
 
 ## 記事とニュースレター（8）
 
-- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI カスタマーサービスが誤った案内をしても責任は会社にある。導入前に、その回答に誰が責任を持つかを決めておく。
 - [Vista ニュースレター No.142：プログラミングの基礎がなくても、オーディエンス運営の基盤をつくるには](https://iamvista.substack.com/p/vista-no142)（2026）：プログラミングの基礎がなくても、オーディエンス運営の基盤を作れる。年間の現金支出は数十米ドルで済む。
 - [Vista ニュースレター No.137：この2週間、新しく作ったものより、取り壊したもののほうが多かった](https://iamvista.substack.com/p/vista-no137)（2026）：ひとり会社には品質管理部門がない。残すべきでないものを定期的に外すことが、新しく足すより重要。
 - [一人会社で最も難しいのは、自己規律ではなく、誰もあなたを待ってくれないという事実です](https://www.vista.tw/ja/blog/solo-work-needs-a-recipient?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：やる気と消耗の分かれ目は難しさではなく、成果を待つ人がいるかどうか。ひとり会社は仕事に受け手を用意する。

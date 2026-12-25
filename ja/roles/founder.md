@@ -27,7 +27,7 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
+- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [朝のアイデア収益化器](https://lab.vista.tw/m/morning-idea/)（ツール、2026）：アイデアを入門、標準、プレミアムの3段階に分け、誰がお金を払うかを考え抜く。
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 - [AI 時代の起業リーダーシップ（抜粋版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：リーダーシップは人を多く管理することではなく、自分で育っていく仕組みを設計すること。
@@ -57,7 +57,7 @@
 
 資金調達、共同経営、チームづくり、そして転換、燃え尽き、撤退。事業を長く続け、自分も持ちこたえられるようにする。
 
-- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
+- [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [人が正確であるかどうかは、思っているよりも経験と関係がない：『人を知る：正しい人を選び、正確に判断し、雇用を決定する方法』を読んだ感想](https://www.vista.tw/ja/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：人を見抜く力は経験ではなく枠組みで決まる。性格の5つの側面と「過去だけを問う」4つの質問で、採用の見誤りを減らす。
 - [「高いコラボレーション チームを引き出す OGSM 2.0」の読書体験: 会社は目標を調整するために表を使用しており、年末の自己評価は論文を提出することになっています](https://www.vista.tw/ja/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：1枚の表で会社の目標を一人ひとりの仕事につなぎ、目標と指標、先行指標と遅行指標を切り分ける。
 - [あなたは今、どの季節にいるか：マッキンゼー『A CEO for All Seasons』を読む](https://www.vista.tw/ja/blog/mckinsey-ceo-for-all-seasons-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：創業者が問うべきは「どう成功するか」ではなく、在任期間がどの季節にあるか。段階ごとにリーダーシップの型を変える。

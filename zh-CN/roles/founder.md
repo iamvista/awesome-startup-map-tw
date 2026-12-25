@@ -25,7 +25,7 @@
 
 钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-- [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
+- [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把点子拆成入门、标准、尊荣三阶，想清楚谁会付钱。
 - [看懂这五件事，你就看穿任何生意：一人公司不必花 200 万去读 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：任何生意都能拆成五个必要环节，创业前不必先花两百万读 MBA，先动手再留下来。
 - [AI 时代的创业领导学（精华版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：领导不是管更多人，而是设计一个能自己长大的系统。
@@ -55,7 +55,7 @@
 
 募资、合伙、带团队，以及转型、倦怠与退场：让事业走得久，也让自己撑得住。
 
-- [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
+- [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
 - [看人准不准，跟阅历的关系没有你想的大：读《识人之明：如何选对人，做出准确的判断与用人决策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：识人不靠阅历靠框架，用性格五面向与只问过去的四个问题，降低用人看走眼的风险。
 - [《OGSM 2.0 带出高协作团队》读书心得：公司用一张表对齐目标，你的年终自评就是回头交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用一张表把公司目标接到每个人的工作，分清目标与指标、领先与落后指标。
 - [你现在处在哪个季节？读麦肯锡《顶尖CEO的蜕变修炼》](https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：创办人该问的不是怎么成功，而是任期走到哪个季节，不同阶段要换不同的领导做法。

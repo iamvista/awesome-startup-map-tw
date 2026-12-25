@@ -26,7 +26,7 @@
 
 ## 文章與電子報（17）
 
-- [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
+- [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：識人不靠閱歷靠框架，用性格五面向與只問過去的四個問題，降低用人看走眼的風險。
 - [《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用一張表把公司目標接到每個人的工作，分清目標與指標、領先與落後指標。
 - [經營一間公司，到底需要幾個人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：缺工時代別問還缺幾個人，改問還缺哪幾套系統，把重複工作編成流程交給 AI。

@@ -28,7 +28,7 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Articles and newsletters (8)
 
-- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) (2026): When an AI customer-service bot gets it wrong, the company is still liable; decide who answers for it before you deploy.
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/) (2026): When an AI customer-service bot gets it wrong, the company is still liable; decide who answers for it before you deploy.
 - [Vista Newsletter No.142: How to Build an Audience Back Office Without a Coding Background](https://iamvista.substack.com/p/vista-no142) (2026): Without coding, you can build an audience back office for a few dozen dollars a year in cash costs.
 - [Vista Newsletter No.137: In the Past Two Weeks I Removed More Than I Built](https://iamvista.substack.com/p/vista-no137) (2026): A solo company has no quality control team, so regularly removing what shouldn't stay matters more than adding.
 - [The hardest thing about a one-person company is not self-discipline, but the fact that no one is waiting for you](https://www.vista.tw/en/blog/solo-work-needs-a-recipient?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Energy versus drain isn't about difficulty but whether someone is waiting for your result; give a solo company's work a recipient.

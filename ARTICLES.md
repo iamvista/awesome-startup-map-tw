@@ -8,11 +8,11 @@
 
 | 文章 | 站別 |
 |---|---|
-| [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/teardowns/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
+| [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
 | [告別定期群發，走向按需求接續](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [05](stations/05-sales.md) |
 | [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md)、[00](stations/00-mindset.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |
-| [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |
+| [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md)、[08](stations/08-ops.md) |
 | [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |
 | [看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感](https://www.vista.tw/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [09](stations/09-growth.md) |
 | ⭐ [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh) | [07](stations/07-ai.md) |

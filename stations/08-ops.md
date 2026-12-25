@@ -26,7 +26,7 @@
 
 ## 文章與電子報（8）
 
-- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。
 - [Vista電子報 No.142：沒有程式基礎，如何蓋出受眾經營後臺](https://iamvista.substack.com/p/vista-no142)（2026）：不會寫程式也能蓋出受眾經營後臺，一年現金支出只要幾十美元。
 - [Vista電子報 No.137：這兩週我拆掉的東西，比新做的還多](https://iamvista.substack.com/p/vista-no137)（2026）：一人公司沒有品管部門，定期拆掉不該留的東西比新增更重要。
 - [一人公司最難的不是自律，是沒有人在等你](https://www.vista.tw/blog/solo-work-needs-a-recipient?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：有勁與耗損的分界不在難度，而在有沒有人等你的成果，一人公司要替工作找到收件人。

@@ -10,11 +10,11 @@
 
 | Article | Station |
 |---|---|
-| [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/teardowns/lego-innovation-inside-the-system/) | [03](stations/03-model.md), [09](stations/09-growth.md) |
+| [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md), [09](stations/09-growth.md) |
 | [From Scheduled Blasts to Follow-Ups That Pick Up Where the Customer Left Off](https://www.vista.tw/en/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [05](stations/05-sales.md) |
 | [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/en/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md), [00](stations/00-mindset.md) |
 | [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
-| [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md), [08](stations/08-ops.md) |
+| [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/) | [07](stations/07-ai.md), [08](stations/08-ops.md) |
 | [AI Survival Guide for Artists and Creative Workers: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/en/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
 | [Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading "Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...](https://www.vista.tw/en/blog/good-judgment-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [09](stations/09-growth.md) |
 | ⭐ [The next step for one-person companies: AI unmanned companies that can operate like a team without employees](https://www.vista.tw/en/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [07](stations/07-ai.md) |
