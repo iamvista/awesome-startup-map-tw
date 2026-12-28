@@ -41,13 +41,13 @@
 一個人做出一個團隊的產出：一人公司的心法、AI 員工的分工與工作流程自動化。
 
 - ⭐ [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：工作可以交給 AI，但判斷對錯、懷疑 AI、拆解問題的責任要留在自己身上。
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：人人有 AI 助理後，一人加代理人就能撐起公司；先想清楚委派什麼、留下什麼判斷。
 - [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服說錯話，責任還是公司的；導入前先想清楚誰為它的回答負責。
 - [老闆與主管必讀的 BCG 新研究：AI 跑在前面的公司，改變的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：AI 領先的公司改的是工作方式：決策權看能否挽回，專家知識寫下來重複用。
 - [經營一間公司，到底需要幾個人？](https://www.vista.tw/blog/how-many-people-to-run-a-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：缺工時代別問還缺幾個人，改問還缺哪幾套系統，把重複工作編成流程交給 AI。
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫。
-- [這事該不該交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八個訊號判斷一件事該自己留，還是交給人或 AI。
 
 看這一站的全部資源：[第 07 站｜一人公司與 AI 軍團](../stations/07-ai.md)
 

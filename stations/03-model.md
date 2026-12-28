@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
-共 49 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 51 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,13 +24,14 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（34）
+## 文章與電子報（35）
 
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。
 - ⭐ [如何打造自己的商業模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 - [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [當資訊不再值錢，創作者該把什麼賣給市場——聽 Jasmine Star 談混合式方案的心得](https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：資訊不值錢之後改賣成果，把課程、教練與服務組成混合式方案並重新定價。
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
@@ -75,8 +76,9 @@
 - [《Vista的小聲音》 EP.58 後疫情時代如何突圍致勝 feat. 村露國際有限公司總經理楊平逸](https://www.youtube.com/watch?v=9BLgvVtph7o)（Podcast・Vista Cheng，2022）：食品品牌老闆分享創業理念、商業模式與給創業者的建議。
 - [《Vista的小聲音》 EP.38 如何讓商品暢銷又長銷](https://www.youtube.com/watch?v=dtM7Jikq71E)（Podcast・Vista Cheng，2022）：從 POCKY 品牌經理的觀點，談商品如何暢銷又長銷。
 
-## 免費工具、手冊與課程（4）
+## 免費工具、手冊與課程（5）
 
+- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [講師報價健檢器](https://lab.vista.tw/m/quote-check/)（工具，2026）：勾選十項常漏算的隱形成本，看你的報價完整度。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。

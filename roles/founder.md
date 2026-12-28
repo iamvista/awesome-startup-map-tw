@@ -25,14 +25,14 @@
 
 錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
+- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 - [零件砍掉一半，樂高才找回創意：一塊積木怎麼長成創新的系統](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [看懂這五件事，你就看穿任何生意：一人公司不必花 200 萬去讀 MBA](https://www.vista.tw/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：任何生意都能拆成五個必要環節，創業前不必先花兩百萬讀 MBA，先動手再留下來。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。
 - [重新裝載老闆的世界觀：從系統性思維到商業底層邏輯的完整升級](https://www.vista.tw/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用商業洞見、當責、系統、創新四個面向，重新看經濟儀表板與老闆的底層邏輯。
 - [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
-- [Vista導讀《平台經濟模式》](https://www.youtube.com/watch?v=ivTih1N-7iY)（自製節目・Vista Cheng，2023）：先搞懂平臺經濟的人流、商品流與金流邏輯，再談如何加入競爭。
-- [《Vista的小聲音》 EP.86 如何打造新事業的底層邏輯 feat. 策略思維商學院院長孫治華](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（Podcast・Vista Cheng，2022）：策略顧問談打造新事業的底層邏輯，並分享自己的事業計畫。
 
 看這一站的全部資源：[第 03 站｜商業模式與定價](../stations/03-model.md)
 

@@ -10,6 +10,7 @@
 
 做什麼、賣給誰、跟別人有什麼不同，從觀察市場到說出一句讓人記得的定位。
 
+- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - ⭐ [什麼都會的人，為什麼長不出定位？近藤麻理惠、山口周與 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：什麼都會卻說不清楚自己是誰，是定位沒收斂：向三位名家學取捨，留下一條主線。
 - [什麼都會的人，為什麼選不出定位？不是不會選，是捨不得](https://www.youtube.com/watch?v=nyln9EQJLYg)（自製節目・Vista Cheng，2026）：什麼都會的人選不出定位，卡點在捨不得，而不是不會選。
 - [拿手絕活食譜卡](https://lab.vista.tw/m/recipe/)（工具，2026）：把你會、卻總得重講的事寫成一張可賣可教的卡。
@@ -17,7 +18,6 @@
 - [Vista電子報 No.121：AI 會幫你寫一千個版本的自己，但你只能留下一個](https://iamvista.substack.com/p/vista-no121ai)（2026）：AI 時代定位變得更難，附工具幫你把一長串的自己收成一句話。
 - [定位收斂器](https://lab.vista.tw/m/converge/)（工具，2026）：用三環收斂找出甜蜜點，收成一句讓人記住的定位。
 - [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先寫一篇來自未來的新聞稿，從顧客角度逼出清楚願景。
-- [多重興趣不是分心，而是你還沒組裝的事業：Dan Koe 的一人公司三件套](https://www.vista.tw/blog/multiple-interests-not-distraction?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：多重興趣不是分心，用品牌、內容、產品三件套把零散興趣組裝成一個事業。
 
 看這一站的全部資源：[第 01 站｜找題目與定位](../stations/01-idea.md)
 
@@ -25,14 +25,14 @@
 
 錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
+- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - ⭐ [我在休息，訂單照樣進來：做數位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自製節目・Vista Cheng，2026）：做數位商品的四件事：看需求、寫卡點、先實測、留出口。
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。
 - ⭐ [如何打造自己的商業模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。
-- [當資訊不再值錢，創作者該把什麼賣給市場——聽 Jasmine Star 談混合式方案的心得](https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：資訊不值錢之後改賣成果，把課程、教練與服務組成混合式方案並重新定價。
-- [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 
 看這一站的全部資源：[第 03 站｜商業模式與定價](../stations/03-model.md)
 

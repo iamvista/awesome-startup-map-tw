@@ -12,6 +12,7 @@ Follow the stations in this order. Pick a few items at each station, and open th
 
 What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
 
+- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - ⭐ [Why can’t people who know everything come up with a niche? Three things Marie Kondo, Shu Yamaguchi and James Clear taught me](https://www.vista.tw/en/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Being able to do everything yet unable to say who you are means your positioning isn't narrowed; learn trade-offs from three experts and keep one main line.
 - [Why Can't People Who Can Do Everything Choose a Position? It's Not That They Can't Choose, They Can't Let Go](https://www.youtube.com/watch?v=nyln9EQJLYg) (Own channel · Vista Cheng, 2026): People who can do everything can't pick a position because they can't let go, not because they can't choose.
 - [Signature Skill Recipe Card](https://lab.vista.tw/m/recipe/) (Tool, 2026): Write what you know but keep re-explaining as one card you can sell and teach.
@@ -19,7 +20,6 @@ What to make, who to sell to and how you differ: from watching the market to one
 - [Vista Newsletter No.121: AI Can Write a Thousand Versions of You, but You Can Keep Only One](https://iamvista.substack.com/p/vista-no121ai) (2026): Positioning is harder in the AI era; includes a tool to narrow your long list of selves into one sentence.
 - [Positioning Converger](https://lab.vista.tw/m/converge/) (Tool, 2026): Narrow three circles to a sweet spot and boil it down to one memorable positioning line.
 - [Future Press Release Generator](https://lab.vista.tw/m/future-press/) (Tool, 2026): Write a press release from the future first, which forces a clear vision from the customer's view.
-- [Multiple interests aren’t distractions, they’re careers you haven’t assembled yet: Dan Koe’s one-person company three-piece package](https://www.vista.tw/en/blog/multiple-interests-not-distraction?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Multiple interests aren't distraction; assemble them into a business with a brand, content and product set.
 
 Everything at this station: [Station 01 · Finding Your Idea and Positioning](../stations/01-idea.md)
 
@@ -27,14 +27,14 @@ Everything at this station: [Station 01 · Finding Your Idea and Positioning](..
 
 Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
+- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - ⭐ [Orders Come In While I Rest: Four Things for Making Digital Products](https://www.youtube.com/watch?v=EJOM6epyK58) (Own channel · Vista Cheng, 2026): Four things for digital products: check demand, write down pain points, test first, and leave an exit.
 - ⭐ [How do I design digital products when I publish five manuals a week?](https://www.vista.tw/en/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Pick topics from questions people keep asking you, solve one stuck point per book, then price with founding and bundle offers.
 - ⭐ [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Eight knowledge-monetization models, from agency services to digital products, with the math redone for Taiwan's prices and market.
 - ⭐ [Knowledge Workers’ Profit Awakening: From Cash Flow Thinking to Survival Rules in the Micro-Organization Era](https://www.vista.tw/en/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Knowledge workers should look at cash flow first, replace rule-by-person with systems and small teams, and not console themselves if there's no profit.
 - ⭐ [A cruel watershed in the AI era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): AI squeezes the price of merely decent services; freelancers should move toward irreplaceable judgment and integration value.
 - ⭐ [How to build your own business model?](https://www.vista.tw/en/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2019): Use the business model canvas and a nine-grid to map resources and cash points and plan how a one-person business earns.
-- [When information is no longer valuable, what should creators sell to the market - Listen to Jasmine Star talk about hybrid solutions](https://www.vista.tw/en/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Once information is cheap, sell outcomes: combine courses, coaching and services into a hybrid offer and reprice it.
-- [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/) (Tool, 2026): Split an idea into entry, standard and premium tiers, and work out who will pay.
+- [Want to Build a Business with AI? First Understand How the Money Comes In: I Drew a Map of 100 AI Business Models](https://www.vista.tw/en/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): The same AI feature becomes a different business when you change how you charge; before you set a price, work out the cost of human review and set a usage cap.
 
 Everything at this station: [Station 03 · Business Model and Pricing](../stations/03-model.md)
 

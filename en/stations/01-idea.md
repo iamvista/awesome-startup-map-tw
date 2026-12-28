@@ -6,7 +6,7 @@
 
 **What this station answers**: What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
 
-40 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+41 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -66,8 +66,9 @@ The maintainer's suggested order. Skip around as you need.
 - [[Learn in 1 Lesson] Stop Scattering Your Effort: Find Your Target Audience (TA), feat. Vista Cheng [Content Marketing From 0 to 1]](https://podcasts.apple.com/tw/podcast/1%E8%AA%B2%E9%96%8B%E5%A7%8B%E5%AD%B8-%E5%88%A5%E5%86%8D%E4%BA%82%E6%A7%8D%E6%89%93%E9%B3%A5-%E5%B8%B6%E4%BD%A0%E6%89%BE%E5%88%B0%E4%BD%A0%E7%9A%84%E7%9B%AE%E6%A8%99%E5%8F%97%E7%9C%BEta-feat-%E9%84%AD%E7%B7%AF%E7%AD%8C-%E5%BE%9E0%E5%88%B01%E6%89%93%E9%80%A0%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7/id1545511347?i=1000560730225) (Talk · 天下文化‧相信閱讀, 2022): Don't scatter your effort; find your target audience before doing content marketing.
 - [Vista's Little Voice EP.58: Breaking Through in the Post-Pandemic Era, feat. Yang Ping-yi, General Manager of Village Dew International Co., Ltd.](https://www.youtube.com/watch?v=9BLgvVtph7o) (Podcast · Vista Cheng, 2022): A food brand owner shares his startup philosophy, business model and advice for founders.
 
-## Free tools, guides and courses (6)
+## Free tools, guides and courses (7)
 
+- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Signature Skill Recipe Card](https://lab.vista.tw/m/recipe/) (Tool, 2026): Write what you know but keep re-explaining as one card you can sell and teach.
 - [Positioning Converger](https://lab.vista.tw/m/converge/) (Tool, 2026): Narrow three circles to a sweet spot and boil it down to one memorable positioning line.
 - [Future Press Release Generator](https://lab.vista.tw/m/future-press/) (Tool, 2026): Write a press release from the future first, which forces a clear vision from the customer's view.

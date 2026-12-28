@@ -27,14 +27,14 @@ Everything at this station: [Station 02 · Validation and MVP](../stations/02-va
 
 Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
+- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- [Want to Build a Business with AI? First Understand How the Money Comes In: I Drew a Map of 100 AI Business Models](https://www.vista.tw/en/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): The same AI feature becomes a different business when you change how you charge; before you set a price, work out the cost of human review and set a usage cap.
 - [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/blog/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/) (Tool, 2026): Split an idea into entry, standard and premium tiers, and work out who will pay.
 - [Understand these five things and you will see through any business: a one-person company does not have to spend 2 million to study for an MBA](https://www.vista.tw/en/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Any business breaks into five necessary parts; skip the expensive MBA, start doing, and keep what you learn.
 - [Startup Leadership in the AI Era (Excerpt)](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: Leadership isn't managing more people but designing a system that grows on its own.
 - [Reloading the boss’s worldview: a complete upgrade from systematic thinking to the underlying business logic](https://www.vista.tw/en/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Revisit the economic dashboard and an owner's underlying logic through four lenses: business insight, accountability, systems and innovation.
 - [Give me 29 minutes and I’ll teach you how to make $1 million: field notes on starting a business from scratch](https://www.vista.tw/en/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Priestley's five-stage method: replace hype with structure and rhythm, and turn an idea into a business step by step.
-- [Vista Reviews "Platform Economy Models"](https://www.youtube.com/watch?v=ivTih1N-7iY) (Own channel · Vista Cheng, 2023): Understand the flows of people, goods and money in a platform economy before deciding how to compete.
-- [Vista's Little Voice EP.86: The Underlying Logic of Building a New Business, feat. Sun Zhihua, Dean of the Strategic Thinking Business School](https://www.youtube.com/watch?v=-gG8-NQB1Bg) (Podcast · Vista Cheng, 2022): A strategy consultant on the underlying logic of building a new business, with his own business plan.
 
 Everything at this station: [Station 03 · Business Model and Pricing](../stations/03-model.md)
 

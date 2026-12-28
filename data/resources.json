@@ -5744,5 +5744,47 @@
     "takeaway": "新產品要讓舊產品更有價值；先算清楚哪些真的賺錢，再決定砍什麼、留什麼。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai100",
+    "kind": "tool",
+    "title": "AI100：AI 商業模式 100",
+    "url": "https://ai100.vista.tw/",
+    "date": "2026-12-28",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "idea"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-business-model-100",
+    "kind": "article",
+    "title": "想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖",
+    "url": "https://www.vista.tw/blog/ai-business-model-100",
+    "date": "2026-12-29",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "ai"
+    ],
+    "roles": [
+      "freelancer",
+      "expert",
+      "owner",
+      "founder"
+    ],
+    "takeaway": "換一種收費方式，就是另一門生意；開口收費前先算清楚成本。",
+    "featured": false,
+    "paid": false
   }
 ]

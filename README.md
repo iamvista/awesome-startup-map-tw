@@ -12,7 +12,7 @@
 地圖從 Vista（鄭緯筌）這些年寫過的文章、書、開過的課與接受過的訪談開始整理，重點放在一人公司、自由工作者、知識變現與中小企業：不靠大筆募資、一個人或小團隊也做得起來的生意。也歡迎其他創業講師、顧問與創業者[加入收錄](JOIN.md)，或[推薦你覺得有用的創業資源](CONTRIBUTING.md)。
 
 <!-- BEGIN:stats -->
-10 站創業路線｜208 篇文章與電子報｜65 支影片與 Podcast｜1 份簡報｜28 項免費工具與課程｜2 項付費延伸｜1 位作者
+10 站創業路線｜209 篇文章與電子報｜65 支影片與 Podcast｜1 份簡報｜29 項免費工具與課程｜2 項付費延伸｜1 位作者
 <!-- END:stats -->
 
 ---
@@ -58,13 +58,13 @@
 
 <!-- BEGIN:stations -->
 - **[第 00 站｜想清楚再出發](stations/00-mindset.md)**（44 項＋付費 1）：要不要創業、什麼時候離職、手上的存款與能力夠不夠，先想清楚再跳。
-- **[第 01 站｜找題目與定位](stations/01-idea.md)**（40 項＋付費 1）：做什麼、賣給誰、跟別人有什麼不同，從觀察市場到說出一句讓人記得的定位。
+- **[第 01 站｜找題目與定位](stations/01-idea.md)**（41 項＋付費 1）：做什麼、賣給誰、跟別人有什麼不同，從觀察市場到說出一句讓人記得的定位。
 - **[第 02 站｜驗證與最小產品](stations/02-validate.md)**（17 項＋付費 1）：在投入大錢之前，用訪談、預售與最小產品確認真的有人願意付錢。
-- **[第 03 站｜商業模式與定價](stations/03-model.md)**（49 項＋付費 1）：錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
+- **[第 03 站｜商業模式與定價](stations/03-model.md)**（51 項＋付費 1）：錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 - **[第 04 站｜品牌與內容行銷](stations/04-brand.md)**（117 項＋付費 2）：讓對的人認識你、記得你、信任你：個人品牌、內容行銷與社群經營。
 - **[第 05 站｜銷售與客戶](stations/05-sales.md)**（46 項＋付費 2）：把關注變成成交：銷售頁、提案、報價，以及讓客戶回頭、幫你介紹的經營方式。
 - **[第 06 站｜知識變現](stations/06-knowledge.md)**（54 項＋付費 1）：把專業變成收入：講課、顧問、線上課程、電子報、訂閱與出書。
-- **[第 07 站｜一人公司與 AI 軍團](stations/07-ai.md)**（50 項＋付費 1）：一個人做出一個團隊的產出：一人公司的心法、AI 員工的分工與工作流程自動化。
+- **[第 07 站｜一人公司與 AI 軍團](stations/07-ai.md)**（51 項＋付費 1）：一個人做出一個團隊的產出：一人公司的心法、AI 員工的分工與工作流程自動化。
 - **[第 08 站｜營運與自我管理](stations/08-ops.md)**（15 項＋付費 1）：一個人經營，時間、精力、每天的營運數字與工作系統都得自己顧好，先把公司的地基打穩。本站已整理官方入口；帳務、稅務與法務的教學資源仍在徵集，歡迎會計師與律師加入。
 - **[第 09 站｜合作、團隊與長期經營](stations/09-growth.md)**（28 項＋付費 1）：募資、合夥、帶團隊，以及轉型、倦怠與退場：讓事業走得久，也讓自己撐得住。
 <!-- END:stations -->
@@ -72,6 +72,7 @@
 **不知道從哪裡下手，先看這幾篇：**
 
 <!-- BEGIN:featured -->
+- [AI100：AI 商業模式 100](https://ai100.vista.tw/)：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - [我在休息，訂單照樣進來：做數位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)：做數位商品的四件事：看需求、寫卡點、先實測、留出口。
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。
 - [東西做好了，為什麼還是賣不動？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：產品做好卻賣不動時，依序檢查有沒有人看見、是不是對的人、是不是對的時機。
@@ -83,7 +84,6 @@
 - [什麼都會的人，為什麼長不出定位？近藤麻理惠、山口周與 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：什麼都會卻說不清楚自己是誰，是定位沒收斂：向三位名家學取捨，留下一條主線。
 - [先驗證，再建造：拆解 Ali Abdaal 的百萬事業路線圖，給知識工作者的一記逆向提醒](https://www.vista.tw/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：先驗證再建造：確認有人願意為報價付費，再投入把產品做出來。
 - [別再盲目追求流量了：真正厲害的內容，都是靠漏斗旅程把人留下來](https://www.vista.tw/blog/content-funnel-journey?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：爆紅單篇留不住人，用觸及、互動、信任、轉換、留存的漏斗旅程把陌生人帶進來。
-- [AI 時代的個人品牌完整指南：從定位、內容到變現，一次搞懂](https://www.vista.tw/blog/ai-personal-brand-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：AI 時代個人品牌的完整路徑：從定位、內容系統、數位布局到變現模式一次走通。
 <!-- END:featured -->
 
 ---

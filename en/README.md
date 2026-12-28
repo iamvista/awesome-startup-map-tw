@@ -14,7 +14,7 @@ Startup experience scattered across blogs, books, courses, newsletters and inter
 The map starts from the articles, books, courses and interviews of Vista Cheng (鄭緯筌), and focuses on one-person companies, freelancers, monetizing expertise and small businesses: businesses that one person or a small team can run without large fundraising. Other startup teachers, consultants and founders are welcome to [join the map](JOIN.md) or [recommend a startup resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 208 articles and newsletters | 65 videos and podcasts | 1 slide deck | 28 free tools and courses | 2 paid extras | 1 author
+10 stations | 209 articles and newsletters | 65 videos and podcasts | 1 slide deck | 29 free tools and courses | 2 paid extras | 1 author
 <!-- END:stats -->
 
 ---
@@ -60,13 +60,13 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 
 <!-- BEGIN:stations -->
 - **[Station 00 · Think It Through First](stations/00-mindset.md)** (44 items + 1 paid): Before you start a business, think through whether to do it, when to quit your job, and whether your savings and skills are enough.
-- **[Station 01 · Finding Your Idea and Positioning](stations/01-idea.md)** (40 items + 1 paid): What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
+- **[Station 01 · Finding Your Idea and Positioning](stations/01-idea.md)** (41 items + 1 paid): What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
 - **[Station 02 · Validation and MVP](stations/02-validate.md)** (17 items + 1 paid): Before putting in serious money, use interviews, pre-sales and a minimum product to confirm people will really pay.
-- **[Station 03 · Business Model and Pricing](stations/03-model.md)** (49 items + 1 paid): Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
+- **[Station 03 · Business Model and Pricing](stations/03-model.md)** (51 items + 1 paid): Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 - **[Station 04 · Brand and Content Marketing](stations/04-brand.md)** (117 items + 2 paid): Get the right people to know, remember and trust you: personal brand, content marketing and community.
 - **[Station 05 · Sales and Customers](stations/05-sales.md)** (46 items + 2 paid): Turn attention into sales: sales pages, proposals, quotes, and ways to get clients to return and refer you.
 - **[Station 06 · Monetizing Expertise](stations/06-knowledge.md)** (54 items + 1 paid): Turn expertise into income: speaking, consulting, online courses, newsletters, subscriptions and books.
-- **[Station 07 · One-Person Company and Your AI Team](stations/07-ai.md)** (50 items + 1 paid): One person producing a team's output: the solo-company mindset, dividing work among AI staff and automating workflows.
+- **[Station 07 · One-Person Company and Your AI Team](stations/07-ai.md)** (51 items + 1 paid): One person producing a team's output: the solo-company mindset, dividing work among AI staff and automating workflows.
 - **[Station 08 · Operations and Self-Management](stations/08-ops.md)** (15 items + 1 paid): Running solo means looking after your own time, energy, daily numbers and work systems. Lay the foundations first. Official portals are listed below; teaching resources on bookkeeping, tax and legal matters are still being collected, and accountants and lawyers are welcome to join.
 - **[Station 09 · Partners, Teams and the Long Game](stations/09-growth.md)** (28 items + 1 paid): Fundraising, partnerships and leading a team, plus transitions, burnout and exits: keep the business going and keep yourself going too.
 <!-- END:stations -->
@@ -74,6 +74,7 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 **Not sure where to begin? Try these first:**
 
 <!-- BEGIN:featured -->
+- [AI100: 100 AI Business Models](https://ai100.vista.tw/): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Orders Come In While I Rest: Four Things for Making Digital Products](https://www.youtube.com/watch?v=EJOM6epyK58): Four things for digital products: check demand, write down pain points, test first, and leave an exit.
 - [The next step for one-person companies: AI unmanned companies that can operate like a team without employees](https://www.vista.tw/en/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=en): A "no-staff company" still has workers; you shift from giving instructions to handing over goals.
 - [Even if something is ready, why can’t it be sold?](https://www.vista.tw/en/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=en): When a finished product won't sell, check in order whether people see it, whether they are the right people, and whether the timing is right.
@@ -85,7 +86,6 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 - [Why can’t people who know everything come up with a niche? Three things Marie Kondo, Shu Yamaguchi and James Clear taught me](https://www.vista.tw/en/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=en): Being able to do everything yet unable to say who you are means your positioning isn't narrowed; learn trade-offs from three experts and keep one main line.
 - [Verify first, then build: Dismantling Ali Abdaal’s million-dollar career roadmap, a reverse reminder for knowledge workers](https://www.vista.tw/en/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=en): Validate before you build: confirm someone will pay for your quote, then invest in making the product.
 - [Stop blindly pursuing traffic: truly great content relies on the funnel journey to retain people.](https://www.vista.tw/en/blog/content-funnel-journey?utm_source=github&utm_medium=startup-map&utm_campaign=en): One viral post won't keep people; use a funnel of reach, engagement, trust, conversion and retention to bring strangers in.
-- [A complete guide to personal branding in the AI era: from positioning, content to monetization, understand it all at once](https://www.vista.tw/en/blog/ai-personal-brand-guide?utm_source=github&utm_medium=startup-map&utm_campaign=en): A complete personal-branding path for the AI era: from positioning and content system to digital presence and monetization.
 <!-- END:featured -->
 
 ---

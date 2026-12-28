@@ -27,14 +27,14 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
+- ⭐ [AI100：AI ビジネスモデル 100](https://ai100.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 - [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [朝のアイデア収益化器](https://lab.vista.tw/m/morning-idea/)（ツール、2026）：アイデアを入門、標準、プレミアムの3段階に分け、誰がお金を払うかを考え抜く。
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。
 - [AI 時代の起業リーダーシップ（抜粋版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：リーダーシップは人を多く管理することではなく、自分で育っていく仕組みを設計すること。
 - [上司の世界観を再ロードする: 体系的な思考から基礎となるビジネス ロジックへの完全なアップグレード](https://www.vista.tw/ja/blog/boss-worldview-business-mindset?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：ビジネスの洞察、当事者意識、仕組み、イノベーションの4つの面から、経済のダッシュボードと経営者の根底の論理を見直す。
 - [29 分いただければ、100 万ドルを稼ぐ方法を教えます: ゼロからビジネスを始めるためのフィールドノート](https://www.vista.tw/ja/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：Priestley の五段階起業法：勢いではなく構造とリズムで、アイデアを一歩ずつ事業にする。
-- [Vista 読書案内『プラットフォーム経済モデル』](https://www.youtube.com/watch?v=ivTih1N-7iY)（自主制作・Vista Cheng、2023）：まずプラットフォーム経済の人の流れ、商品の流れ、お金の流れの論理を理解してから、競争への参加を考える。
-- [『Vistaの小さな声』EP.86 新事業の根底の論理をつくるには feat. 策略思維商學院院長の孫治華](https://www.youtube.com/watch?v=-gG8-NQB1Bg)（ポッドキャスト・Vista Cheng、2022）：戦略コンサルタントが、新事業の根底の論理を語り、自分の事業計画も共有する。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 
