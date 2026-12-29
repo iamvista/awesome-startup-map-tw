@@ -5786,5 +5786,23 @@
     "takeaway": "換一種收費方式，就是另一門生意；開口收費前先算清楚成本。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "what-unit-is-on-your-quote",
+    "kind": "article",
+    "title": "你的報價單上，寫的是什麼單位？AI 時代，重新想一次怎麼收費",
+    "url": "https://www.vista.tw/blog/what-unit-is-on-your-quote",
+    "date": "2026-12-29",
+    "creator": "vista",
+    "stations": [
+      "model"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "按時間、按件還是按成果收費？用二十分鐘改一行報價單，讓客戶看見你的判斷。",
+    "featured": false,
+    "paid": false
   }
 ]

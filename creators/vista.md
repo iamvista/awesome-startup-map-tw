@@ -21,7 +21,7 @@
 | [第 00 站｜想清楚再出發](../stations/00-mindset.md) | 44 | 1 |
 | [第 01 站｜找題目與定位](../stations/01-idea.md) | 41 | 1 |
 | [第 02 站｜驗證與最小產品](../stations/02-validate.md) | 17 | 1 |
-| [第 03 站｜商業模式與定價](../stations/03-model.md) | 51 | 1 |
+| [第 03 站｜商業模式與定價](../stations/03-model.md) | 52 | 1 |
 | [第 04 站｜品牌與內容行銷](../stations/04-brand.md) | 117 | 2 |
 | [第 05 站｜銷售與客戶](../stations/05-sales.md) | 46 | 2 |
 | [第 06 站｜知識變現](../stations/06-knowledge.md) | 54 | 1 |

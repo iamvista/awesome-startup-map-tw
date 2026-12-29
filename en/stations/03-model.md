@@ -6,7 +6,7 @@
 
 **What this station answers**: Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
-51 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+52 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (35)
+## Articles and newsletters (36)
 
 - ⭐ [How do I design digital products when I publish five manuals a week?](https://www.vista.tw/en/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Pick topics from questions people keep asking you, solve one stuck point per book, then price with founding and bundle offers.
 - ⭐ [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Eight knowledge-monetization models, from agency services to digital products, with the math redone for Taiwan's prices and market.
@@ -34,6 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - ⭐ [A cruel watershed in the AI era: Why has the income of 95% of freelance workers been cut in half, while the income of 5% has doubled?](https://www.vista.tw/en/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): AI squeezes the price of merely decent services; freelancers should move toward irreplaceable judgment and integration value.
 - ⭐ [How to build your own business model?](https://www.vista.tw/en/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2019): Use the business model canvas and a nine-grid to map resources and cash points and plan how a one-person business earns.
 - [Want to Build a Business with AI? First Understand How the Money Comes In: I Drew a Map of 100 AI Business Models](https://www.vista.tw/en/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): The same AI feature becomes a different business when you change how you charge; before you set a price, work out the cost of human review and set a usage cap.
+- [What Unit Is on Your Quote? Rethinking How You Charge in the Age of AI](https://www.vista.tw/en/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Charge by time, by piece or by outcome? Spend twenty minutes changing one line of your quote so clients can see the judgment they are paying for.
 - [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/blog/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [When information is no longer valuable, what should creators sell to the market - Listen to Jasmine Star talk about hybrid solutions](https://www.vista.tw/en/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Once information is cheap, sell outcomes: combine courses, coaching and services into a hybrid offer and reprice it.
 - [Understand these five things and you will see through any business: a one-person company does not have to spend 2 million to study for an MBA](https://www.vista.tw/en/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Any business breaks into five necessary parts; skip the expensive MBA, start doing, and keep what you learn.
