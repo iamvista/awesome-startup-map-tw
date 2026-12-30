@@ -40,14 +40,14 @@
 
 錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
-- ⭐ [AI100：AI 商業模式 100](https://atlas.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
+- ⭐ [Vista 商業圖鑑](https://atlas.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - ⭐ [我在休息，訂單照樣進來：做數位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自製節目・Vista Cheng，2026）：做數位商品的四件事：看需求、寫卡點、先實測、留出口。
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。
 - ⭐ [如何打造自己的商業模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。
-- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張 AI 商業模式地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 
 看這一站的全部資源：[第 03 站｜商業模式與定價](../stations/03-model.md)
 
@@ -58,7 +58,7 @@
 - ⭐ [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [S3EP5.一人公司好好玩（ft. 斜槓工作者鄭緯筌Vista）](https://www.youtube.com/watch?v=PTDOvBXqcr8)（訪談・半熟大人身心地圖，2023）：一人公司門檻低，不必大資本與辦公室，一個人也能靠多重身分做生意。
-- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張「AI 商業模式 100」地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
+- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張 AI 商業模式地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：創作者的 AI 不安多半跑在損失前面，用人機三七分把雜事交出去，判斷留給自己。
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：別把 AI 當問答機，用輸入、研究、產製、精修、分發五層系統撐起多平臺內容產能。
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：工作盤點表、AI 員工設定卡與九十天計畫。

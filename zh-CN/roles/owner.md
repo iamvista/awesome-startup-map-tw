@@ -41,7 +41,7 @@
 一个人做出一个团队的产出：一人公司的心法、AI 员工的分工与工作流程自动化。
 
 - ⭐ [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：无人公司不是没有员工，而是从下指令改成交办目标，让一个人跑出团队产能。
-- [想用 AI 做生意，先看懂钱怎么进来：我画了一张「AI 商业模式 100」地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
+- [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
 - [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：工作可以交给 AI，但判断对错、怀疑 AI、拆解问题的责任要留在自己身上。
 - [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：人人有 AI 助理后，一人加代理人就能撑起公司；先想清楚委派什么、留下什么判断。
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)（2026）：AI 客服说错话，责任还是公司的；导入前先想清楚谁为它的回答负责。

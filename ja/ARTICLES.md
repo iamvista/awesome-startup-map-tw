@@ -10,7 +10,7 @@
 
 | 記事 | ステップ |
 |---|---|
-| [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
+| [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
 | [あなたの見積書には、どんな単位が書いてありますか。AI 時代の料金の決め方を見直す](https://www.vista.tw/ja/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md) |
 | [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
 | [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [05](stations/05-sales.md) |

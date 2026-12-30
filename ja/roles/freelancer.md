@@ -12,7 +12,7 @@
 
 何をするか、誰に売るか、他とどう違うか。市場の観察から、覚えてもらえる一言のポジショニングまで。
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - ⭐ [なぜ何でもできる人は自分の得意分野を見つけられないのでしょうか？ 近藤麻理恵、山口周、ジェームス・クリアが私に教えてくれた 3 つのこと](https://www.vista.tw/ja/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：何でもできるのに自分を説明できないのは、ポジショニングが絞れていないから。3人の第一人者から取捨選択を学び、1本の軸を残す。
 - [何でもできる人は、なぜポジショニングを選べないのか？選べないのではなく、捨てられないから](https://www.youtube.com/watch?v=nyln9EQJLYg)（自主制作・Vista Cheng、2026）：何でもできる人が位置づけを選べないのは、選べないのではなく、捨てられないから。
 - [得意技レシピカード](https://lab.vista.tw/m/recipe/)（ツール、2026）：自分ができるのに毎回説明し直すことを、売れて教えられる1枚のカードに書く。
@@ -27,14 +27,14 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - ⭐ [私が休んでいても、注文は入ってくる：デジタル商品づくりの4つのこと](https://www.youtube.com/watch?v=EJOM6epyK58)（自主制作・Vista Cheng、2026）：デジタル商品の4つのこと。ニーズを見る、つまずきを書く、先に試す、出口を残す。
 - ⭐ [週に 5 冊のマニュアルを発行する場合、デジタル製品をどのようにデザインすればよいでしょうか?](https://www.vista.tw/ja/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：他人から繰り返し聞かれる質問からテーマを選び、1冊で1つの悩みだけを解決し、創設価格とセット販売で価格を決めてデジタル商品を出す。
 - ⭐ [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識の収益化の8つの型を、代行サービスからデジタル商品まで一つずつ試算する。台湾に移すなら価格と市場の見積もり直しが必要。
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 

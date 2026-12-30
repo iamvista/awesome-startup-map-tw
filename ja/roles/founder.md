@@ -27,8 +27,8 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 - [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [朝のアイデア収益化器](https://lab.vista.tw/m/morning-idea/)（ツール、2026）：アイデアを入門、標準、プレミアムの3段階に分け、誰がお金を払うかを考え抜く。
 - [これら 5 つのことを理解すれば、どんなビジネスでも見抜くことができます。個人企業は MBA の勉強に 200 万を費やす必要はありません。](https://www.vista.tw/ja/blog/personal-mba-five-parts?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：どんな事業も5つの必須要素に分けられる。起業前に200万元の MBA は不要で、まず手を動かして身につける。

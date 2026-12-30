@@ -10,7 +10,7 @@
 
 做什么、卖给谁、跟别人有什么不同，从观察市场到说出一句让人记得的定位。
 
-- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [Vista 商业图鉴](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [什么都会的人，为什么长不出定位？近藤麻理惠、山口周与 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：什么都会却说不清楚自己是谁，是定位没收敛：向三位名家学取舍，留下一条主线。
 - [什么都会的人，为什么选不出定位？不是不会选，是舍不得](https://www.youtube.com/watch?v=nyln9EQJLYg)（自制节目・Vista Cheng，2026）：什么都会的人选不出定位，卡点在舍不得，而不是不会选。
 - [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/)（工具，2026）：把你会、却总得重讲的事写成一张可卖可教的卡。
@@ -25,14 +25,14 @@
 
 钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [Vista 商业图鉴](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [我在休息，订单照样进来：做数位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自制节目・Vista Cheng，2026）：做数位商品的四件事：看需求、写卡点、先实测、留出口。
 - ⭐ [一周上架五本手册，我怎么设计数位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：从别人一再问你的问题选题，一本只解决一个卡关，再用创始价与合购定价上架数位商品。
 - ⭐ [知识变现的 8 条路，搬到台湾要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识变现八种模式从代理服务到数位产品逐一算帐，搬到台湾得重新估算价格与市场。
 - ⭐ [知识工作者的获利觉醒：从现金流思维到微型组织时代的生存法则](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识工作者要先看现金流，再用制度与小团队取代人治，没赚钱就别自我安慰。
 - ⭐ [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：AI 让还不错的服务被压价，自由工作者要往不可取代的判断与整合价值移动。
 - ⭐ [如何打造自己的商业模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：用商业模式蓝图与九宫格盘点资源和现金机会点，规划一人事业的获利方式。
-- [想用 AI 做生意，先看懂钱怎么进来：我画了一张「AI 商业模式 100」地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
+- [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
 
 看这一站的全部资源：[第 03 站｜商业模式与定价](../stations/03-model.md)
 

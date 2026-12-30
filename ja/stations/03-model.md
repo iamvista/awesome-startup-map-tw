@@ -33,7 +33,7 @@
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 - [あなたの見積書には、どんな単位が書いてありますか。AI 時代の料金の決め方を見直す](https://www.vista.tw/ja/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：時間、件数、成果のどれで料金を決めるか。二十分で見積書を一行だけ書き直し、自分の判断の価値をお客さまに見えるようにする。
 - [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新製品は、既存の製品の価値も高めるものにする。本当に利益を出している製品を見極めてから、何を削り、何を残すかを決めよう。
 - [情報に価値がなくなったとき、クリエイターは市場に何を売るべきか - ハイブリッド ソリューションについての Jasmine Star の話を聞く](https://www.vista.tw/ja/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：情報に価値がなくなったあとは成果を売る。講座、コーチング、サービスを組み合わせたハイブリッド型のプランにして価格を見直す。
@@ -81,7 +81,7 @@
 
 ## 無料ツール・ガイド・講座（5）
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - [朝のアイデア収益化器](https://lab.vista.tw/m/morning-idea/)（ツール、2026）：アイデアを入門、標準、プレミアムの3段階に分け、誰がお金を払うかを考え抜く。
 - [講師の見積もりヘルスチェッカー](https://lab.vista.tw/m/quote-check/)（ツール、2026）：よく見落とされる10項目の隠れたコストにチェックを入れ、見積もりの網羅度を確かめる。
 - [AI 時代の起業リーダーシップ（抜粋版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：リーダーシップは人を多く管理することではなく、自分で育っていく仕組みを設計すること。

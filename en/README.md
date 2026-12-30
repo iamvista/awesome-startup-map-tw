@@ -74,7 +74,7 @@ The map starts from the articles, books, courses and interviews of Vista Cheng (
 **Not sure where to begin? Try these first:**
 
 <!-- BEGIN:featured -->
-- [AI100: 100 AI Business Models](https://atlas.vista.tw/): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- [Vista Atlas](https://atlas.vista.tw/): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Orders Come In While I Rest: Four Things for Making Digital Products](https://www.youtube.com/watch?v=EJOM6epyK58): Four things for digital products: check demand, write down pain points, test first, and leave an exit.
 - [The next step for one-person companies: AI unmanned companies that can operate like a team without employees](https://www.vista.tw/en/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=en): A "no-staff company" still has workers; you shift from giving instructions to handing over goals.
 - [Even if something is ready, why can’t it be sold?](https://www.vista.tw/en/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=en): When a finished product won't sell, check in order whether people see it, whether they are the right people, and whether the timing is right.

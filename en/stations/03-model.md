@@ -81,7 +81,7 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Free tools, guides and courses (5)
 
-- ⭐ [AI100: 100 AI Business Models](https://atlas.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- ⭐ [Vista Atlas](https://atlas.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/) (Tool, 2026): Split an idea into entry, standard and premium tiers, and work out who will pay.
 - [Speaker Quote Checkup](https://lab.vista.tw/m/quote-check/) (Tool, 2026): Tick ten hidden costs people often miss and see how complete your quote is.
 - [Startup Leadership in the AI Era (Excerpt)](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=en) (Free guide, 2026): Free with email sign-up: Leadership isn't managing more people but designing a system that grows on its own.

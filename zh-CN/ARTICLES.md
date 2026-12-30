@@ -8,7 +8,7 @@
 
 | 文章 | 站别 |
 |---|---|
-| [想用 AI 做生意，先看懂钱怎么进来：我画了一张「AI 商业模式 100」地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
+| [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
 | [你的报价单上，写的是什么单位？AI 时代，重新想一次怎么收费](https://www.vista.tw/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md) |
 | [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |
 | [告别定期群发，走向按需求接续](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [05](stations/05-sales.md) |

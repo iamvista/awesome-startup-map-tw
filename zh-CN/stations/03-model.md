@@ -31,7 +31,7 @@
 - ⭐ [知识工作者的获利觉醒：从现金流思维到微型组织时代的生存法则](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识工作者要先看现金流，再用制度与小团队取代人治，没赚钱就别自我安慰。
 - ⭐ [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：AI 让还不错的服务被压价，自由工作者要往不可取代的判断与整合价值移动。
 - ⭐ [如何打造自己的商业模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：用商业模式蓝图与九宫格盘点资源和现金机会点，规划一人事业的获利方式。
-- [想用 AI 做生意，先看懂钱怎么进来：我画了一张「AI 商业模式 100」地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
+- [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
 - [你的报价单上，写的是什么单位？AI 时代，重新想一次怎么收费](https://www.vista.tw/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：按时间、按件还是按成果收费？用二十分钟改一行报价单，让客户看见你的判断。
 - [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
 - [当资讯不再值钱，创作者该把什么卖给市场——听 Jasmine Star 谈混合式方案的心得](https://www.vista.tw/blog/jasmine-star-hybrid-offer-selling-outcomes?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：资讯不值钱之后改卖成果，把课程、教练与服务组成混合式方案并重新定价。
@@ -79,7 +79,7 @@
 
 ## 免费工具、手册与课程（5）
 
-- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [Vista 商业图鉴](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把点子拆成入门、标准、尊荣三阶，想清楚谁会付钱。
 - [讲师报价健检器](https://lab.vista.tw/m/quote-check/)（工具，2026）：勾选十项常漏算的隐形成本，看你的报价完整度。
 - [AI 时代的创业领导学（精华版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（免费手册，2026）：填 Email 免费索取：领导不是管更多人，而是设计一个能自己长大的系统。

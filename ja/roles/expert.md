@@ -42,14 +42,14 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - ⭐ [私が休んでいても、注文は入ってくる：デジタル商品づくりの4つのこと](https://www.youtube.com/watch?v=EJOM6epyK58)（自主制作・Vista Cheng、2026）：デジタル商品の4つのこと。ニーズを見る、つまずきを書く、先に試す、出口を残す。
 - ⭐ [週に 5 冊のマニュアルを発行する場合、デジタル製品をどのようにデザインすればよいでしょうか?](https://www.vista.tw/ja/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：他人から繰り返し聞かれる質問からテーマを選び、1冊で1つの悩みだけを解決し、創設価格とセット販売で価格を決めてデジタル商品を出す。
 - ⭐ [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識の収益化の8つの型を、代行サービスからデジタル商品まで一つずつ試算する。台湾に移すなら価格と市場の見積もり直しが必要。
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 
@@ -60,7 +60,7 @@
 - ⭐ [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：無人会社とは従業員がいないことではなく、指示から目標の委任へ切り替え、一人でチーム並みの生産力を出すこと。
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [S3EP5.ひとり会社は楽しい（ft. 複業ワーカーの鄭緯筌 Vista）](https://www.youtube.com/watch?v=PTDOvBXqcr8)（インタビュー・半熟大人身心地圖、2023）：ひとり会社は敷居が低く、大きな資本もオフィスもいらない。一人でも複数の肩書きで商売ができる。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：「AI ビジネスモデル 100」の地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/ja/blog/artists-ai-collaboration-survival?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：クリエイターの AI への不安は損失より先に走りがちなので、人と AI の7対3で雑務を手放し、判断は自分に残す。
 - [AIを質問応答マシンとして使うのはもうやめよう：一人で複数プラットフォームを運営するための「コンテンツ制作5層システム」](https://www.vista.tw/ja/blog/ai-content-five-layer-system?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：AI を質問に答える機械として使わず、入力、調査、制作、推敲、配信の5層の仕組みで複数媒体のコンテンツ生産力を支える。
 - [無人会社スタートパック](https://www.vista.tw/company-of-none-kit?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（無料ガイド、2026）：メール登録で無料：仕事の棚卸し表、AI 社員の設定カード、90日計画で、一人から無人会社へ向かう。
