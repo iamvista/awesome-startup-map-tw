@@ -40,7 +40,7 @@
 
 钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-- ⭐ [AI100：AI 商业模式 100](https://ai100.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [我在休息，订单照样进来：做数位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自制节目・Vista Cheng，2026）：做数位商品的四件事：看需求、写卡点、先实测、留出口。
 - ⭐ [一周上架五本手册，我怎么设计数位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：从别人一再问你的问题选题，一本只解决一个卡关，再用创始价与合购定价上架数位商品。
 - ⭐ [知识变现的 8 条路，搬到台湾要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识变现八种模式从代理服务到数位产品逐一算帐，搬到台湾得重新估算价格与市场。

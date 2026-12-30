@@ -40,7 +40,7 @@
 
 錢從哪裡來、一次賣還是長期收、價格怎麼訂，設計一個養得活自己的獲利結構。
 
-- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
+- ⭐ [AI100：AI 商業模式 100](https://atlas.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - ⭐ [我在休息，訂單照樣進來：做數位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自製節目・Vista Cheng，2026）：做數位商品的四件事：看需求、寫卡點、先實測、留出口。
 - ⭐ [一週上架五本手冊，我怎麼設計數位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：從別人一再問你的問題選題，一本只解決一個卡關，再用創始價與合購定價上架數位商品。
 - ⭐ [知識變現的 8 條路，搬到臺灣要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識變現八種模式從代理服務到數位產品逐一算帳，搬到臺灣得重新估算價格與市場。

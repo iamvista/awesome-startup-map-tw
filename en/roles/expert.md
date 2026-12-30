@@ -42,7 +42,7 @@ Everything at this station: [Station 06 · Monetizing Expertise](../stations/06-
 
 Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
-- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- ⭐ [AI100: 100 AI Business Models](https://atlas.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - ⭐ [Orders Come In While I Rest: Four Things for Making Digital Products](https://www.youtube.com/watch?v=EJOM6epyK58) (Own channel · Vista Cheng, 2026): Four things for digital products: check demand, write down pain points, test first, and leave an exit.
 - ⭐ [How do I design digital products when I publish five manuals a week?](https://www.vista.tw/en/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Pick topics from questions people keep asking you, solve one stuck point per book, then price with founding and bundle offers.
 - ⭐ [8 ways to monetize knowledge, you need to re-evaluate when moving to Taiwan](https://www.vista.tw/en/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Eight knowledge-monetization models, from agency services to digital products, with the math redone for Taiwan's prices and market.

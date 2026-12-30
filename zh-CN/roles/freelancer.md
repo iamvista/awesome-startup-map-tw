@@ -10,7 +10,7 @@
 
 做什么、卖给谁、跟别人有什么不同，从观察市场到说出一句让人记得的定位。
 
-- ⭐ [AI100：AI 商业模式 100](https://ai100.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [什么都会的人，为什么长不出定位？近藤麻理惠、山口周与 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：什么都会却说不清楚自己是谁，是定位没收敛：向三位名家学取舍，留下一条主线。
 - [什么都会的人，为什么选不出定位？不是不会选，是舍不得](https://www.youtube.com/watch?v=nyln9EQJLYg)（自制节目・Vista Cheng，2026）：什么都会的人选不出定位，卡点在舍不得，而不是不会选。
 - [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/)（工具，2026）：把你会、却总得重讲的事写成一张可卖可教的卡。
@@ -25,7 +25,7 @@
 
 钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-- ⭐ [AI100：AI 商业模式 100](https://ai100.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [我在休息，订单照样进来：做数位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)（自制节目・Vista Cheng，2026）：做数位商品的四件事：看需求、写卡点、先实测、留出口。
 - ⭐ [一周上架五本手册，我怎么设计数位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：从别人一再问你的问题选题，一本只解决一个卡关，再用创始价与合购定价上架数位商品。
 - ⭐ [知识变现的 8 条路，搬到台湾要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识变现八种模式从代理服务到数位产品逐一算帐，搬到台湾得重新估算价格与市场。

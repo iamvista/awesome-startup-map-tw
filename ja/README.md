@@ -74,7 +74,7 @@
 **どこから始めるか迷ったら、まずはこのあたりから：**
 
 <!-- BEGIN:featured -->
-- [AI100：AI ビジネスモデル 100](https://ai100.vista.tw/)：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - [私が休んでいても、注文は入ってくる：デジタル商品づくりの4つのこと](https://www.youtube.com/watch?v=EJOM6epyK58)：デジタル商品の4つのこと。ニーズを見る、つまずきを書く、先に試す、出口を残す。
 - [個人企業の次なるステップ：従業員がいなくてもチームのように運営できるAI無人企業](https://www.vista.tw/ja/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=ja)：無人会社とは従業員がいないことではなく、指示から目標の委任へ切り替え、一人でチーム並みの生産力を出すこと。
 - [準備ができているのに、なぜ売れないのでしょうか？](https://www.vista.tw/ja/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=ja)：製品ができても売れないときは、見られているか、正しい相手か、正しいタイミングかの順に点検する。

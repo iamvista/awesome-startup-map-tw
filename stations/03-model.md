@@ -79,7 +79,7 @@
 
 ## 免費工具、手冊與課程（5）
 
-- ⭐ [AI100：AI 商業模式 100](https://ai100.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
+- ⭐ [AI100：AI 商業模式 100](https://atlas.vista.tw/)（工具，2026）：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [講師報價健檢器](https://lab.vista.tw/m/quote-check/)（工具，2026）：勾選十項常漏算的隱形成本，看你的報價完整度。
 - [AI 時代的創業領導學（精華版）](https://www.vista.tw/ai-startup-leadership?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（免費手冊，2026）：填 Email 免費索取：領導不是管更多人，而是設計一個能自己長大的系統。

@@ -68,7 +68,7 @@ The maintainer's suggested order. Skip around as you need.
 
 ## Free tools, guides and courses (7)
 
-- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- ⭐ [AI100: 100 AI Business Models](https://atlas.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Signature Skill Recipe Card](https://lab.vista.tw/m/recipe/) (Tool, 2026): Write what you know but keep re-explaining as one card you can sell and teach.
 - [Positioning Converger](https://lab.vista.tw/m/converge/) (Tool, 2026): Narrow three circles to a sweet spot and boil it down to one memorable positioning line.
 - [Future Press Release Generator](https://lab.vista.tw/m/future-press/) (Tool, 2026): Write a press release from the future first, which forces a clear vision from the customer's view.

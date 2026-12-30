@@ -27,7 +27,7 @@ Everything at this station: [Station 02 · Validation and MVP](../stations/02-va
 
 Where money comes from, whether to sell once or charge over time, and how to price: design earnings that can support you.
 
-- ⭐ [AI100: 100 AI Business Models](https://ai100.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
+- ⭐ [AI100: 100 AI Business Models](https://atlas.vista.tw/) (Tool, 2026): How 100 AI businesses get paid and when they lose money, with a model finder, a cost calculator and a 30-day validation plan.
 - [Want to Build a Business with AI? First Understand How the Money Comes In: I Drew a Map of 100 AI Business Models](https://www.vista.tw/en/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): The same AI feature becomes a different business when you change how you charge; before you set a price, work out the cost of human review and set a usage cap.
 - [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/blog/lego-innovation-inside-the-system/) (2026): A new product should make your existing ones more valuable; work out which products really make money before deciding what to cut and what to keep.
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/) (Tool, 2026): Split an idea into entry, standard and premium tiers, and work out who will pay.

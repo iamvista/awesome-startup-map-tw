@@ -74,7 +74,7 @@
 **不知道从哪里下手，先看这几篇：**
 
 <!-- BEGIN:featured -->
-- [AI100：AI 商业模式 100](https://ai100.vista.tw/)：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- [AI100：AI 商业模式 100](https://atlas.vista.tw/)：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - [我在休息，订单照样进来：做数位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)：做数位商品的四件事：看需求、写卡点、先实测、留出口。
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)：无人公司不是没有员工，而是从下指令改成交办目标，让一个人跑出团队产能。
 - [东西做好了，为什么还是卖不动？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)：产品做好却卖不动时，依序检查有没有人看见、是不是对的人、是不是对的时机。

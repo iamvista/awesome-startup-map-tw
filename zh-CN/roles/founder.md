@@ -25,7 +25,7 @@
 
 钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-- ⭐ [AI100：AI 商业模式 100](https://ai100.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
+- ⭐ [AI100：AI 商业模式 100](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - [想用 AI 做生意，先看懂钱怎么进来：我画了一张「AI 商业模式 100」地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
 - [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把点子拆成入门、标准、尊荣三阶，想清楚谁会付钱。

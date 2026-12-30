@@ -72,7 +72,7 @@
 **不知道從哪裡下手，先看這幾篇：**
 
 <!-- BEGIN:featured -->
-- [AI100：AI 商業模式 100](https://ai100.vista.tw/)：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
+- [AI100：AI 商業模式 100](https://atlas.vista.tw/)：一百種 AI 生意怎麼收錢、何時會賠錢，附模式選擇器與成本試算。
 - [我在休息，訂單照樣進來：做數位商品的四件事](https://www.youtube.com/watch?v=EJOM6epyK58)：做數位商品的四件事：看需求、寫卡點、先實測、留出口。
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：無人公司不是沒有員工，而是從下指令改成交辦目標，讓一個人跑出團隊產能。
 - [東西做好了，為什麼還是賣不動？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh)：產品做好卻賣不動時，依序檢查有沒有人看見、是不是對的人、是不是對的時機。

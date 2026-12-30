@@ -42,7 +42,7 @@
 
 お金はどこから来るか、一度に売るか長く受け取るか、価格をどう決めるか。自分を養える収益構造を設計する。
 
-- ⭐ [AI100：AI ビジネスモデル 100](https://ai100.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
+- ⭐ [AI100：AI ビジネスモデル 100](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - ⭐ [私が休んでいても、注文は入ってくる：デジタル商品づくりの4つのこと](https://www.youtube.com/watch?v=EJOM6epyK58)（自主制作・Vista Cheng、2026）：デジタル商品の4つのこと。ニーズを見る、つまずきを書く、先に試す、出口を残す。
 - ⭐ [週に 5 冊のマニュアルを発行する場合、デジタル製品をどのようにデザインすればよいでしょうか?](https://www.vista.tw/ja/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：他人から繰り返し聞かれる質問からテーマを選び、1冊で1つの悩みだけを解決し、創設価格とセット販売で価格を決めてデジタル商品を出す。
 - ⭐ [知識を収益化する 8 つの方法、台湾に移住する際は再評価する必要があります](https://www.vista.tw/ja/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識の収益化の8つの型を、代行サービスからデジタル商品まで一つずつ試算する。台湾に移すなら価格と市場の見積もり直しが必要。
