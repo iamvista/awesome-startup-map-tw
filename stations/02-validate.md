@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：在投入大錢之前，用訪談、預售與最小產品確認真的有人願意付錢。
 
-共 17 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 18 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,12 +24,13 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（13）
+## 文章與電子報（14）
 
 - ⭐ [先驗證，再建造：拆解 Ali Abdaal 的百萬事業路線圖，給知識工作者的一記逆向提醒](https://www.vista.tw/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：先驗證再建造：確認有人願意為報價付費，再投入把產品做出來。
 - ⭐ [低風險斜槓換自由：從裸辭創業的血淚教訓，到聰明試錯的實戰智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：別衝動裸辭，把老闆當天使投資人，用盤點能力、找定位、市場驗證三步低風險斜槓。
 - ⭐ [不是你不夠努力，是價值主張還不夠吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：公司常見死因是沒解足夠有價值的問題，先把點子收斂成願意付費的價值主張。
 - ⭐ [《精實創業：用小實驗玩出大事業》推薦序：挽起袖子動手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：精實創業的核心是小實驗與軸轉，Instagram 等案例都靠快速改方向找到出路。
+- [花三十天，弄清楚有沒有人願意付錢](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：四週排好訪談、試做與報價，先寫停損條件，第三十天再決定繼續、調整或停止。
 - [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
 - [創業家的商業思維與產品思維：重視超級用戶，還要細分壟斷](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：創業先服務超級用戶，再從細分市場做出壟斷，別急著顛覆世界，先改善自己的產品。
 - [我看《從０創業：如何讓經驗、知識變黃金》：結合獨特的經驗與資源，開創知識差距的生意](https://www.vista.tw/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2023）：從零創業法用低成本、低風險的方式，把既有經驗與知識變成不靠資金人脈的生意。

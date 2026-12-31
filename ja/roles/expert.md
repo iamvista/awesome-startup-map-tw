@@ -49,7 +49,7 @@
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [NT$8,000 の案件、受ける価値はある？作業時間と修正を見積もりに入れる](https://www.vista.tw/ja/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業時間、修正、固定費を入れて最低見積額を計算し、そのまま使える文面で顧客と条件を決める。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 

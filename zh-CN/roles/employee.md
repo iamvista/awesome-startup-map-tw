@@ -26,13 +26,13 @@
 做什么、卖给谁、跟别人有什么不同，从观察市场到说出一句让人记得的定位。
 
 - ⭐ [什么都会的人，为什么长不出定位？近藤麻理惠、山口周与 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：什么都会却说不清楚自己是谁，是定位没收敛：向三位名家学取舍，留下一条主线。
+- [想用 AI 做生意却没题目？先回答四个问题](https://www.vista.tw/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用四个问题把一百种 AI 生意缩到五种，再看哪些情况先别做，删到剩一个。
 - [我读《顶尖投资人眼中的未来好公司》：先问问题有多大，再问市场有多大](https://www.vista.tw/blog/transformation-principles-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：先问问题有多大再问市场有多大，用能影响多少人来筛选值得投入的创业题目。
 - [Vista电子报 No.123：让价值被看见，打造有深度的个人品牌标签](https://iamvista.substack.com/p/vista-no123)（2026）：个人品牌是让对的人用对的标签记住你，附可直接照做的行动指南。
 - [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先写一篇来自未来的新闻稿，从顾客角度逼出清楚愿景。
 - [点子体质自测包](https://lab.vista.tw/idea/)（工具，2026）：测出你的点子卡在观察、捕捉、思辨、淬炼还是行动哪一力。
 - [小船是谁？从痛苦中逃离到自由人生：小船的系统化创业方法论](https://www.vista.tw/blog/littleboat-5th-anniversary-online-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用 IDEA 四步骤找价值、定人群、包装再放大，从职场走向知识付费创业。
 - [拥有多项兴趣的你，如何把「什么都想学」变成独特优势？](https://www.vista.tw/blog/multipotentialite-value-creation-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：多兴趣不是缺点，把跨领域组合成独特视角，正是 AI 时代难以被复制的定位。
-- [找到你的关键字：用 AI 打磨个人品牌的核心元素](https://www.vista.tw/blog/find-your-keywords-use-ai-to?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：把关键字当成自我座标，借 AI 盘点，找出别人想到你时会联想到的词。
 
 看这一站的全部资源：[第 01 站｜找题目与定位](../stations/01-idea.md)
 
@@ -42,6 +42,7 @@
 
 - ⭐ [低风险斜杠换自由：从裸辞创业的血泪教训，到聪明试错的实战智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：别冲动裸辞，把老板当天使投资人，用盘点能力、找定位、市场验证三步低风险斜杠。
 - ⭐ [《精实创业：用小实验玩出大事业》推荐序：挽起袖子动手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：精实创业的核心是小实验与轴转，Instagram 等案例都靠快速改方向找到出路。
+- [花三十天，弄清楚有没有人愿意付钱](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：四周排好访谈、试做与报价，先写停损条件，第三十天再决定继续、调整或停止。
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：用七个步骤把脑中的想法逼成目标清楚的可执行企画。
 - [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先写一篇来自未来的新闻稿，从顾客角度逼出清楚愿景。
 - [我看《从０创业：如何让经验、知识变黄金》：结合独特的经验与资源，开创知识差距的生意](https://www.vista.tw/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2023）：从零创业法用低成本、低风险的方式，把既有经验与知识变成不靠资金人脉的生意。

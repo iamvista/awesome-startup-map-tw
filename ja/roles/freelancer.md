@@ -14,12 +14,12 @@
 
 - ⭐ [Vista ビジネス図鑑](https://atlas.vista.tw/)（ツール、2026）：100 の AI ビジネスがどう収益を得て、どんなときに赤字になるか。モデル選び、コスト試算、30 日間の検証手順つき。
 - ⭐ [なぜ何でもできる人は自分の得意分野を見つけられないのでしょうか？ 近藤麻理恵、山口周、ジェームス・クリアが私に教えてくれた 3 つのこと](https://www.vista.tw/ja/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：何でもできるのに自分を説明できないのは、ポジショニングが絞れていないから。3人の第一人者から取捨選択を学び、1本の軸を残す。
+- [AI で商売をしたいのに題材がない？まず 4 つの質問に答えよう](https://www.vista.tw/ja/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 つの質問で 100 の AI ビジネスを 5 つに絞り、見送ったほうがよい場合を読んで 1 つだけ残す。
 - [何でもできる人は、なぜポジショニングを選べないのか？選べないのではなく、捨てられないから](https://www.youtube.com/watch?v=nyln9EQJLYg)（自主制作・Vista Cheng、2026）：何でもできる人が位置づけを選べないのは、選べないのではなく、捨てられないから。
 - [得意技レシピカード](https://lab.vista.tw/m/recipe/)（ツール、2026）：自分ができるのに毎回説明し直すことを、売れて教えられる1枚のカードに書く。
 - [あなたのアイデアはすでに誰かによって実現されています。AI 時代、一般の人々のためのイノベーション スペースはどこにありますか?](https://www.vista.tw/ja/blog/ai-era-innovation?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：アイデアがすでに実現されていても恐れなくてよい。AI 時代の普通の人の革新の余地は、問い、センス、はっきり言葉にする力にある。
 - [Vista ニュースレター No.121：AI はあなたの千通りの版を書いてくれるが、残せるのは一つだけ](https://iamvista.substack.com/p/vista-no121ai)（2026）：AI 時代はポジショニングがより難しくなる。長い自分を一言にまとめるツールつき。
 - [ポジショニング・コンバージャー](https://lab.vista.tw/m/converge/)（ツール、2026）：3つの円を絞り込んで最適な一点を見つけ、覚えてもらえる一言のポジショニングにまとめる。
-- [未来のプレスリリース生成ツール](https://lab.vista.tw/m/future-press/)（ツール、2026）：まず未来からのプレスリリースを1本書く。顧客の視点から、はっきりしたビジョンを引き出す。
 
 このステップのすべてのリソース：[ステップ 01｜テーマとポジショニング](../stations/01-idea.md)
 
@@ -34,7 +34,7 @@
 - ⭐ [ナレッジワーカーの利益覚醒：キャッシュフロー思考からマイクロ組織時代の生存ルールまで](https://www.vista.tw/ja/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：知識労働者はまずキャッシュフローを見て、人治ではなく制度と少人数のチームに置き換える。儲かっていないなら自分を慰めない。
 - ⭐ [AI 時代の残酷な分水嶺: なぜフリーランス労働者の 95% の収入が半減し、5% の収入が 2 倍になったのでしょうか?](https://www.vista.tw/ja/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：AI で「そこそこ」のサービスは買い叩かれる。フリーランスは、代替できない判断と統合の価値へ移る。
 - ⭐ [独自のビジネスモデルを構築するにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：ビジネスモデルキャンバスと9マス表で資源と現金化の機会を棚卸しし、ひとり事業の収益の作り方を計画する。
-- [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：同じ AI 機能でも、課金方法を変えれば別の商売になる。値段を決める前に、人による確認の費用と利用上限を計算しておく。
+- [NT$8,000 の案件、受ける価値はある？作業時間と修正を見積もりに入れる](https://www.vista.tw/ja/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業時間、修正、固定費を入れて最低見積額を計算し、そのまま使える文面で顧客と条件を決める。
 
 このステップのすべてのリソース：[ステップ 03｜ビジネスモデルと価格設定](../stations/03-model.md)
 
@@ -44,12 +44,12 @@
 
 - ⭐ [準備ができているのに、なぜ売れないのでしょうか？](https://www.vista.tw/ja/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：製品ができても売れないときは、見られているか、正しい相手か、正しいタイミングかの順に点検する。
 - ⭐ [ハイエンドの顧客には教える必要はありません。何を売るかは決して方法ではなく、物事を成し遂げる方法です。](https://www.vista.tw/ja/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：高単価の顧客が求めるのは教えてもらうことではなく、問題が解決されること。診断、処方、納品までできる問題解決者として自分を位置づける。
+- [NT$8,000 の案件、受ける価値はある？作業時間と修正を見積もりに入れる](https://www.vista.tw/ja/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：作業時間、修正、固定費を入れて最低見積額を計算し、そのまま使える文面で顧客と条件を決める。
 - [定期的な一斉配信から、顧客の「次の一歩」に応えるフォローへ](https://www.vista.tw/ja/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見積もりの後は催促より、顧客の次の一歩を支えよう。会議にそのまま出せる比較表と、わかりやすい見積書を用意する。
 - [Vista ニュースレター No.143：なぜ Email を残してもらえるのか。無料で受け取るための5つの関門](https://iamvista.substack.com/p/vista-no143-email)（2026）：Email を残してもらうための5つの関門を、露出から最初のメールを送るまで分解する。
 - [Vista ニュースレター No.141：目を引くリストマグネットは、どう設計すべきか](https://iamvista.substack.com/p/vista-no141)（2026）：リストマグネットの設計方法。2,000件以上集まるものと、1件しか集まらないものの違い。
 - [ライティングスキルを向上させるのではなく、まず良いストーリーを伝えることを学ぶ方が良いです。製品を販売する前に、まず自分自身を売る方法を学びましょう。](https://www.vista.tw/ja/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：商品を売る前に、よい物語を語り好かれる力を身につける。文章を磨いたり広告費をかけたりするより効果的なことが多い。
 - [『頂尖銷售的底層思維』を読む——商品を売るのか、方法を売るのか、それとも「あなたしかいない」という信頼を売るのか？](https://www.vista.tw/ja/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：トップ営業が売るのは「あなたでなければ」。WHY BUY、YOU、NOW の3つの問いで信頼を築く。
-- [2026 年に売るのが最も難しいのは製品ではなく「あなた」です](https://www.vista.tw/ja/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：見知らぬ人はまず、あなたが信頼できる理由を問う。小さく具体的な成果で信頼を築いてから、講座やコンサルの話をする。
 
 このステップのすべてのリソース：[ステップ 05｜販売と顧客](../stations/05-sales.md)
 

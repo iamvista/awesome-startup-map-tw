@@ -4,7 +4,7 @@
 
 **这一站回答什么**：在投入大钱之前，用访谈、预售与最小产品确认真的有人愿意付钱。
 
-共 17 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 18 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,12 +24,13 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（13）
+## 文章与电子报（14）
 
 - ⭐ [先验证，再建造：拆解 Ali Abdaal 的百万事业路线图，给知识工作者的一记逆向提醒](https://www.vista.tw/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：先验证再建造：确认有人愿意为报价付费，再投入把产品做出来。
 - ⭐ [低风险斜杠换自由：从裸辞创业的血泪教训，到聪明试错的实战智慧](https://www.vista.tw/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：别冲动裸辞，把老板当天使投资人，用盘点能力、找定位、市场验证三步低风险斜杠。
 - ⭐ [不是你不够努力，是价值主张还不够吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：公司常见死因是没解足够有价值的问题，先把点子收敛成愿意付费的价值主张。
 - ⭐ [《精实创业：用小实验玩出大事业》推荐序：挽起袖子动手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：精实创业的核心是小实验与轴转，Instagram 等案例都靠快速改方向找到出路。
+- [花三十天，弄清楚有没有人愿意付钱](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：四周排好访谈、试做与报价，先写停损条件，第三十天再决定继续、调整或停止。
 - [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，把点子一步步做成生意。
 - [创业家的商业思维与产品思维：重视超级用户，还要细分垄断](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：创业先服务超级用户，再从细分市场做出垄断，别急着颠覆世界，先改善自己的产品。
 - [我看《从０创业：如何让经验、知识变黄金》：结合独特的经验与资源，开创知识差距的生意](https://www.vista.tw/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2023）：从零创业法用低成本、低风险的方式，把既有经验与知识变成不靠资金人脉的生意。

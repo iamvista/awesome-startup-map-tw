@@ -13,11 +13,11 @@
 - ⭐ [先驗證，再建造：拆解 Ali Abdaal 的百萬事業路線圖，給知識工作者的一記逆向提醒](https://www.vista.tw/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：先驗證再建造：確認有人願意為報價付費，再投入把產品做出來。
 - ⭐ [不是你不夠努力，是價值主張還不夠吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：公司常見死因是沒解足夠有價值的問題，先把點子收斂成願意付費的價值主張。
 - ⭐ [《精實創業：用小實驗玩出大事業》推薦序：挽起袖子動手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：精實創業的核心是小實驗與軸轉，Instagram 等案例都靠快速改方向找到出路。
+- [花三十天，弄清楚有沒有人願意付錢](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：四週排好訪談、試做與報價，先寫停損條件，第三十天再決定繼續、調整或停止。
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把點子拆成入門、標準、尊榮三階，想清楚誰會付錢。
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：用七個步驟把腦中的想法逼成目標清楚的可執行企畫。
 - [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先寫一篇來自未來的新聞稿，從顧客角度逼出清楚願景。
 - [給我 29 分鐘，我教你如何賺 100 萬美元：從零開始的創業現場筆記](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：Priestley 的五階段創業法：用結構與節奏取代熱血，把點子一步步做成生意。
-- [創業家的商業思維與產品思維：重視超級用戶，還要細分壟斷](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：創業先服務超級用戶，再從細分市場做出壟斷，別急著顛覆世界，先改善自己的產品。
 
 看這一站的全部資源：[第 02 站｜驗證與最小產品](../stations/02-validate.md)
 

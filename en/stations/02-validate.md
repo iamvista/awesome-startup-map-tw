@@ -6,7 +6,7 @@
 
 **What this station answers**: Before putting in serious money, use interviews, pre-sales and a minimum product to confirm people will really pay.
 
-17 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+18 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,12 +26,13 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (13)
+## Articles and newsletters (14)
 
 - ⭐ [Verify first, then build: Dismantling Ali Abdaal’s million-dollar career roadmap, a reverse reminder for knowledge workers](https://www.vista.tw/en/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Validate before you build: confirm someone will pay for your quote, then invest in making the product.
 - ⭐ [Low-risk slash-for-freedom: From the lessons of blood and tears of quitting and starting a business to the practical wisdom of smart trial and error](https://www.vista.tw/en/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Don't quit impulsively; treat your boss as an angel investor and run a low-risk side hustle: audit skills, find positioning, validate.
 - ⭐ [It’s not that you don’t work hard enough, it’s that the value proposition isn’t attractive enough](https://www.vista.tw/en/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Companies often die for not solving a valuable enough problem; narrow your idea into a value proposition people will pay for.
 - ⭐ [Recommended preface to "Lean Entrepreneurship: Use Small Experiments to Build Big Businesses": Roll up your sleeves and get started!](https://www.vista.tw/en/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2019): Lean startup centers on small experiments and pivots; Instagram and others found their way by changing direction fast.
+- [Take Thirty Days to Find Out Whether Anyone Will Pay](https://www.vista.tw/en/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Plan four weeks of interviews, a small trial and a real quote; write your stop conditions first, then decide on day 30.
 - [Give me 29 minutes and I’ll teach you how to make $1 million: field notes on starting a business from scratch](https://www.vista.tw/en/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Priestley's five-stage method: replace hype with structure and rhythm, and turn an idea into a business step by step.
 - [Entrepreneurs’ business thinking and product thinking: Pay attention to super users, but also segment monopolies](https://www.vista.tw/en/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2025): Serve super users first, build a monopoly in a niche, and improve your own product before trying to disrupt the world.
 - [I read "Starting a Business from Zero: How to Turn Experience and Knowledge into Gold": Combining unique experience and resources to create a business with a knowledge gap](https://www.vista.tw/en/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2023): The start-from-zero method turns existing experience and knowledge into a business with low cost and risk, no capital or connections needed.

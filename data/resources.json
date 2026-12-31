@@ -5804,5 +5804,62 @@
     "takeaway": "按時間、按件還是按成果收費？用二十分鐘改一行報價單，讓客戶看見你的判斷。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "atlas-find-your-model",
+    "kind": "article",
+    "title": "想用 AI 做生意卻沒題目？先回答四個問題",
+    "url": "https://www.vista.tw/blog/atlas-find-your-model",
+    "date": "2026-12-31",
+    "creator": "vista",
+    "stations": [
+      "idea"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "用四個問題把一百種 AI 生意縮到五種，再看哪些情況先別做，刪到剩一個。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "atlas-price-your-project",
+    "kind": "article",
+    "title": "一案八千元，值得接嗎？把工時和改稿算進報價",
+    "url": "https://www.vista.tw/blog/atlas-price-your-project",
+    "date": "2026-12-31",
+    "creator": "vista",
+    "stations": [
+      "model",
+      "sales"
+    ],
+    "roles": [
+      "freelancer",
+      "expert"
+    ],
+    "takeaway": "把工時、改稿與固定支出算進去，得出最低報價，再用一則訊息跟客戶講好條件。",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "atlas-thirty-day-test",
+    "kind": "article",
+    "title": "花三十天，弄清楚有沒有人願意付錢",
+    "url": "https://www.vista.tw/blog/atlas-thirty-day-test",
+    "date": "2026-12-31",
+    "creator": "vista",
+    "stations": [
+      "validate"
+    ],
+    "roles": [
+      "employee",
+      "freelancer",
+      "founder"
+    ],
+    "takeaway": "四週排好訪談、試做與報價，先寫停損條件，第三十天再決定繼續、調整或停止。",
+    "featured": false,
+    "paid": false
   }
 ]

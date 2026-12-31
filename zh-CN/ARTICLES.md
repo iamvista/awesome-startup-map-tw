@@ -2,12 +2,15 @@
 
 # 全部文章
 
-共 210 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
+共 213 篇，依发表年份排列，新的在前。想照创业问题找，请回[总览](README.md)挑一站。
 
-## 2026（109）
+## 2026（112）
 
 | 文章 | 站别 |
 |---|---|
+| [想用 AI 做生意却没题目？先回答四个问题](https://www.vista.tw/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [01](stations/01-idea.md) |
+| [一案八千元，值得接吗？把工时和改稿算进报价](https://www.vista.tw/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md)、[05](stations/05-sales.md) |
+| [花三十天，弄清楚有没有人愿意付钱](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [02](stations/02-validate.md) |
 | [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
 | [你的报价单上，写的是什么单位？AI 时代，重新想一次怎么收费](https://www.vista.tw/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn) | [03](stations/03-model.md) |
 | [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |

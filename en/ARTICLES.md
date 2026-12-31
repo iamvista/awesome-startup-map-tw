@@ -4,12 +4,15 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-210 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
+213 articles by year, newest first. Links point to the English translations on vista.tw. To browse by business problem, pick a station from the [overview](README.md).
 
-## 2026 (109)
+## 2026 (112)
 
 | Article | Station |
 |---|---|
+| [Want to Build a Business with AI but Have No Idea What? Answer Four Questions First](https://www.vista.tw/en/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [01](stations/01-idea.md) |
+| [Is an NT$8,000 Job Worth Taking? Put Your Hours and Revisions into the Quote](https://www.vista.tw/en/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [03](stations/03-model.md), [05](stations/05-sales.md) |
+| [Take Thirty Days to Find Out Whether Anyone Will Pay](https://www.vista.tw/en/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [02](stations/02-validate.md) |
 | [Want to Build a Business with AI? First Understand How the Money Comes In: I Drew a Map of 100 AI Business Models](https://www.vista.tw/en/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [03](stations/03-model.md), [07](stations/07-ai.md) |
 | [What Unit Is on Your Quote? Rethinking How You Charge in the Age of AI](https://www.vista.tw/en/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=en) | [03](stations/03-model.md) |
 | [LEGO Got Its Creativity Back by Cutting Its Parts in Half: How One Brick Grew into a System for Innovation](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md), [09](stations/09-growth.md) |

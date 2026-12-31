@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：做什麼、賣給誰、跟別人有什麼不同，從觀察市場到說出一句讓人記得的定位。
 
-共 41 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 42 項免費資源，另有 1 項書與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,10 +24,11 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（27）
+## 文章與電子報（28）
 
 - ⭐ [什麼都會的人，為什麼長不出定位？近藤麻理惠、山口周與 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：什麼都會卻說不清楚自己是誰，是定位沒收斂：向三位名家學取捨，留下一條主線。
 - ⭐ [不是你不夠努力，是價值主張還不夠吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：公司常見死因是沒解足夠有價值的問題，先把點子收斂成願意付費的價值主張。
+- [想用 AI 做生意卻沒題目？先回答四個問題](https://www.vista.tw/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：用四個問題把一百種 AI 生意縮到五種，再看哪些情況先別做，刪到剩一個。
 - [我讀《頂尖投資人眼中的未來好公司》：先問問題有多大，再問市場有多大](https://www.vista.tw/blog/transformation-principles-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：先問問題有多大再問市場有多大，用能影響多少人來篩選值得投入的創業題目。
 - [你的點子早就有人做過了：AI 時代，一個普通人的創新空間在哪裡](https://www.vista.tw/blog/ai-era-innovation?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：點子早有人做過也不用怕，AI 時代普通人的創新空間在於提問、品味與把話講清楚。
 - [Vista電子報 No.123：讓價值被看見，打造有深度的個人品牌標籤](https://iamvista.substack.com/p/vista-no123)（2026）：個人品牌是讓對的人用對的標籤記住你，附可直接照做的行動指南。
