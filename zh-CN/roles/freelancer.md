@@ -12,12 +12,12 @@
 
 - ⭐ [Vista 商业图鉴](https://atlas.vista.tw/)（工具，2026）：一百种 AI 生意怎么收钱、何时会赔钱，附模式选择器与成本试算。
 - ⭐ [什么都会的人，为什么长不出定位？近藤麻理惠、山口周与 James Clear 教我的三件事](https://www.vista.tw/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：什么都会却说不清楚自己是谁，是定位没收敛：向三位名家学取舍，留下一条主线。
+- [想用 AI 做生意却没题目？先回答四个问题](https://www.vista.tw/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：用四个问题把一百种 AI 生意缩到五种，再看哪些情况先别做，删到剩一个。
 - [什么都会的人，为什么选不出定位？不是不会选，是舍不得](https://www.youtube.com/watch?v=nyln9EQJLYg)（自制节目・Vista Cheng，2026）：什么都会的人选不出定位，卡点在舍不得，而不是不会选。
 - [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/)（工具，2026）：把你会、却总得重讲的事写成一张可卖可教的卡。
 - [你的点子早就有人做过了：AI 时代，一个普通人的创新空间在哪里](https://www.vista.tw/blog/ai-era-innovation?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：点子早有人做过也不用怕，AI 时代普通人的创新空间在于提问、品味与把话讲清楚。
 - [Vista电子报 No.121：AI 会帮你写一千个版本的自己，但你只能留下一个](https://iamvista.substack.com/p/vista-no121ai)（2026）：AI 时代定位变得更难，附工具帮你把一长串的自己收成一句话。
 - [定位收敛器](https://lab.vista.tw/m/converge/)（工具，2026）：用三环收敛找出甜蜜点，收成一句让人记住的定位。
-- [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先写一篇来自未来的新闻稿，从顾客角度逼出清楚愿景。
 
 看这一站的全部资源：[第 01 站｜找题目与定位](../stations/01-idea.md)
 
@@ -32,7 +32,7 @@
 - ⭐ [知识工作者的获利觉醒：从现金流思维到微型组织时代的生存法则](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识工作者要先看现金流，再用制度与小团队取代人治，没赚钱就别自我安慰。
 - ⭐ [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：AI 让还不错的服务被压价，自由工作者要往不可取代的判断与整合价值移动。
 - ⭐ [如何打造自己的商业模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：用商业模式蓝图与九宫格盘点资源和现金机会点，规划一人事业的获利方式。
-- [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
+- [一案八千元，值得接吗？把工时和改稿算进报价](https://www.vista.tw/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：把工时、改稿与固定支出算进去，得出最低报价，再用一则讯息跟客户讲好条件。
 
 看这一站的全部资源：[第 03 站｜商业模式与定价](../stations/03-model.md)
 
@@ -42,12 +42,12 @@
 
 - ⭐ [东西做好了，为什么还是卖不动？](https://www.vista.tw/blog/finished-products-not-selling?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：产品做好却卖不动时，依序检查有没有人看见、是不是对的人、是不是对的时机。
 - ⭐ [高端客户不需要教学：你卖的从来不是方法，而是要把事情做好](https://www.vista.tw/blog/high-end-customers-dont-need-teaching-what?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：高端客户要的是问题被解决而不是被教学，把自己定位成能诊断、处方并交付的解题者。
+- [一案八千元，值得接吗？把工时和改稿算进报价](https://www.vista.tw/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：把工时、改稿与固定支出算进去，得出最低报价，再用一则讯息跟客户讲好条件。
 - [告别定期群发，走向按需求接续](https://www.vista.tw/blog/on-demand-follow-up-marketing?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：报价后别急着催单，接住客户的下一步：给能交差的比价表，把报价单写清楚
 - [Vista电子报 No.143：凭什么要人留下 Email，免费索取的五道关卡](https://iamvista.substack.com/p/vista-no143-email)（2026）：从曝光到寄出第一封信，拆解让人留下 Email 的五道关卡。
 - [Vista电子报 No.141：吸睛的名单磁铁，到底该怎么设计](https://iamvista.substack.com/p/vista-no141)（2026）：名单磁铁怎么设计：为何有的收到两千多笔，有的只收到一笔。
 - [与其加强文笔，不如先学会说一个好故事：卖商品前，先学会卖你自己](https://www.vista.tw/blog/tell-a-good-story-sell-yourself?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：卖商品前先学会说好故事并让人喜欢你，往往比磨文笔与砸广告更有效。
 - [我读《顶尖销售的底层思维》：卖产品、卖方法，还是卖「非你不可」？](https://www.vista.tw/blog/selling-trust-not-products?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：顶尖业务卖非你不可：用 WHY BUY、YOU、NOW 三问建立信任。
-- [2026 年最难卖的不是产品，而是「你」](https://www.vista.tw/blog/selling-yourself-2026?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：陌生人先问你凭什么可信，先用小而具体的成果建立信任，再谈课程或顾问方案。
 
 看这一站的全部资源：[第 05 站｜销售与客户](../stations/05-sales.md)
 

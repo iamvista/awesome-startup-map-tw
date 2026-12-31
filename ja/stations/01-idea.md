@@ -6,7 +6,7 @@
 
 **このステップで答えること**：何をするか、誰に売るか、他とどう違うか。市場の観察から、覚えてもらえる一言のポジショニングまで。
 
-無料リソース 41 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 42 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,10 +26,11 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（27）
+## 記事とニュースレター（28）
 
 - ⭐ [なぜ何でもできる人は自分の得意分野を見つけられないのでしょうか？ 近藤麻理恵、山口周、ジェームス・クリアが私に教えてくれた 3 つのこと](https://www.vista.tw/ja/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：何でもできるのに自分を説明できないのは、ポジショニングが絞れていないから。3人の第一人者から取捨選択を学び、1本の軸を残す。
 - ⭐ [努力が足りないのではなく、価値提案が十分に魅力的ではないのです](https://www.vista.tw/ja/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：会社の死因で多いのは、価値のある問題を十分に解いていないこと。まずアイデアを、お金を払ってもらえる価値提案に絞る。
+- [AI で商売をしたいのに題材がない？まず 4 つの質問に答えよう](https://www.vista.tw/ja/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 つの質問で 100 の AI ビジネスを 5 つに絞り、見送ったほうがよい場合を読んで 1 つだけ残す。
 - [「トップ投資家の目から見た優良企業の未来」を読みました。まず問題の大きさを尋ね、次に市場の大きさを尋ねます。](https://www.vista.tw/ja/blog/transformation-principles-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：市場の大きさより先に問題の大きさを問い、どれだけの人に影響できるかで取り組む起業テーマを絞り込む。
 - [あなたのアイデアはすでに誰かによって実現されています。AI 時代、一般の人々のためのイノベーション スペースはどこにありますか?](https://www.vista.tw/ja/blog/ai-era-innovation?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：アイデアがすでに実現されていても恐れなくてよい。AI 時代の普通の人の革新の余地は、問い、センス、はっきり言葉にする力にある。
 - [Vista ニュースレター No.123：価値を見えるようにし、深みのあるパーソナルブランドのタグをつくる](https://iamvista.substack.com/p/vista-no123)（2026）：パーソナルブランドは、ふさわしい人にふさわしいタグで覚えてもらうこと。そのまま実行できる行動ガイドつき。

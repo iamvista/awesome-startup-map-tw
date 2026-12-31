@@ -47,7 +47,7 @@
 - ⭐ [知識工作者的獲利覺醒：從現金流思維到微型組織時代的生存法則](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：知識工作者要先看現金流，再用制度與小團隊取代人治，沒賺錢就別自我安慰。
 - ⭐ [AI 時代的殘酷分水嶺：為什麼 95% 自由工作者的收入腰斬，5% 卻翻倍成長？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2025）：AI 讓還不錯的服務被壓價，自由工作者要往不可取代的判斷與整合價值移動。
 - ⭐ [如何打造自己的商業模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2019）：用商業模式藍圖與九宮格盤點資源和現金機會點，規劃一人事業的獲利方式。
-- [想用 AI 做生意，先看懂錢怎麼進來：我畫了一張 AI 商業模式地圖](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：換一種收費方式，就是另一門生意；開口收費前先算清楚成本。
+- [一案八千元，值得接嗎？把工時和改稿算進報價](https://www.vista.tw/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=zh)（2026）：把工時、改稿與固定支出算進去，得出最低報價，再用一則訊息跟客戶講好條件。
 
 看這一站的全部資源：[第 03 站｜商業模式與定價](../stations/03-model.md)
 

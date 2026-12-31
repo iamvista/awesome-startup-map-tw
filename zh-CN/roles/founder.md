@@ -13,11 +13,11 @@
 - ⭐ [先验证，再建造：拆解 Ali Abdaal 的百万事业路线图，给知识工作者的一记逆向提醒](https://www.vista.tw/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：先验证再建造：确认有人愿意为报价付费，再投入把产品做出来。
 - ⭐ [不是你不够努力，是价值主张还不够吸引人](https://www.vista.tw/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：公司常见死因是没解足够有价值的问题，先把点子收敛成愿意付费的价值主张。
 - ⭐ [《精实创业：用小实验玩出大事业》推荐序：挽起袖子动手做！](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：精实创业的核心是小实验与轴转，Instagram 等案例都靠快速改方向找到出路。
+- [花三十天，弄清楚有没有人愿意付钱](https://www.vista.tw/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：四周排好访谈、试做与报价，先写停损条件，第三十天再决定继续、调整或停止。
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)（工具，2026）：把点子拆成入门、标准、尊荣三阶，想清楚谁会付钱。
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：用七个步骤把脑中的想法逼成目标清楚的可执行企画。
 - [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)（工具，2026）：先写一篇来自未来的新闻稿，从顾客角度逼出清楚愿景。
 - [给我 29 分钟，我教你如何赚 100 万美元：从零开始的创业现场笔记](https://www.vista.tw/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：Priestley 的五阶段创业法：用结构与节奏取代热血，把点子一步步做成生意。
-- [创业家的商业思维与产品思维：重视超级用户，还要细分垄断](https://www.vista.tw/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：创业先服务超级用户，再从细分市场做出垄断，别急着颠覆世界，先改善自己的产品。
 
 看这一站的全部资源：[第 02 站｜验证与最小产品](../stations/02-validate.md)
 

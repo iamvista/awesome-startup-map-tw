@@ -4,12 +4,15 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-210 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+213 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。起業の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（109）
+## 2026（112）
 
 | 記事 | ステップ |
 |---|---|
+| [AI で商売をしたいのに題材がない？まず 4 つの質問に答えよう](https://www.vista.tw/ja/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [01](stations/01-idea.md) |
+| [NT$8,000 の案件、受ける価値はある？作業時間と修正を見積もりに入れる](https://www.vista.tw/ja/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md)、[05](stations/05-sales.md) |
+| [お金を払う人がいるのか、30 日で確かめる](https://www.vista.tw/ja/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [02](stations/02-validate.md) |
 | [AI で商売を始めるなら、まずお金の入り方を知ろう：AI ビジネスモデルの地図を描きました](https://www.vista.tw/ja/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md)、[07](stations/07-ai.md) |
 | [あなたの見積書には、どんな単位が書いてありますか。AI 時代の料金の決め方を見直す](https://www.vista.tw/ja/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=ja) | [03](stations/03-model.md) |
 | [部品を半分に減らして、レゴは創造力を取り戻した：一つのブロックがイノベーションのシステムに育つまで](https://inno.tw/blog/lego-innovation-inside-the-system/) | [03](stations/03-model.md)、[09](stations/09-growth.md) |

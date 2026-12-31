@@ -1226,5 +1226,17 @@
   "what-unit-is-on-your-quote": {
     "title": "What Unit Is on Your Quote? Rethinking How You Charge in the Age of AI",
     "takeaway": "Charge by time, by piece or by outcome? Spend twenty minutes changing one line of your quote so clients can see the judgment they are paying for."
+  },
+  "atlas-find-your-model": {
+    "title": "Want to Build a Business with AI but Have No Idea What? Answer Four Questions First",
+    "takeaway": "Four questions narrow 100 AI businesses to five; then use the warnings about when to hold off to cut them to one."
+  },
+  "atlas-price-your-project": {
+    "title": "Is an NT$8,000 Job Worth Taking? Put Your Hours and Revisions into the Quote",
+    "takeaway": "Count your hours, revisions and fixed costs to find your lowest price, then agree the terms with a message you can adapt."
+  },
+  "atlas-thirty-day-test": {
+    "title": "Take Thirty Days to Find Out Whether Anyone Will Pay",
+    "takeaway": "Plan four weeks of interviews, a small trial and a real quote; write your stop conditions first, then decide on day 30."
   }
 }

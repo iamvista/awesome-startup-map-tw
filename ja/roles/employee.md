@@ -28,13 +28,13 @@
 何をするか、誰に売るか、他とどう違うか。市場の観察から、覚えてもらえる一言のポジショニングまで。
 
 - ⭐ [なぜ何でもできる人は自分の得意分野を見つけられないのでしょうか？ 近藤麻理恵、山口周、ジェームス・クリアが私に教えてくれた 3 つのこと](https://www.vista.tw/ja/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：何でもできるのに自分を説明できないのは、ポジショニングが絞れていないから。3人の第一人者から取捨選択を学び、1本の軸を残す。
+- [AI で商売をしたいのに題材がない？まず 4 つの質問に答えよう](https://www.vista.tw/ja/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 つの質問で 100 の AI ビジネスを 5 つに絞り、見送ったほうがよい場合を読んで 1 つだけ残す。
 - [「トップ投資家の目から見た優良企業の未来」を読みました。まず問題の大きさを尋ね、次に市場の大きさを尋ねます。](https://www.vista.tw/ja/blog/transformation-principles-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：市場の大きさより先に問題の大きさを問い、どれだけの人に影響できるかで取り組む起業テーマを絞り込む。
 - [Vista ニュースレター No.123：価値を見えるようにし、深みのあるパーソナルブランドのタグをつくる](https://iamvista.substack.com/p/vista-no123)（2026）：パーソナルブランドは、ふさわしい人にふさわしいタグで覚えてもらうこと。そのまま実行できる行動ガイドつき。
 - [未来のプレスリリース生成ツール](https://lab.vista.tw/m/future-press/)（ツール、2026）：まず未来からのプレスリリースを1本書く。顧客の視点から、はっきりしたビジョンを引き出す。
 - [アイデア体質セルフチェックパック](https://lab.vista.tw/idea/)（ツール、2026）：アイデアが観察、捕捉、思考、錬磨、行動のどの力で詰まっているかを測る。
 - [苦痛から脱出して自由な生活へ: Xiaozhou の体系的な起業方法論](https://www.vista.tw/ja/blog/littleboat-5th-anniversary-online-business?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：IDEA の4ステップで価値を見つけ、対象を定め、パッケージ化して広げ、会社員から知識の有料化による起業へ進む。
 - [複数のことに興味がある場合、「何でも学びたい」という気持ちを独自の強みに変えるにはどうすればよいでしょうか?](https://www.vista.tw/ja/blog/multipotentialite-value-creation-guide?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：複数の興味は欠点ではない。分野をまたいで組み合わせた独自の視点こそ、AI 時代に複製されにくいポジションになる。
-- [キーワードを見つける: AI を使用して個人ブランドの中核要素を磨きます](https://www.vista.tw/ja/blog/find-your-keywords-use-ai-to?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：キーワードを自分の座標として捉え、AI で棚卸しして、人があなたを思い浮かべたときに連想する言葉を見つける。
 
 このステップのすべてのリソース：[ステップ 01｜テーマとポジショニング](../stations/01-idea.md)
 
@@ -44,6 +44,7 @@
 
 - ⭐ [低リスクの複業で自由を手に入れる：勢いで会社を辞めた苦い教訓から、賢い試行錯誤の知恵まで](https://www.vista.tw/ja/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：勢いで退職せず、上司をエンジェル投資家に見立てる。力の棚卸し、ポジショニング探し、市場検証の3ステップで低リスクに副業を始める。
 - ⭐ [『精実創業：小さな実験で大きな事業を』への推薦文：腕まくりして手を動かそう](https://www.vista.tw/ja/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：リーンスタートアップの核心は小さな実験とピボット。Instagram などの例は、素早く方向を変えて活路を見つけた。
+- [お金を払う人がいるのか、30 日で確かめる](https://www.vista.tw/ja/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 週間で聞き取り、試作、見積もりを進める。中止の条件を先に書き、30 日目に続けるか、見直すか、やめるかを決める。
 - [アイデア着地器](https://lab.vista.tw/m/grounding/)（ツール、2026）：7つのステップで頭の中の考えを、目標が明確で実行できる企画にまとめる。
 - [未来のプレスリリース生成ツール](https://lab.vista.tw/m/future-press/)（ツール、2026）：まず未来からのプレスリリースを1本書く。顧客の視点から、はっきりしたビジョンを引き出す。
 - [「ゼロからビジネスを始める: 経験と知識を金に変える方法: ユニークな経験とリソースを組み合わせて知識ギャップのあるビジネスを作成する」を読みました](https://www.vista.tw/ja/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2023）：ゼロからの起業法は、低コスト低リスクで、既存の経験と知識を、資金や人脈に頼らない事業にする。

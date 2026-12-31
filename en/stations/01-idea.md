@@ -6,7 +6,7 @@
 
 **What this station answers**: What to make, who to sell to and how you differ: from watching the market to one memorable line of positioning.
 
-41 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+42 free resources, plus 1 paid book or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,10 +26,11 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (27)
+## Articles and newsletters (28)
 
 - ⭐ [Why can’t people who know everything come up with a niche? Three things Marie Kondo, Shu Yamaguchi and James Clear taught me](https://www.vista.tw/en/blog/positioning-convergence-three-cases?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Being able to do everything yet unable to say who you are means your positioning isn't narrowed; learn trade-offs from three experts and keep one main line.
 - ⭐ [It’s not that you don’t work hard enough, it’s that the value proposition isn’t attractive enough](https://www.vista.tw/en/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Companies often die for not solving a valuable enough problem; narrow your idea into a value proposition people will pay for.
+- [Want to Build a Business with AI but Have No Idea What? Answer Four Questions First](https://www.vista.tw/en/blog/atlas-find-your-model?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Four questions narrow 100 AI businesses to five; then use the warnings about when to hold off to cut them to one.
 - [I read "Good Companies of the Future in the Eyes of Top Investors": First ask how big the problem is, and then ask how big the market is.](https://www.vista.tw/en/blog/transformation-principles-book-review?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Ask how many people a problem affects before asking how big the market is, and use that to pick startup topics.
 - [Your idea has already been done by someone before: In the AI era, where is the innovation space for ordinary people?](https://www.vista.tw/en/blog/ai-era-innovation?utm_source=github&utm_medium=startup-map&utm_campaign=en) (2026): Don't worry if your idea has been done; ordinary people's room to innovate in the AI era is asking, taste and clear writing.
 - [Vista Newsletter No.123: Make Your Value Visible With a Personal Brand Label That Has Depth](https://iamvista.substack.com/p/vista-no123) (2026): A personal brand lets the right people remember you by the right label, with an action guide you can follow directly.

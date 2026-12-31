@@ -4,7 +4,7 @@
 
 **这一站回答什么**：钱从哪里来、一次卖还是长期收、价格怎么订，设计一个养得活自己的获利结构。
 
-共 52 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 53 项免费资源，另有 1 项书与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,13 +24,14 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（36）
+## 文章与电子报（37）
 
 - ⭐ [一周上架五本手册，我怎么设计数位商品](https://www.vista.tw/blog/digital-products-five-handbooks-one-week?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：从别人一再问你的问题选题，一本只解决一个卡关，再用创始价与合购定价上架数位商品。
 - ⭐ [知识变现的 8 条路，搬到台湾要重新估算一次](https://www.vista.tw/blog/knowledge-monetization-8-paths-taiwan?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识变现八种模式从代理服务到数位产品逐一算帐，搬到台湾得重新估算价格与市场。
 - ⭐ [知识工作者的获利觉醒：从现金流思维到微型组织时代的生存法则](https://www.vista.tw/blog/profit-awakening-knowledge-worker?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：知识工作者要先看现金流，再用制度与小团队取代人治，没赚钱就别自我安慰。
 - ⭐ [AI 时代的残酷分水岭：为什么 95% 自由工作者的收入腰斩，5% 却翻倍成长？](https://www.vista.tw/blog/ai-freelance-survival-guide?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2025）：AI 让还不错的服务被压价，自由工作者要往不可取代的判断与整合价值移动。
 - ⭐ [如何打造自己的商业模式？](https://www.vista.tw/blog/how-to-build-your-own-business?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2019）：用商业模式蓝图与九宫格盘点资源和现金机会点，规划一人事业的获利方式。
+- [一案八千元，值得接吗？把工时和改稿算进报价](https://www.vista.tw/blog/atlas-price-your-project?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：把工时、改稿与固定支出算进去，得出最低报价，再用一则讯息跟客户讲好条件。
 - [想用 AI 做生意，先看懂钱怎么进来：我画了一张 AI 商业模式地图](https://www.vista.tw/blog/ai-business-model-100?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：换一种收费方式，就是另一门生意；开口收费前先算清楚成本。
 - [你的报价单上，写的是什么单位？AI 时代，重新想一次怎么收费](https://www.vista.tw/blog/what-unit-is-on-your-quote?utm_source=github&utm_medium=startup-map&utm_campaign=zh-cn)（2026）：按时间、按件还是按成果收费？用二十分钟改一行报价单，让客户看见你的判断。
 - [零件砍掉一半，乐高才找回创意：一块积木怎么长成创新的系统](https://inno.tw/blog/lego-innovation-inside-the-system/)（2026）：新产品要让旧产品更有价值；先算清楚哪些真的赚钱，再决定砍什么、留什么。

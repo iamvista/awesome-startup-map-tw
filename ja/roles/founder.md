@@ -15,11 +15,11 @@
 - ⭐ [まず検証してから構築する: アリ・アブダールの百万ドルのキャリアロードマップの解体、ナレッジワーカー向けの逆リマインダー](https://www.vista.tw/ja/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：先に検証してから作る。見積もりに対して払う人がいることを確かめてから、製品づくりに投資する。
 - ⭐ [努力が足りないのではなく、価値提案が十分に魅力的ではないのです](https://www.vista.tw/ja/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：会社の死因で多いのは、価値のある問題を十分に解いていないこと。まずアイデアを、お金を払ってもらえる価値提案に絞る。
 - ⭐ [『精実創業：小さな実験で大きな事業を』への推薦文：腕まくりして手を動かそう](https://www.vista.tw/ja/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：リーンスタートアップの核心は小さな実験とピボット。Instagram などの例は、素早く方向を変えて活路を見つけた。
+- [お金を払う人がいるのか、30 日で確かめる](https://www.vista.tw/ja/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 週間で聞き取り、試作、見積もりを進める。中止の条件を先に書き、30 日目に続けるか、見直すか、やめるかを決める。
 - [朝のアイデア収益化器](https://lab.vista.tw/m/morning-idea/)（ツール、2026）：アイデアを入門、標準、プレミアムの3段階に分け、誰がお金を払うかを考え抜く。
 - [アイデア着地器](https://lab.vista.tw/m/grounding/)（ツール、2026）：7つのステップで頭の中の考えを、目標が明確で実行できる企画にまとめる。
 - [未来のプレスリリース生成ツール](https://lab.vista.tw/m/future-press/)（ツール、2026）：まず未来からのプレスリリースを1本書く。顧客の視点から、はっきりしたビジョンを引き出す。
 - [29 分いただければ、100 万ドルを稼ぐ方法を教えます: ゼロからビジネスを始めるためのフィールドノート](https://www.vista.tw/ja/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：Priestley の五段階起業法：勢いではなく構造とリズムで、アイデアを一歩ずつ事業にする。
-- [起業家のビジネス思考と製品思考: スーパーユーザーだけでなくセグメント独占にも注意を払う](https://www.vista.tw/ja/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：起業はまずスーパーユーザーに応え、ニッチ市場から独占をつくる。世界を覆そうと急がず、まず自分の製品を良くする。
 
 このステップのすべてのリソース：[ステップ 02｜検証と最小限の製品](../stations/02-validate.md)
 

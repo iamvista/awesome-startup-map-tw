@@ -6,7 +6,7 @@
 
 **このステップで答えること**：大きな資金を投じる前に、インタビュー、予約販売、最小限の製品で、本当にお金を払う人がいるか確かめる。
 
-無料リソース 17 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 18 件。ほかに書籍と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,12 +26,13 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（13）
+## 記事とニュースレター（14）
 
 - ⭐ [まず検証してから構築する: アリ・アブダールの百万ドルのキャリアロードマップの解体、ナレッジワーカー向けの逆リマインダー](https://www.vista.tw/ja/blog/validate-before-you-build?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：先に検証してから作る。見積もりに対して払う人がいることを確かめてから、製品づくりに投資する。
 - ⭐ [低リスクの複業で自由を手に入れる：勢いで会社を辞めた苦い教訓から、賢い試行錯誤の知恵まで](https://www.vista.tw/ja/blog/low-risk-side-hustle?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：勢いで退職せず、上司をエンジェル投資家に見立てる。力の棚卸し、ポジショニング探し、市場検証の3ステップで低リスクに副業を始める。
 - ⭐ [努力が足りないのではなく、価値提案が十分に魅力的ではないのです](https://www.vista.tw/ja/blog/value-proposition-startup-secrets?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：会社の死因で多いのは、価値のある問題を十分に解いていないこと。まずアイデアを、お金を払ってもらえる価値提案に絞る。
 - ⭐ [『精実創業：小さな実験で大きな事業を』への推薦文：腕まくりして手を動かそう](https://www.vista.tw/ja/blog/recommended-preface-to-lean-entrepreneurship-use?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2019）：リーンスタートアップの核心は小さな実験とピボット。Instagram などの例は、素早く方向を変えて活路を見つけた。
+- [お金を払う人がいるのか、30 日で確かめる](https://www.vista.tw/ja/blog/atlas-thirty-day-test?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2026）：4 週間で聞き取り、試作、見積もりを進める。中止の条件を先に書き、30 日目に続けるか、見直すか、やめるかを決める。
 - [29 分いただければ、100 万ドルを稼ぐ方法を教えます: ゼロからビジネスを始めるためのフィールドノート](https://www.vista.tw/ja/blog/give-me-29-minutes-and-ill?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：Priestley の五段階起業法：勢いではなく構造とリズムで、アイデアを一歩ずつ事業にする。
 - [起業家のビジネス思考と製品思考: スーパーユーザーだけでなくセグメント独占にも注意を払う](https://www.vista.tw/ja/blog/entrepreneurs-business-thinking-and-product-thinking-1?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2025）：起業はまずスーパーユーザーに応え、ニッチ市場から独占をつくる。世界を覆そうと急がず、まず自分の製品を良くする。
 - [「ゼロからビジネスを始める: 経験と知識を金に変える方法: ユニークな経験とリソースを組み合わせて知識ギャップのあるビジネスを作成する」を読みました](https://www.vista.tw/ja/blog/i-read-starting-a-business-from?utm_source=github&utm_medium=startup-map&utm_campaign=ja)（2023）：ゼロからの起業法は、低コスト低リスクで、既存の経験と知識を、資金や人脈に頼らない事業にする。
